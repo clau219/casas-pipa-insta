@@ -10,7 +10,7 @@ import os
 import shutil
 import sys
 
-from .config import HISTORICO, SAIDA, agora, gravar_json, ler_json
+from .config import DADOS, HISTORICO, RAIZ, SAIDA, agora, gravar_json, ler_json
 from .renderizar import renderizar
 
 EXEMPLO = {
@@ -93,26 +93,96 @@ def agencia(historico, extra="", rodadas=3):
     raise RuntimeError("A agência não chegou a um post aprovado")
 
 
+POST_HOJE = DADOS / "post-hoje.json"
+PREVIAS = RAIZ / "relatorios" / "previas"
+
+
+def _previas_post(plano, pasta):
+    """Imagens leves do post (capa/quadros do Reels ou slides) para a programação do dia."""
+    from PIL import Image
+    from . import renderizar as R
+    destino = PREVIAS / agora().date().isoformat()
+    destino.mkdir(parents=True, exist_ok=True)
+    for velho in destino.glob("post-*.jpg"):
+        velho.unlink()
+    pecas, fontes = plano["pecas"], []
+    if pecas["post"]["formato"] == "reels":
+        fontes.append(pasta / pecas["post"]["capa"])
+        t = 0.0
+        for i, c in enumerate(plano["post"]["cenas"]):
+            seg = float(c["segundos"])
+            if i:
+                q = pasta / f"_previa{i:02d}.jpg"
+                R.rodar(["-ss", f"{t + seg * 0.6:.2f}", "-i", pasta / "reels.mp4", "-frames:v", "1", "-q:v", "3", q])
+                fontes.append(q)
+            t += seg - R.TRANSICAO
+    else:
+        fontes += [pasta / n for n in pecas["post"]["arquivos"]]
+    fontes = fontes[:10]
+    st = pecas["story"]
+    if st["video"]:
+        q = pasta / "_previa_story.jpg"
+        R.rodar(["-ss", "2", "-i", pasta / st["arquivo"], "-frames:v", "1", "-q:v", "3", q])
+        fontes.append(q)
+    else:
+        fontes.append(pasta / st["arquivo"])
+    saida = []
+    for i, f in enumerate(fontes):
+        im = Image.open(f).convert("RGB")
+        im.thumbnail((540, 960))
+        alvo = destino / f"post-{i + 1:02d}.jpg"
+        im.save(alvo, quality=82)
+        saida.append(alvo.relative_to(RAIZ).as_posix())
+    for q in pasta.glob("_previa*.jpg"):
+        q.unlink()
+    return saida
+
+
+def _plano_da_manha(historico):
+    """Post montado e aprovado de manhã para hoje, se ainda não foi publicado."""
+    salvo = ler_json(POST_HOJE) or {}
+    hoje = agora().date().isoformat()
+    if salvo.get("data") != hoje:
+        return None
+    if any(h.get("do_plano") == hoje for h in historico):
+        return None  # já saiu hoje (ex.: execução manual): a equipe faz outro
+    return salvo["plano"]
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--exemplo", action="store_true")
+    ap.add_argument("--manha", action="store_true", help="monta o post das 18h de manhã e gera as prévias")
     ap.add_argument("--pedido", default=os.environ.get("PEDIDO_EXTRA", ""))
     a = ap.parse_args()
 
     historico = ler_json(HISTORICO, [])
-    atualizar_metricas(historico)
-    gravar_json(HISTORICO, historico)
+    if not a.manha:
+        atualizar_metricas(historico)
+        gravar_json(HISTORICO, historico)
 
+    manha = None if (a.exemplo or a.pedido or a.manha) else _plano_da_manha(historico)
     if a.exemplo:
         plano = EXEMPLO
         _renderizar(plano)
         ata = ["Plano de exemplo (sem a equipe de IA)."]
+    elif manha:
+        plano = manha
+        ata = plano.pop("ata", []) + ["Post montado e aprovado de manhã (é o que está na programação do dia)."]
+        _renderizar(plano)
+        plano["do_plano"] = agora().date().isoformat()
     else:
         extra = f"Instrução extra do anfitrião para hoje: {a.pedido}\n" if a.pedido else ""
         plano, ata = agencia(historico, extra)
 
     plano["ata"] = ata
     plano["gerado_em"] = agora().isoformat()
+    if a.manha:
+        plano["previas"] = _previas_post(plano, SAIDA)
+        gravar_json(POST_HOJE, {"data": agora().date().isoformat(),
+                                "plano": {k: v for k, v in plano.items() if k != "pecas"}})
+        print(f"Post das 18h pronto: {plano['post']['formato']} · \"{plano['post']['gancho']}\"")
+        return
     gravar_json(SAIDA / "plano.json", plano)
     (SAIDA / "index.html").write_text("<!doctype html><title>midia</title>", encoding="utf-8")
     (SAIDA / "robots.txt").write_text("User-agent: *\nDisallow: /\n", encoding="utf-8")

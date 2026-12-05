@@ -67,6 +67,7 @@ def main():
         "midias": [c["midia"] for c in post["cenas"]],
         "media_id": res["media_id"],
         "permalink": res.get("permalink"),
+        "do_plano": plano.get("do_plano"),
     })
     gravar_json(HISTORICO, historico)  # grava já, caso o story falhe
 

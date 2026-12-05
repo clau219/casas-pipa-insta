@@ -154,8 +154,13 @@ def planejar_dia(historico=None):
     hoje = agora().date().isoformat()
     pasta = PREVIAS / hoje
     pasta.mkdir(parents=True, exist_ok=True)
+    anterior = ler_json(PLANO_DIA) or {}
+    feitos = {x["horario"]: x for x in anterior.get("stories", []) if x.get("texto")} if anterior.get("data") == hoje else {}
     dia = {"data": hoje, "stories": []}
     for hr in HORARIOS:
+        if hr in feitos:  # já planejado hoje: mantém (e a prévia)
+            dia["stories"].append(feitos[hr])
+            continue
         if hr < agora().strftime("%H:%M"):  # execução tardia: horário já passou
             dia["stories"].append({"horario": hr, "tipo": "-", "midia": "", "texto": "", "passou": True})
             continue

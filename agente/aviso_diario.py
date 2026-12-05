@@ -39,7 +39,12 @@ def montar(hoje=None):
             linhas.append(f"| {h} | Story: o revisor barrou o planejado; a equipe tenta de novo na hora |")
         else:
             linhas.append(f"| {h} | Story (planejado na hora) |")
-    if dia:
+    salvo = ler_json(DADOS / "post-hoje.json") or {}
+    post = salvo.get("plano") if salvo.get("data") == hoje.isoformat() else None
+    if post:
+        linhas.append(f"| **18h00** | **{FORMATOS.get(post['post']['formato'], post['post']['formato'])}** — "
+                      f"\"{_limpo(post['post']['gancho'])}\" + story do post (pronto e aprovado, prévia abaixo) |")
+    elif dia:
         linhas.append(f"| **18h00** | **{FORMATOS.get(dia['formato'], dia['formato'])} · {NOMES.get(dia['casa'], dia['casa'])}** "
                       f"— \"{_limpo(dia['gancho_sugerido'])}\" + story do post |")
     else:
@@ -51,11 +56,26 @@ def montar(hoje=None):
                    "| " + " | ".join(x["horario"].replace(":", "h") for x in prontos) + " |",
                    "|" + "---|" * len(prontos),
                    "| " + " | ".join(f'<img src="{RAW}/{x["previa"]}" width="200">' for x in prontos) + " |", ""]
-    if dia:
+    if post:
+        imgs = post.get("previas", [])
+        rotulo = ("Capa e cenas do Reels" if post["post"]["formato"] == "reels" else "Slides") + " (a última imagem é o story)"
+        linhas += ["### Post das 18h", "", f"**{rotulo}:**", "",
+                   " ".join(f'<img src="{RAW}/{i}" width="150">' for i in imgs), "",
+                   "**Legenda:**", "", "> " + post["post"]["legenda"].replace("\n", "\n> "), "",
+                   "> " + " ".join(post["post"]["hashtags"]), "",
+                   f"**Story junto com o post:** \"{_limpo(post['story']['texto'])}\"", "",
+                   f"**Por quê:** {post.get('porque', '')}", ""]
+        ata = post.get("ata", [])
+        if ata:
+            linhas += ["<details><summary>Ata da agência</summary>", ""] + [f"- {x}" for x in ata] + ["", "</details>", ""]
+    elif dia:
         linhas += [f"**Tema do post:** {dia['tema']}", "", f"**Por quê:** {dia['porque']}", ""]
     if pauta.get("foco_da_semana"):
         linhas += [f"**Foco da semana:** {pauta['foco_da_semana']}", ""]
-    linhas += ["O redator pode melhorar o gancho e o revisor pode mudar detalhes; se o revisor barrar, nada vai ao ar.", ""]
+    if not post:
+        linhas += ["O post das 18h ainda vai ser montado pela equipe (sem prévia hoje).", ""]
+    linhas += ["Não gostou de algo? Me avise antes do horário, ou apague a entrada em `dados/post-hoje.json` / "
+               "`dados/stories-hoje.json` para a equipe refazer na hora.", ""]
 
     ontem = (hoje - timedelta(days=1)).isoformat()
     saiu = [h for h in ler_json(HISTORICO, []) if h.get("data", "")[:10] == ontem and not h.get("excluido")]

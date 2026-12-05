@@ -29,6 +29,11 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python -m agente.stories planejar-dia
+      - name: Montar e aprovar o post das 18h (com prévias)
+        continue-on-error: true
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python -m agente.gerar --manha
       - name: Montar a programação
         run: python -m agente.aviso_diario
       - name: Salvar plano e prévias (apaga prévias com mais de 7 dias)

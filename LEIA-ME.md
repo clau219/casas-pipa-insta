@@ -18,7 +18,9 @@
 - **Todo dia às ~7h30** (workflow *Programação do dia*): a equipe já planeja e revisa os 3 stories do dia
   (9h, 12h30, 15h30) e você recebe uma Issue "Programação de hoje" com o texto e a **prévia em imagem** de cada
   story, o post das 18h (tema e gancho) e o que saiu ontem. Chega por e-mail; a do dia anterior é fechada.
-  Não gostou de um story? Edite ou apague a entrada em `dados/stories-hoje.json` (sem ela, a equipe planeja na hora).
+  O **post das 18h também já vem pronto e aprovado** (revisor e diretor de arte), com a prévia da capa, das cenas
+  ou slides, a legenda e o story; às 18h sai exatamente ele (`dados/post-hoje.json`).
+  Não gostou? Me avise ou apague `dados/post-hoje.json` / a entrada em `dados/stories-hoje.json`: a equipe refaz na hora.
 - **Todo dia**: o resumo da execução do *Instagram diário* mostra a **ata da agência** (quem aprovou,
   o que foi corrigido).
 
