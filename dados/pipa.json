@@ -1,0 +1,28 @@
+{
+ "_como_usar": "Guia de Pipa para a agência. Só fatos gerais e estáveis; nada de preço, horário ou contato de terceiros. O anfitrião pode corrigir ou acrescentar à vontade (o que estiver aqui vira 'fato' para a equipe).",
+ "onde_fica": "A Praia da Pipa é um distrito de Tibau do Sul, no litoral sul do Rio Grande do Norte, a cerca de 85 km de Natal.",
+ "praias": [
+  ["Praia do Madeiro", "Mar mais calmo, boa para banho e para aprender surf; é comum ver golfinhos. Do nosso condomínio, uma trilha de cerca de 20 minutos leva até ela."],
+  ["Baía dos Golfinhos", "Enseada cercada de falésias, famosa pelos golfinhos que costumam aparecer perto da areia. O acesso pela areia só é possível na maré baixa."],
+  ["Praia do Centro", "A praia da vila, com barcos de pescadores e o ponto de partida dos passeios de barco. Fica junto do centro, sem escadarias."],
+  ["Praia do Amor", "Falésias altas e ondas boas para surf. Vista do alto do Chapadão, o contorno da praia lembra um coração."],
+  ["Chapadão", "Mirante no alto das falésias, com vista para a Praia do Amor e para o mar aberto. Um dos pontos clássicos do fim de tarde."],
+  ["Praia das Minas", "Praia mais deserta, de falésias, conhecida pela desova de tartarugas marinhas."],
+  ["Praia de Cacimbinhas", "Praia larga e tranquila, com falésias e dunas, entre Pipa e Tibau do Sul."]
+ ],
+ "natureza": [
+  ["Santuário Ecológico de Pipa", "Área de mata atlântica preservada com trilhas e mirantes sobre o mar."],
+  ["Lagoa de Guaraíras", "Em Tibau do Sul, onde a lagoa encontra o mar: um dos pores do sol mais bonitos da região."],
+  ["Falésias coloridas", "As falésias de Pipa têm tons que vão do branco ao vermelho e ao laranja."]
+ ],
+ "mares": "Em Pipa a maré manda no roteiro: várias praias e passagens entre elas (como a da Praia do Centro para a Baía dos Golfinhos) só ficam livres na maré baixa. Antes de sair, confira a tábua das marés.",
+ "vila": "O centro de Pipa tem ruas de pedra com restaurantes, bares, lojinhas e vida noturna, a poucos minutos de carro do condomínio.",
+ "ideias_de_conteudo": [
+  "Qual praia combina com cada tipo de viajante (família, casal, surfista)",
+  "Por que conferir a maré antes de sair",
+  "Onde ver o pôr do sol (Chapadão, Lagoa de Guaraíras e os lugares da lista de dicas)",
+  "Roteiro de 3 dias em Pipa saindo das casas",
+  "O que levar na mala para Pipa",
+  "Pipa em números: praias, trilhas, distância de Natal"
+ ]
+}

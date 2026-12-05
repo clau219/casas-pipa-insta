@@ -1,0 +1,105 @@
+name: Stories do dia
+
+on:
+  schedule:
+    - cron: "0 12 * * *"    # 09h00 em Brasília
+    - cron: "30 15 * * *"   # 12h30
+    - cron: "30 18 * * *"   # 15h30  (o story das 18h sai junto com o post, no Instagram diário)
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "publicar = posta de verdade; ensaio = só gera (veja em Artifacts)"
+        type: choice
+        options: [publicar, ensaio]
+        default: ensaio
+      pedido:
+        description: "Instrução extra só para este story (opcional)"
+        required: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: instagram
+  cancel-in-progress: false
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -r requirements.txt
+      - name: Redator de stories e revisor
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          PEDIDO_EXTRA: ${{ inputs.pedido }}
+        run: python -m agente.stories gerar
+      - name: Mostrar o story
+        run: |
+          python - <<'EOF' >> "$GITHUB_STEP_SUMMARY"
+          import json
+          s = json.load(open("saida/story.json", encoding="utf-8"))
+          print(f"### Story · {s['tipo']}\n\n**Texto:** {s['texto']}\n\n**Mídia:** {s['midia']}\n\n**Por quê:** {s['porque']}\n")
+          for linha in s.get("ata", []):
+              print(f"- {linha}")
+          EOF
+      - uses: actions/upload-artifact@v4
+        with:
+          name: story
+          path: saida/
+          retention-days: 7
+      - uses: actions/upload-pages-artifact@v3
+        if: github.event_name == 'schedule' || inputs.modo == 'publicar'
+        with:
+          path: saida/
+
+  hospedar:
+    needs: gerar
+    if: github.event_name == 'schedule' || inputs.modo == 'publicar'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    outputs:
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4
+
+  publicar:
+    needs: hospedar
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - uses: actions/download-artifact@v4
+        with:
+          name: story
+          path: saida/
+      - name: Pegar o histórico mais recente
+        run: git pull -q --rebase origin "${GITHUB_REF_NAME}"
+      - name: Publicar o story
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          MIDIA_URL: ${{ needs.hospedar.outputs.url }}
+        run: python -m agente.stories publicar
+      - name: Salvar histórico
+        if: always()
+        run: |
+          git config user.name "agente-instagram"
+          git config user.email "agente-instagram@users.noreply.github.com"
+          git add dados/historico.json
+          git diff --cached --quiet || git commit -m "Histórico: story de $(date +%F)"
+          git push

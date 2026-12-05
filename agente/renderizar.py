@@ -62,6 +62,40 @@ def vazio(w=W, h=H):
     return Image.new("RGBA", (w, h), (0, 0, 0, 0))
 
 
+# ---------------- cartão tipográfico (conteúdo de Pipa, sem foto) ----------------
+CARTAO = "cartao"
+
+
+def eh_cartao(nome):
+    return (nome or "").lower().startswith(CARTAO)
+
+
+def fundo_tipografico(texto, w=W, h=H, rotulo=M.LOCAL, cor=M.TERRACOTA, escala=1, tam=None, rodape=True):
+    """Papel areia, cobogó suave, faixa de cobogó na cor no topo e o texto grande em Fraunces."""
+    s = escala
+    img = Image.new("RGBA", (w * s, h * s), M.AREIA + (255,))
+    img.alpha_composite(M.cobogo(w * s, h * s, 150 * s, M.AREIA_2, M.AREIA))
+    img.alpha_composite(Image.new("RGBA", (w * s, h * s), M.AREIA + (170,)))
+    faixa = int(h * s * 0.15)
+    img.alpha_composite(M.cobogo(w * s, faixa, 120 * s, cor, M.AREIA), (0, 0))
+    img.alpha_composite(M.degrade(w * s, faixa, 0, faixa, 255, M.AREIA), (0, 0))
+    d = ImageDraw.Draw(img)
+    x, larg = MARGEM * s, (w - 2 * MARGEM) * s
+    texto = M.sem_emoji(texto)
+    tam = (tam or (108 if h > 1500 else 92)) * s
+    alt = M.texto_rico(d, 0, 0, texto, larg, tam, M.TINTA, desenhar=False, max_linhas=7)
+    while alt > h * s * 0.55 and tam > 56 * s:
+        tam -= 6 * s
+        alt = M.texto_rico(d, 0, 0, texto, larg, tam, M.TINTA, desenhar=False, max_linhas=7)
+    y = max(faixa + 120 * s, (h * s - alt) // 2)
+    M.rotulo(d, x, y - 80 * s, rotulo, 27 * s, cor)
+    M.texto_rico(d, x, y, texto, larg, tam, M.TINTA, cor, max_linhas=7)
+    M.onda(d, x, y + alt + 40 * s, 140 * s, cor, 8 * s, 60 * s, 5 * s)
+    if rodape:
+        M.assinatura(img, x, h * s - 150 * s, 54 * s)
+    return img.convert("RGB")
+
+
 # ---------------- camadas do Reels ----------------
 def painel_gancho(gancho, cor, w=W, cor_txt=None):
     """Painel areia no topo com o gancho. Devolve (RGBA w x H, altura do painel)."""
@@ -238,6 +272,14 @@ def reels(cenas, destino, gancho="", com_final=True):
         casa = M.casa_da_midia(c["midia"])
         parte = tmp / f"p{i}.mp4"
         ov_e = ov_a = None
+        if eh_cartao(c["midia"]):
+            fundo = tmp / f"bg{i}.png"
+            txt = gancho if (i == 0 and gancho) else c["texto"]
+            fundo_tipografico(txt, cor=cor_gancho, escala=2).save(fundo)
+            _parte_imagem(fundo, seg, parte, i)
+            partes.append(parte)
+            duracoes.append(seg)
+            continue
         if i == 0 and gancho:
             ov, _ = painel_gancho(gancho, cor_gancho, cor_txt=M.cor_texto_da_casa(casa_principal))
             ov_e = tmp / f"ove{i}.png"
@@ -280,6 +322,9 @@ def capa_reels(cenas, gancho, destino):
     """Capa = primeiro quadro (foto + painel). O painel fica dentro do recorte 3:4 da grade."""
     primeira = cenas[0]["midia"]
     casa = next((M.casa_da_midia(c["midia"]) for c in cenas if M.casa_da_midia(c["midia"])), "")
+    if eh_cartao(primeira):
+        fundo_tipografico(gancho, cor=M.cor_da_casa(casa)).save(destino, quality=93)
+        return
     base = M.recortar(abrir_foto(primeira), W, H).convert("RGBA")
     ov, _ = painel_gancho(gancho, M.cor_da_casa(casa), cor_txt=M.cor_texto_da_casa(casa))
     base.alpha_composite(ov)
@@ -288,6 +333,15 @@ def capa_reels(cenas, gancho, destino):
 
 # ---------------- feed (carrossel / foto) ----------------
 def slide_capa(nome_foto, titulo, destino, cor, carrossel=True):
+    if eh_cartao(nome_foto):
+        img = fundo_tipografico(titulo, FW, FH, cor=cor, tam=112).convert("RGBA")
+        if carrossel:
+            d = ImageDraw.Draw(img)
+            f = M.sans(28, 600)
+            t = "arraste  →"
+            d.text((FW - MARGEM + 10 - d.textlength(t, font=f), FH - 130), t, font=f, fill=M.TINTA_2)
+        img.convert("RGB").save(destino, quality=93)
+        return
     img = Image.new("RGBA", (FW, FH), M.AREIA + (255,))
     d = ImageDraw.Draw(img)
     foto = abrir_foto(nome_foto)
@@ -304,7 +358,11 @@ def slide_capa(nome_foto, titulo, destino, cor, carrossel=True):
     img.convert("RGB").save(destino, quality=93)
 
 
-def slide_interno(nome_foto, texto, destino, n, total):
+def slide_interno(nome_foto, texto, destino, n, total, cor_cartao=M.TERRACOTA):
+    if eh_cartao(nome_foto):
+        img = fundo_tipografico(texto, FW, FH, rotulo=f"{n}/{total}  ·  PRAIA DA PIPA", cor=cor_cartao, tam=92)
+        img.save(destino, quality=93)
+        return
     casa = M.casa_da_midia(nome_foto)
     cor = M.cor_da_casa(casa)
     foto = abrir_foto(nome_foto)
@@ -343,7 +401,16 @@ def slide_final(destino, cor=M.TERRACOTA):
 
 
 # ---------------- story ----------------
-def story(nome, texto, pasta):
+def story(nome, texto, pasta, arquivo="story"):
+    if eh_cartao(nome):
+        img = fundo_tipografico(texto, rodape=False, tam=112).convert("RGBA")
+        d = ImageDraw.Draw(img)
+        f = M.sans(28, 600)
+        t = f"link na bio  ·  {M.ARROBA}"
+        d.text((MARGEM, 1640), t, font=f, fill=M.TINTA_2)
+        M.assinatura(img, MARGEM, 1540, 54)
+        img.convert("RGB").save(pasta / f"{arquivo}.jpg", quality=93)
+        return {"arquivo": f"{arquivo}.jpg", "video": False}
     casa = M.casa_da_midia(nome)
     cor = M.cor_texto_da_casa(casa)
     ov = vazio()
@@ -375,14 +442,14 @@ def story(nome, texto, pasta):
         ovp = tmp / "ov.png"
         ov.save(ovp)
         _parte_video(caminho(nome), 8, tmp / "s.mp4", ovp)
-        _juntar([tmp / "s.mp4"], [8], pasta / "story.mp4")
+        _juntar([tmp / "s.mp4"], [8], pasta / f"{arquivo}.mp4")
         shutil.rmtree(tmp, ignore_errors=True)
-        return {"arquivo": "story.mp4", "video": True}
+        return {"arquivo": f"{arquivo}.mp4", "video": True}
     base = M.recortar(abrir_foto(nome), W, H).convert("RGBA")
     base.alpha_composite(M.degrade(W, H, 0, 420, 120, topo=True))
     base.alpha_composite(ov)
-    base.convert("RGB").save(pasta / "story.jpg", quality=93)
-    return {"arquivo": "story.jpg", "video": False}
+    base.convert("RGB").save(pasta / f"{arquivo}.jpg", quality=93)
+    return {"arquivo": f"{arquivo}.jpg", "video": False}
 
 
 # ---------------- tudo ----------------
@@ -411,7 +478,7 @@ def renderizar(plano, pasta):
         pecas["post"]["arquivos"].append("slide01.jpg")
         for i, c in enumerate(internas):
             nome = f"slide{i + 2:02d}.jpg"
-            slide_interno(c["midia"], c["texto"], pasta / nome, i + 2, total)
+            slide_interno(c["midia"], c["texto"], pasta / nome, i + 2, total, cor)
             pecas["post"]["arquivos"].append(nome)
         nome = f"slide{total:02d}.jpg"
         slide_final(pasta / nome, cor)

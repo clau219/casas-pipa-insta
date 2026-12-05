@@ -22,7 +22,7 @@ SISTEMA = """Você é o REVISOR da agência que cuida do Instagram das casas de 
 Nada é publicado sem a sua aprovação. Você recebe o plano do redator e confere, item por item:
 
 1. FATOS: toda afirmação sobre as casas (capacidade, quartos, comodidades, distâncias), políticas e \
-dicas de Pipa precisa estar nos DADOS DAS CASAS. Se não estiver, é problema grave.
+dicas de Pipa precisa estar nos DADOS DAS CASAS ou no GUIA DE PIPA. Se não estiver, é problema grave.
 2. REGRAS DA ESTRATÉGIA: nada de preço, desconto, promoção, avaliação de hóspede ou disponibilidade \
 inventados; nada de prometer resposta automática por direct; WhatsApp correto; chamada para ação permitida. \
 Disponibilidade e preço: confira contra o CALENDÁRIO DAS CASAS. É grave: oferecer casa OCUPADA no período; \
@@ -30,7 +30,7 @@ dizer "livre" sem estar lá; qualquer valor em R$ diferente do menor valor mostr
 citar número em período COM VALOR PROMOCIONAL sem valor escrito; inventar total, desconto ou porcentagem.
 3. COERÊNCIA ENTRE TEXTO E FOTO: o texto de cada cena tem que combinar com a mídia (pela descrição do \
 catálogo e pela casa do nome do arquivo). Ex.: "piscina" sobre a foto do quarto é problema.
-4. FORMA: gancho até 8 palavras, textos de cena até 7, story até 12; no máximo UMA ênfase com \
+4. FORMA: gancho até 8 palavras, textos de cena até 7, story até 12 (em mídia "cartao", um cartão só de texto: 6 a 18 palavras); no máximo UMA ênfase com \
 *asteriscos* por texto; sem emojis nos textos de tela; sem CAIXA ALTA; português correto.
 5. TOM: caloroso, direto, sem "imperdível", "venha conferir", "garanta já".
 
@@ -43,6 +43,9 @@ Seja específico em cada problema para o redator conseguir corrigir sem adivinha
 
 def revisar(plano, catalogo):
     usados = {c["midia"] for c in plano["post"]["cenas"]} | {plano["story"]["midia"]}
+    if plano["post"]["formato"] == "nenhum":  # story avulso
+        plano = {"pilar": plano["pilar"], "story": plano["story"],
+                 "post": "(não há post: revise só este story avulso do dia)"}
     cat = [c for c in catalogo if c["arquivo"] in usados]
     pedido = f"""=== CATÁLOGO (só as mídias usadas no plano) ===
 {json.dumps(cat, ensure_ascii=False)}

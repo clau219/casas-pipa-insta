@@ -24,6 +24,10 @@ def contexto_marca():
     """Estratégia + dados das casas + aprendizados do analista: o 'briefing' que toda a equipe lê."""
     partes = ["=== ESTRATÉGIA ===\n" + ESTRATEGIA.read_text(encoding="utf-8"),
               "=== DADOS DAS CASAS ===\n" + (DADOS / "casas.json").read_text(encoding="utf-8")]
+    guia = DADOS / "pipa.json"
+    if guia.exists():
+        partes.append("=== GUIA DE PIPA (fatos conferidos sobre a região; só use o que está aqui) ===\n"
+                      + guia.read_text(encoding="utf-8"))
     from .calendario import texto as calendario
     partes.append("=== CALENDÁRIO DAS CASAS: DISPONIBILIDADE E DIÁRIAS ===\n" + calendario())
     apr = DADOS / "aprendizados.md"

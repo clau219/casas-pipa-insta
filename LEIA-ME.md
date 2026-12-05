@@ -10,6 +10,7 @@
 | Revisor | `agente/revisor.py` | todo dia | Confere fatos e regras; se reprovar, o redator reescreve; na 3ª reprovação **nada é publicado** |
 | Diretor de arte | `agente/diretor_arte.py` | todo dia | Olha as peças prontas (capa, quadros do Reels, slides, story) e pede ajustes se algo ficou feio |
 | Publicador | `agente/publicar.py` | todo dia | Posta no Instagram e registra no histórico |
+| Redator de stories | `agente/stories.py` | 9h, 12h30 e 15h30 | Um story avulso por vez (dica de Pipa, detalhe da casa, pergunta…), conferido pelo revisor |
 
 - **Segunda-feira** (workflow *Agência semanal*): você recebe um aviso do GitHub (Issue, chega por e-mail)
   com o relatório e a pauta da semana. Ela entra no ar sozinha; para mudar, edite `dados/pauta-semana.json`
@@ -49,7 +50,7 @@ A conta @casafridapipa já é profissional e ligada a uma Página do Facebook. F
 O app pode ficar em modo de desenvolvimento: você é administrador, então ele pode publicar na sua própria conta.
 
 ### 2. Chave da API do Claude
-<https://console.anthropic.com> → API Keys → crie uma chave. Custo estimado da agência: cerca de US$ 0,30 a 0,50 por dia (5 a 6 chamadas ao Claude), uns US$ 10 a 15 por mês.
+<https://console.anthropic.com> → API Keys → crie uma chave. Custo estimado da agência: cerca de US$ 0,30 a 0,50 por dia no post (5 a 6 chamadas ao Claude) + uns US$ 0,10 por story avulso; uns US$ 20 a 25 por mês ao todo.
 
 ### 3. Repositório no GitHub
 1. Crie um repositório **público** vazio, ex.: `casas-pipa-insta` (Pages grátis exige público;
@@ -75,6 +76,10 @@ Quando gostar, rode com modo **publicar**. A partir daí ele posta sozinho todo 
 - **Promoções**: `dados/disponibilidade.json` → lista `promocoes` (casa, período, valor ou `null`). Atualize
   `atualizado_em`; depois de 14 dias sem atualizar, as promoções deixam de valer.
 - **Mudar o tom, os temas, as regras**: edite `estrategia.md`.
+- **Guia de Pipa** (`dados/pipa.json`): os fatos sobre praias, marés e passeios que a agência pode usar.
+  Corrija ou acrescente o que quiser; o que não estiver lá a equipe não afirma.
+- **Stories do dia**: workflow *Stories do dia* (9h, 12h30, 15h30). Para pausar só os stories: Actions →
+  Stories do dia → "…" → Disable workflow.
 - **Mudar cores, fontes, layouts**: `agente/marca.py` e `agente/renderizar.py`; regere o painel com
   `python -m agente.manual_marca`.
 - **Pedir um post específico**: Run workflow → modo publicar → campo "pedido"

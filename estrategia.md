@@ -45,8 +45,25 @@ Frases curtas. Emojis com moderação (1 a 3 por legenda). Nada de "imperdível"
 | Detalhe que encanta | Foto única ou Reels curto | O cobogó terracota no fim de tarde |
 | Prova prática | Carrossel | "Quem dorme onde: a Casa Frida para 8 pessoas" |
 | Planejamento | Carrossel | "Checklist para a sua viagem a Pipa" |
+| **Viver Pipa** | Carrossel de cartões ou Reels | "Em Pipa, a *maré* escolhe a praia", "Qual praia é a sua cara?" |
+| Cabe a sua turma | Reels ou foto | "Cabem 8 pessoas nessa casa em Pipa" + janela livre do calendário |
+| Segredo local | Reels | "Pouca gente sabe: tem trilha do condomínio ao Madeiro" |
 
-Ritmo semanal sugerido: 4 Reels, 2 carrosséis, 1 foto única. Stories todos os dias.
+Ritmo semanal sugerido: 4 Reels, 2 carrosséis, 1 foto única, sendo **2 posts por semana sobre Pipa**
+(Viver Pipa). Pipa é o que as pessoas procuram e salvam; as casas aparecem como "o lugar para ficar".
+
+## Pipa sem fotos de Pipa
+Não temos fotos da região, só das casas, e não podemos usar fotos de outros perfis. Por isso:
+- Use o **cartão tipográfico** (mídia `cartao`): papel areia, cobogó e o texto grande. Serve de capa, de slide
+  de carrossel, de cena de Reels e de story. Texto do cartão: 6 a 18 palavras, uma ideia por cartão.
+- Ou junte a dica com uma foto da casa que conversa com ela (pôr do sol → varanda; praia → piscina "na volta").
+- Fatos de Pipa só do **GUIA DE PIPA** (`dados/pipa.json`) e das dicas de `dados/casas.json`.
+- Inspiração de formatos: `pesquisa/inspiracao.md` (mapas da maré, listas numeradas, "pouca gente conhece").
+
+## Stories (perfil sempre ativo)
+Além do story que sai com o post das 18h, saem 3 stories avulsos: **9h, 12h30 e 15h30** (workflow *Stories do dia*).
+Tipos em rodízio: bom dia de Pipa, dica de Pipa, detalhe da casa, disponibilidade, pergunta ao seguidor,
+contagem para a próxima data. Nunca o mesmo tipo nem a mesma mídia duas vezes no dia.
 
 ## O que costuma viralizar (use)
 - Gancho forte nos 2 primeiros segundos, escrito na tela (máx. 8 palavras).

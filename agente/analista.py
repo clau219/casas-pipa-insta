@@ -54,7 +54,7 @@ def analisar():
     hoje = agora()
     sem = (hoje - timedelta(days=7)).isoformat()
     ant = (hoje - timedelta(days=14)).isoformat()
-    posts = [h for h in historico if h.get("tipo") == "post"]
+    posts = [h for h in historico if h.get("tipo") == "post" and not h.get("excluido")]
     esta = [p for p in posts if p["data"] >= sem]
     anterior = [p for p in posts if ant <= p["data"] < sem]
     chaves = ["reach", "views", "saved", "shares", "comentarios", "curtidas", "total_interactions"]

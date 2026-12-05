@@ -39,7 +39,7 @@ def atualizar_metricas(historico):
     from .instagram import Instagram
     ig = Instagram()
     for h in historico[-20:]:
-        if h.get("media_id"):
+        if h.get("media_id") and not h.get("excluido"):
             try:
                 h["metricas"] = ig.metricas(h["media_id"])
             except Exception as e:  # métricas nunca podem travar o post do dia

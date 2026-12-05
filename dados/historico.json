@@ -20,7 +20,9 @@
   "metricas": {
    "curtidas": 3,
    "comentarios": 0
-  }
+  },
+  "excluido": true,
+  "excluido_motivo": "número de WhatsApp antigo; apagado em 05/12/2026"
  },
  {
   "data": "2026-12-05T02:46:23.567306-03:00",

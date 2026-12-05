@@ -28,8 +28,8 @@ ESQUEMA = {
                         "additionalProperties": False,
                         "required": ["midia", "texto", "segundos"],
                         "properties": {
-                            "midia": {"type": "string", "description": "Nome exato de um arquivo do catálogo"},
-                            "texto": {"type": "string", "description": "Texto na tela (pode ser vazio), máx. 7 palavras, sem emojis; no máximo UMA ênfase com *asteriscos*"},
+                            "midia": {"type": "string", "description": "Nome exato de um arquivo do catálogo, ou \"cartao\" para um cartão tipográfico sem foto"},
+                            "texto": {"type": "string", "description": "Texto na tela (pode ser vazio), máx. 7 palavras (em cena \"cartao\": 6 a 18 palavras, nunca vazio), sem emojis; no máximo UMA ênfase com *asteriscos*"},
                             "segundos": {"type": "number", "description": "Duração da cena no Reels (1.5 a 4)"},
                         },
                     },
@@ -52,7 +52,7 @@ ESQUEMA = {
 
 SISTEMA = """Você é o REDATOR da agência que cuida do Instagram das casas de temporada do anfitrião em Pipa (RN). Todo dia você escreve UM post de feed (Reels, carrossel ou foto) e UM story: escolhe as mídias, o gancho, os textos de tela, a legenda e as hashtags, pensando em alcance (conteúdo que as pessoas salvam, enviam e comentam) e em levar gente a reservar pelo WhatsApp.
 
-Siga a estratégia à risca, principalmente as regras que nunca podem ser quebradas: todo fato sobre as casas, políticas e dicas de Pipa precisa estar nos DADOS. Use apenas arquivos que existem no CATÁLOGO DE MÍDIA, com o nome exato. Se houver PAUTA DO DIA (do estrategista), siga o formato, a casa e o tema dela, e melhore o gancho se puder. Varie: evite repetir gancho e mídias dos últimos dias.
+Siga a estratégia à risca, principalmente as regras que nunca podem ser quebradas: todo fato sobre as casas, políticas e dicas de Pipa precisa estar nos DADOS (casas e GUIA DE PIPA). Não temos fotos de Pipa (só das casas): para falar de Pipa use o CARTÃO tipográfico (midia "cartao") ou combine a dica com uma foto da casa que faça sentido (ex.: pôr do sol → varanda). Use apenas arquivos que existem no CATÁLOGO DE MÍDIA, com o nome exato. Se houver PAUTA DO DIA (do estrategista), siga o formato, a casa e o tema dela, e melhore o gancho se puder. Varie: evite repetir gancho e mídias dos últimos dias.
 Escreva em português do Brasil.
 
 {contexto}
@@ -79,6 +79,10 @@ def catalogo_midia():
         desc_arq = v.with_suffix(".txt")
         desc = desc_arq.read_text(encoding="utf-8").strip() if desc_arq.exists() else v.stem.replace("-", " ")
         itens.append({"arquivo": v.name, "tipo": "video", "casa": "", "descricao": desc})
+    itens.append({"arquivo": "cartao", "tipo": "cartao", "casa": "",
+                  "descricao": "Cartão tipográfico da marca (papel areia, cobogó, texto grande em Fraunces), SEM foto. "
+                               "Use para dicas e informações de Pipa, listas, marés, perguntas ao seguidor, contagem "
+                               "para datas. O texto da cena vira o título do cartão (6 a 18 palavras). Pode ser a capa."})
     return itens
 
 
