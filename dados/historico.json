@@ -16,7 +16,11 @@
    "azul-varanda.jpg"
   ],
   "media_id": "17974943754077373",
-  "permalink": "https://www.instagram.com/reel/DgjjzqjhHt7/"
+  "permalink": "https://www.instagram.com/reel/DgjjzqjhHt7/",
+  "metricas": {
+   "curtidas": 2,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-05T02:46:23.567306-03:00",
@@ -27,6 +31,10 @@
   "midias": [
    "frida-piscina.jpg"
   ],
-  "media_id": "17879869458637809"
+  "media_id": "17879869458637809",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  }
 ]
