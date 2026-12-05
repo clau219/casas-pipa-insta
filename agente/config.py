@@ -17,7 +17,7 @@ HISTORICO = DADOS / "historico.json"
 ESTRATEGIA = RAIZ / "estrategia.md"
 
 MODELO = os.environ.get("CLAUDE_MODELO", "claude-opus-5-5")
-IG_API = "https://graph.facebook.com/" + os.environ.get("IG_API_VERSION", "v23.0")
+IG_API = "https://graph.facebook.com/" + os.environ.get("IG_API_VERSION", "v27.0")
 
 BRT = timezone(timedelta(hours=-3))
 
