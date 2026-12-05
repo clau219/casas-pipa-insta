@@ -10,7 +10,11 @@ import os
 import shutil
 import sys
 
-from .config import HISTORICO, SAIDA, agora, gravar_json, ler_json
+from .config import DADOS, HISTORICO, RAIZ, SAIDA, agora, gravar_json, ler_json
+
+HORARIOS = ["09:00", "12:30", "15:30"]
+PLANO_DIA = DADOS / "stories-hoje.json"
+PREVIAS = RAIZ / "relatorios" / "previas"
 
 TIPOS = {
     "bom-dia": "Bom dia de Pipa: uma foto bonita da casa (piscina, varanda, jardim) com uma frase leve de manhã.",
@@ -83,7 +87,7 @@ def _stories_recentes(historico, dias=2):
     return "\n".join(out) or "(nenhum)"
 
 
-def planejar_story(historico, extra="", correcoes=None, anterior=None):
+def planejar_story(historico, extra="", correcoes=None, anterior=None, horario=None):
     from .estrategista import pauta_de_hoje
     from .ia import contexto_marca, perguntar
     from .planejar import catalogo_midia
@@ -91,7 +95,8 @@ def planejar_story(historico, extra="", correcoes=None, anterior=None):
     hoje = agora()
     dia = ["segunda", "terça", "quarta", "quinta", "sexta", "sábado", "domingo"][hoje.weekday()]
     pauta = pauta_de_hoje()
-    pedido = f"""Agora: {dia}, {hoje.strftime('%d/%m/%Y %H:%M')} (Brasília) — story da {_turno(hoje.hour)}.
+    h, m = (int(x) for x in (horario or hoje.strftime("%H:%M")).split(":"))
+    pedido = f"""Hoje: {dia}, {hoje.strftime('%d/%m/%Y')}. Este story vai ao ar às {h:02d}h{m:02d} (Brasília) — story da {_turno(h)}.
 
 === CATÁLOGO DE MÍDIA ===
 {json.dumps(catalogo, ensure_ascii=False)}
@@ -119,9 +124,9 @@ Planeje o story."""
     return st, catalogo
 
 
-def agencia_story(historico, extra="", rodadas=3):
+def agencia_story(historico, extra="", rodadas=3, horario=None):
     from .revisor import revisar
-    st, catalogo = planejar_story(historico, extra)
+    st, catalogo = planejar_story(historico, extra, horario=horario)
     ata = [f"Redator de stories: {st['tipo']} · \"{st['texto']}\""]
     for rodada in range(1, rodadas + 1):
         plano = {"pilar": f"story: {st['tipo']}", "post": {"formato": "nenhum", "cenas": []},
@@ -133,15 +138,70 @@ def agencia_story(historico, extra="", rodadas=3):
         ata.append(f"Revisor (rodada {rodada}): REPROVOU — " + " | ".join(rev["problemas"]))
         if rodada == rodadas:
             raise RuntimeError("O revisor barrou o story: " + " | ".join(rev["problemas"]))
-        st, _ = planejar_story(historico, extra, "\n".join(f"- {p}" for p in rev["problemas"]), st)
+        st, _ = planejar_story(historico, extra, "\n".join(f"- {p}" for p in rev["problemas"]), st, horario)
         ata.append(f"Redator reescreveu: \"{st['texto']}\"")
+
+
+def _slot(hora):
+    return HORARIOS[0] if hora < 11 else (HORARIOS[1] if hora < 14 else HORARIOS[2])
+
+
+def planejar_dia(historico=None):
+    """De manhã: a equipe planeja e revisa os 3 stories do dia e gera as prévias (dados/stories-hoje.json)."""
+    from PIL import Image
+    from .renderizar import rodar, story
+    historico = ler_json(HISTORICO, []) if historico is None else historico
+    hoje = agora().date().isoformat()
+    pasta = PREVIAS / hoje
+    pasta.mkdir(parents=True, exist_ok=True)
+    dia = {"data": hoje, "stories": []}
+    for hr in HORARIOS:
+        if hr < agora().strftime("%H:%M"):  # execução tardia: horário já passou
+            dia["stories"].append({"horario": hr, "tipo": "-", "midia": "", "texto": "", "passou": True})
+            continue
+        ja = "".join(f"\n- {x['horario']}: {x['tipo']} · {x['midia']} · \"{x['texto']}\"" for x in dia["stories"] if x.get("texto"))
+        extra = f"=== OUTROS STORIES JÁ PLANEJADOS PARA HOJE (não repita tipo nem mídia) ==={ja}\n" if ja else ""
+        try:
+            st, ata = agencia_story(historico, extra, horario=hr)
+        except Exception as e:  # um story barrado não derruba os outros
+            dia["stories"].append({"horario": hr, "tipo": "-", "midia": "", "texto": "", "erro": str(e)[:300]})
+            continue
+        nome = "story-" + hr.replace(":", "")
+        peca = story(st["midia"], st["texto"], pasta, nome, st.get("rotulo", ""))
+        previa = pasta / f"{nome}.jpg"
+        if peca["video"]:
+            rodar(["-ss", "2", "-i", pasta / peca["arquivo"], "-frames:v", "1", "-q:v", "4", previa])
+            (pasta / peca["arquivo"]).unlink()
+        im = Image.open(previa)
+        im.thumbnail((540, 960))
+        im.convert("RGB").save(previa, quality=82)
+        dia["stories"].append({**st, "horario": hr, "ata": ata, "previa": previa.relative_to(RAIZ).as_posix()})
+    gravar_json(PLANO_DIA, dia)
+    return dia
+
+
+def _do_plano(hora):
+    """Story planejado de manhã para este horário (se ainda não saiu)."""
+    dia = ler_json(PLANO_DIA) or {}
+    if dia.get("data") != agora().date().isoformat():
+        return None
+    hr = _slot(hora)
+    if any(h.get("slot") == f"{dia['data']} {hr}" for h in ler_json(HISTORICO, [])):
+        return None  # este horário já saiu (ex.: execução manual): planeja na hora
+    st = next((x for x in dia["stories"] if x.get("horario") == hr and x.get("texto") and not x.get("erro")), None)
+    return ({k: v for k, v in st.items() if k != "previa"}, hr) if st else None
 
 
 def gerar(exemplo=False, pedido=""):
     from .renderizar import story
     historico = ler_json(HISTORICO, [])
+    planejado = None if (exemplo or pedido) else _do_plano(agora().hour)
     if exemplo:
         st, ata = dict(EXEMPLO), ["Story de exemplo (sem IA)."]
+    elif planejado:
+        st, hr = planejado
+        ata = st.pop("ata", []) + [f"Story planejado de manhã para as {hr} (está na programação do dia)."]
+        st["slot"] = f"{agora().date().isoformat()} {hr}"
     else:
         extra = f"Instrução extra do anfitrião: {pedido}\n" if pedido else ""
         st, ata = agencia_story(historico, extra)
@@ -171,7 +231,8 @@ def publicar():
     historico = ler_json(HISTORICO, [])
     historico.append({"data": agora().isoformat(), "tipo": "story", "formato": "story",
                       "pilar": f"story: {st['tipo']}", "gancho": st["texto"],
-                      "midias": [st["midia"]], "media_id": r["media_id"]})
+                      "midias": [st["midia"]], "media_id": r["media_id"],
+                      "slot": st.get("slot") or f"{agora().date().isoformat()} {_slot(agora().hour)}"})
     gravar_json(HISTORICO, historico)
     print("Story publicado")
 
@@ -181,5 +242,7 @@ if __name__ == "__main__":
     acao = sys.argv[1] if len(sys.argv) > 1 else "gerar"
     if acao == "publicar":
         publicar()
+    elif acao == "planejar-dia":
+        planejar_dia()
     else:
         gerar("--exemplo" in sys.argv, os.environ.get("PEDIDO_EXTRA", ""))

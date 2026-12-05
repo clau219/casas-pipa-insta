@@ -12,6 +12,7 @@ NOMES = {"casa-terracota": "Casa Terracota", "casa-frida": "Casa Frida", "casa-a
 FORMATOS = {"reels": "Reels", "carrossel": "Carrossel", "foto": "Foto"}
 DIAS = ["segunda", "terça", "quarta", "quinta", "sexta", "sábado", "domingo"]
 STORIES = ["09h00", "12h30", "15h30"]
+RAW = "https://raw.githubusercontent.com/clau219/casas-pipa-insta/main"
 
 
 def _limpo(t):
@@ -24,15 +25,31 @@ def montar(hoje=None):
     dia = next((d for d in pauta.get("dias", []) if d.get("data") == hoje.isoformat()), None)
     linhas = [f"## Programação de hoje — {DIAS[hoje.weekday()]}, {hoje.strftime('%d/%m/%Y')}", ""]
 
+    plano_st = ler_json(DADOS / "stories-hoje.json") or {}
+    st_hoje = {x["horario"]: x for x in plano_st.get("stories", [])} if plano_st.get("data") == hoje.isoformat() else {}
     linhas += ["| Horário | O quê |", "|---|---|"]
     for h in STORIES:
-        linhas.append(f"| {h} | Story (o redator escolhe na hora: dica de Pipa, detalhe da casa, pergunta, disponibilidade…) |")
+        x = st_hoje.get(h.replace("h", ":"))
+        if x and not x.get("erro"):
+            linhas.append(f"| {h} | Story · {x['tipo']}: \"{_limpo(x['texto'])}\" |")
+        elif x and x.get("passou"):
+            linhas.append(f"| {h} | (horário já tinha passado quando a programação foi feita) |")
+        elif x:
+            linhas.append(f"| {h} | Story: o revisor barrou o planejado; a equipe tenta de novo na hora |")
+        else:
+            linhas.append(f"| {h} | Story (planejado na hora) |")
     if dia:
         linhas.append(f"| **18h00** | **{FORMATOS.get(dia['formato'], dia['formato'])} · {NOMES.get(dia['casa'], dia['casa'])}** "
                       f"— \"{_limpo(dia['gancho_sugerido'])}\" + story do post |")
     else:
         linhas.append("| **18h00** | **Post do dia** (sem pauta para hoje: o redator decide) + story do post |")
     linhas.append("")
+    prontos = [x for x in st_hoje.values() if x.get("previa")]
+    if prontos:
+        linhas += ["### Prévia dos stories", "",
+                   "| " + " | ".join(x["horario"].replace(":", "h") for x in prontos) + " |",
+                   "|" + "---|" * len(prontos),
+                   "| " + " | ".join(f'<img src="{RAW}/{x["previa"]}" width="200">' for x in prontos) + " |", ""]
     if dia:
         linhas += [f"**Tema do post:** {dia['tema']}", "", f"**Por quê:** {dia['porque']}", ""]
     if pauta.get("foco_da_semana"):

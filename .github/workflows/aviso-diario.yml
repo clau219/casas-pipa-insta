@@ -2,12 +2,16 @@ name: Programação do dia
 
 on:
   schedule:
-    - cron: "45 10 * * *"   # 07h45 em Brasília, todo dia
+    - cron: "15 10 * * *"   # 07h15 em Brasília: planeja os stories do dia e manda a programação (~07h30)
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
   issues: write
+
+concurrency:
+  group: instagram
+  cancel-in-progress: false
 
 jobs:
   avisar:
@@ -17,8 +21,27 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+          cache: pip
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -r requirements.txt
+      - name: Planejar e revisar os stories do dia (com prévias)
+        continue-on-error: true
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python -m agente.stories planejar-dia
       - name: Montar a programação
         run: python -m agente.aviso_diario
+      - name: Salvar plano e prévias (apaga prévias com mais de 7 dias)
+        run: |
+          for d in relatorios/previas/*/; do
+            dia=$(basename "$d")
+            if [ "$dia" \< "$(date -d '-7 days' +%F)" ]; then rm -rf "$d"; fi
+          done
+          git config user.name "agente-instagram"
+          git config user.email "agente-instagram@users.noreply.github.com"
+          git add -A dados relatorios
+          git diff --cached --quiet || git commit -m "Programação do dia $(TZ=America/Sao_Paulo date +%F)"
+          git pull -q --rebase && git push
       - name: Enviar (Issue, chega por e-mail) e fechar a de ontem
         env:
           GH_TOKEN: ${{ github.token }}
