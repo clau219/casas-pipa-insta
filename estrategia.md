@@ -57,6 +57,11 @@ Não temos fotos da região, só das casas, e não podemos usar fotos de outros 
 - Use o **cartão tipográfico** (mídia `cartao`): papel areia, cobogó e o texto grande. Serve de capa, de slide
   de carrossel, de cena de Reels e de story. Texto do cartão: 6 a 18 palavras, uma ideia por cartão.
 - Ou junte a dica com uma foto da casa que conversa com ela (pôr do sol → varanda; praia → piscina "na volta").
+- **Contexto sempre**: quem vê não conhece Pipa. Nunca cite nome de lugar sem dizer o que é ("o restaurante X",
+  "a Praia do Madeiro") nem distância sem dizer de onde ("a 10 min das nossas casas").
+- **Restaurante, bar e noite não vão em cartão só de texto** (o anfitrião achou fora de contexto): só com imagem
+  autorizada do lugar (criador parceiro) ou dentro de um carrossel/lista que explica o roteiro.
+- Cartão serve para: maré, pergunta ao seguidor, contagem para data, checklist, curiosidade de Pipa explicada.
 - Fatos de Pipa só do **GUIA DE PIPA** (`dados/pipa.json`) e das dicas de `dados/casas.json`.
 - Inspiração de formatos: `pesquisa/inspiracao.md` (mapas da maré, listas numeradas, "pouca gente conhece").
 

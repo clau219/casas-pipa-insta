@@ -432,9 +432,9 @@ def slide_final(destino, cor=M.TERRACOTA):
 
 
 # ---------------- story ----------------
-def story(nome, texto, pasta, arquivo="story"):
+def story(nome, texto, pasta, arquivo="story", rotulo=""):
     if eh_cartao(nome):
-        img = fundo_tipografico(texto, rodape=False, tam=112).convert("RGBA")
+        img = fundo_tipografico(texto, rotulo=(rotulo or M.LOCAL), rodape=False, tam=112).convert("RGBA")
         d = ImageDraw.Draw(img)
         f = M.sans(28, 600)
         t = f"link na bio  ·  {M.ARROBA}"
