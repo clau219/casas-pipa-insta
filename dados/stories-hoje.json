@@ -1,0 +1,32 @@
+{
+ "data": "2026-12-05",
+ "stories": [
+  {
+   "horario": "09:00",
+   "tipo": "-",
+   "midia": "",
+   "texto": "",
+   "passou": true
+  },
+  {
+   "horario": "12:30",
+   "tipo": "-",
+   "midia": "",
+   "texto": "",
+   "passou": true
+  },
+  {
+   "tipo": "detalhe-da-casa",
+   "porque": "Disponibilidade e dica de Pipa já saíram hoje, e às 18h vem a disponibilidade da Casa Azul; às 15h30, um detalhe bonito da Terracota varia o tipo e a mídia e antecipa o clima de fim de tarde.",
+   "midia": "terracota-jardim.jpg",
+   "rotulo": "",
+   "texto": "Quando o sol baixa em Pipa, o *cobogó* acende o jardim",
+   "horario": "15:30",
+   "ata": [
+    "Redator de stories: detalhe-da-casa · \"Quando o sol baixa em Pipa, o *cobogó* acende o jardim\"",
+    "Revisor (rodada 1): aprovou — obs.: Story aprovado, sem problemas graves. Tem 11 palavras (limite 12), uma única ênfase (*cobogó*), sem emojis e sem caixa alta. O texto combina com a foto terracota-jardim.jpg (cobogó terracota e jardim ao pôr do sol). Cobogó e jardim estão nos dados da Casa Terracota (cobogós terracota no resumo e jardim gramado nas comodidades). Não cita preço, disponibilidade nem nome de lugar sem contexto. | Sugestão opcional, não reprova: 'acende o jardim' é poético e funciona com a foto. Se quiser deixar ainda mais claro para quem vê por 3 segundos, uma alternativa é 'Quando o sol baixa em Pipa, o *cobogó* pinta o jardim'."
+   ],
+   "previa": "relatorios/previas/2026-12-05/story-1530.jpg"
+  }
+ ]
+}
