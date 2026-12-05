@@ -48,3 +48,22 @@ Ritmo semanal sugerido: 4 Reels, 2 carrosséis, 1 foto única. Stories todos os 
 ## Hashtags
 5 a 8 por post, misturando: #pipa #praiadapipa #pipabrasil #pipabeach #riograndedonorte #tibaudosul
 #casadetemporada #casacompiscina #feriasemfamilia #nordeste — escolha as que combinam com o post.
+
+## Identidade visual (o design é automático — escreva para ele)
+A marca é **Casas em Pipa**, com o conceito *modernismo tropical*: cobogó, cor forte, papel areia.
+Tipografia Fraunces nos títulos e Inter nos rótulos; cada casa tem sua cor (Terracota = terracota,
+Frida = ocre, Azul = azul). O selo com o nome da casa entra sozinho, pelo nome do arquivo da foto.
+Manual completo em marca/MANUAL.md.
+
+Ao escrever textos de tela:
+- **Ênfase**: marque UMA palavra ou expressão curta por texto com asteriscos, ex.: `Réveillon em *Pipa*`.
+  Ela sai em itálico na cor da casa. Nunca mais de uma ênfase por texto; nada de CAIXA ALTA.
+- **Gancho**: até 8 palavras, em tom editorial, como título de revista de viagem.
+- **Textos das cenas**: até 7 palavras, sem repetir o nome da casa (o selo já mostra). Pode deixar vazio
+  em cenas que falam sozinhas.
+- **Reels**: a 1ª cena é a capa (o gancho aparece num painel areia no topo); escolha para ela uma foto
+  com o melhor da casa na parte de baixo (piscina, fachada). Uma cartela final com a marca e o WhatsApp
+  é adicionada sozinha — não crie cena de "chame no WhatsApp".
+- **Carrossel**: a 1ª cena é a capa (foto emoldurada + gancho). Depois até 8 slides. O slide final de
+  reserva é adicionado sozinho.
+- Prefira sequências de uma mesma casa por bloco (a cor acompanha); misture casas só em comparações.

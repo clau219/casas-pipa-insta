@@ -21,17 +21,17 @@ ESQUEMA = {
             "required": ["formato", "gancho", "cenas", "legenda", "hashtags"],
             "properties": {
                 "formato": {"type": "string", "enum": ["reels", "carrossel", "foto"]},
-                "gancho": {"type": "string", "description": "Texto da capa / primeiros 2 segundos, máx. 8 palavras"},
+                "gancho": {"type": "string", "description": "Texto da capa / primeiros 2 segundos, máx. 8 palavras, sem emojis; marque UMA ênfase com *asteriscos*"},
                 "cenas": {
                     "type": "array",
-                    "description": "reels: 4 a 8 cenas; carrossel: 3 a 10 slides; foto: 1",
+                    "description": "reels: 4 a 7 cenas (a 1ª é a capa); carrossel: capa + 2 a 8 slides; foto: 1. A cartela/slide final de reserva é automática.",
                     "items": {
                         "type": "object",
                         "additionalProperties": False,
                         "required": ["midia", "texto", "segundos"],
                         "properties": {
                             "midia": {"type": "string", "description": "Nome exato de um arquivo do catálogo"},
-                            "texto": {"type": "string", "description": "Texto na tela (pode ser vazio), máx. 12 palavras, sem emojis"},
+                            "texto": {"type": "string", "description": "Texto na tela (pode ser vazio), máx. 7 palavras, sem emojis; no máximo UMA ênfase com *asteriscos*"},
                             "segundos": {"type": "number", "description": "Duração da cena no Reels (1.5 a 4)"},
                         },
                     },
@@ -46,7 +46,7 @@ ESQUEMA = {
             "required": ["midia", "texto"],
             "properties": {
                 "midia": {"type": "string"},
-                "texto": {"type": "string", "description": "Texto na tela, máx. 15 palavras, sem emojis"},
+                "texto": {"type": "string", "description": "Texto na tela, máx. 12 palavras, sem emojis; no máximo UMA ênfase com *asteriscos*"},
             },
         },
     },

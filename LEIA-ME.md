@@ -5,7 +5,8 @@ Todo dia às 18h (Brasília), no GitHub Actions:
 1. **Aprende**: busca as métricas dos últimos posts (alcance, visualizações, salvamentos, compartilhamentos).
 2. **Planeja**: o Claude lê `estrategia.md`, `dados/casas.json`, o catálogo de mídia e o histórico, e decide
    o post do dia (Reels, carrossel ou foto) + um story: gancho, cenas, textos na tela, legenda e hashtags.
-3. **Produz**: monta o Reels (zoom nas fotos, trechos dos seus vídeos, texto, música) ou as imagens.
+3. **Produz**: monta o Reels, o carrossel ou o story com a identidade visual **Casas em Pipa**
+   (ver `marca/MANUAL.md`): painel de gancho, selo da casa, cobogó, cartela final com WhatsApp.
 4. **Publica**: coloca os arquivos num link público temporário (GitHub Pages) e publica pela API oficial
    do Instagram. Registra tudo em `dados/historico.json`.
 
@@ -51,6 +52,8 @@ Quando gostar, rode com modo **publicar**. A partir daí ele posta sozinho todo 
 ## Uso no dia a dia
 
 - **Mudar o tom, os temas, as regras**: edite `estrategia.md`.
+- **Mudar cores, fontes, layouts**: `agente/marca.py` e `agente/renderizar.py`; regere o painel com
+  `python -m agente.manual_marca`.
 - **Pedir um post específico**: Run workflow → modo publicar → campo "pedido"
   (ex.: "post sobre o Réveillon, ainda temos a Casa Azul livre").
 - **Vídeos seus**: coloque `.mp4` em `midia/videos/` (vertical, até ~100 MB) e, ao lado, um `.txt`

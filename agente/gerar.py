@@ -18,18 +18,18 @@ EXEMPLO = {
     "porque": "Plano de exemplo para testar a renderização.",
     "post": {
         "formato": "reels",
-        "gancho": "Uma casa com piscina a uma trilha do Madeiro",
+        "gancho": "Uma casa com piscina a uma trilha do *Madeiro*",
         "cenas": [
             {"midia": "terracota-piscina.jpg", "texto": "", "segundos": 2.2},
-            {"midia": "terracota-varanda-gourmet.jpg", "texto": "Varanda gourmet com mesa para 8", "segundos": 2.2},
-            {"midia": "terracota-sala-cozinha.jpg", "texto": "Sala e cozinha abertas para o jardim", "segundos": 2.2},
-            {"midia": "terracota-quarto-casal.jpg", "texto": "3 suítes com ar-condicionado", "segundos": 2.2},
-            {"midia": "terracota-jardim.jpg", "texto": "Casa Terracota · até 7 pessoas", "segundos": 2.6},
+            {"midia": "terracota-varanda-gourmet.jpg", "texto": "Varanda gourmet ao lado da *piscina*", "segundos": 2.2},
+            {"midia": "terracota-sala-cozinha.jpg", "texto": "Sala aberta para o *jardim*", "segundos": 2.2},
+            {"midia": "terracota-quarto-casal.jpg", "texto": "Quartos com *ar-condicionado*", "segundos": 2.2},
+            {"midia": "terracota-jardim.jpg", "texto": "Até *7 pessoas*", "segundos": 2.6},
         ],
         "legenda": "Teste de legenda.",
         "hashtags": ["#pipa", "#praiadapipa"],
     },
-    "story": {"midia": "frida-piscina.jpg", "texto": "Bom dia de Pipa ☀️"},
+    "story": {"midia": "frida-piscina.jpg", "texto": "Bom dia de *Pipa*"},
 }
 
 

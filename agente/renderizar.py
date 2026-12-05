@@ -1,26 +1,32 @@
 # -*- coding: utf-8 -*-
-"""Transforma o plano do dia em arquivos prontos para o Instagram.
+"""Transforma o plano do dia em peças com a identidade "Casas em Pipa" (ver agente/marca.py).
 
-- Foto/carrossel: JPG 1080x1350 (4:5) com texto sobreposto.
-- Reels: MP4 1080x1920, 30 fps, H.264 + AAC, com zoom lento nas fotos ("Ken Burns"),
-  trechos de vídeos seus e texto na tela. Se houver músicas em midia/musica, uma é usada.
-- Story: JPG ou MP4 1080x1920.
+- Reels 1080x1920: capa com painel areia + gancho em Fraunces e faixa de cobogó na cor da casa;
+  cenas com zoom lento, selo da casa e legenda que sobe suave; fotos horizontais viram "cartão";
+  transições em fade; cartela final com marca e WhatsApp.
+- Carrossel 1080x1350: capa editorial, slides com cartão de legenda e contador, slide final de reserva.
+- Story 1080x1920: foto + cartão areia com o texto.
 """
 import random
 import shutil
 import subprocess
 import tempfile
-import textwrap
 from pathlib import Path
 
-from PIL import Image, ImageDraw, ImageFont, ImageOps
+from PIL import Image, ImageDraw
 
-from .config import FONTES, FOTOS, MUSICA, VIDEOS
+from . import marca as M
+from .config import FOTOS, MUSICA, VIDEOS
 
 FPS = 30
-ASSINATURA = "@casafridapipa"
+W, H = 1080, 1920          # Reels / Story
+FW, FH = 1080, 1350        # feed 4:5
+MARGEM = 90
+TRANSICAO = 0.35
+FINAL_SEG = 2.8
 
 
+# ---------------- utilidades ----------------
 def ffmpeg_exe():
     exe = shutil.which("ffmpeg")
     if exe:
@@ -30,33 +36,9 @@ def ffmpeg_exe():
 
 
 def rodar(args):
-    r = subprocess.run([ffmpeg_exe(), "-y", "-loglevel", "error", *map(str, args)],
-                       capture_output=True, text=True)
+    r = subprocess.run([ffmpeg_exe(), "-y", "-loglevel", "error", *map(str, args)], capture_output=True, text=True)
     if r.returncode != 0:
         raise RuntimeError(f"ffmpeg falhou: {r.stderr[-1500:]}")
-
-
-def fonte(tamanho, negrito=True):
-    candidatos = sorted(FONTES.glob("*Bold*.ttf" if negrito else "*Regular*.ttf")) + sorted(FONTES.glob("*.ttf")) + [
-        Path("C:/Windows/Fonts/segoeuib.ttf" if negrito else "C:/Windows/Fonts/segoeui.ttf"),
-        Path("C:/Windows/Fonts/arialbd.ttf"),
-        Path("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"),
-    ]
-    for c in candidatos:
-        if c.exists():
-            f = ImageFont.truetype(str(c), tamanho)
-            try:  # fonte variável (Montserrat): escolhe o peso
-                f.set_variation_by_name("ExtraBold" if negrito else "Medium")
-            except (OSError, ValueError):
-                pass
-            return f
-    return ImageFont.load_default(size=tamanho)
-
-
-def sem_emoji(texto):
-    """A fonte da tela não tem emojis; eles ficam só na legenda."""
-    limpo = "".join(ch for ch in (texto or "") if ord(ch) < 0x2190 or 0x2190 <= ord(ch) < 0x2300 and ch in "→←")
-    return " ".join(limpo.split())
 
 
 def eh_video(nome):
@@ -67,95 +49,340 @@ def caminho(nome):
     return (VIDEOS if eh_video(nome) else FOTOS) / nome
 
 
-def recortar(img, w, h):
-    return ImageOps.fit(img.convert("RGB"), (w, h), Image.LANCZOS, centering=(0.5, 0.5))
+def abrir_foto(nome, tmp=None):
+    """Foto tratada (RGB). Para vídeo, usa um quadro do início."""
+    if eh_video(nome):
+        q = Path(tmp or tempfile.mkdtemp()) / "quadro.jpg"
+        rodar(["-ss", 0.8, "-i", caminho(nome), "-frames:v", 1, q])
+        return M.tratar_foto(Image.open(q))
+    return M.tratar_foto(Image.open(caminho(nome)))
 
 
-def camada_texto(w, h, texto, posicao="centro", tamanho=None, assinatura=True):
-    """PNG transparente com o texto numa faixa escura arredondada."""
-    camada = Image.new("RGBA", (w, h), (0, 0, 0, 0))
-    d = ImageDraw.Draw(camada)
-    texto = sem_emoji(texto)
+def vazio(w=W, h=H):
+    return Image.new("RGBA", (w, h), (0, 0, 0, 0))
+
+
+# ---------------- camadas do Reels ----------------
+def painel_gancho(gancho, cor, w=W, cor_txt=None):
+    """Painel areia no topo com o gancho. Devolve (RGBA w x H, altura do painel)."""
+    cor_txt = cor_txt or cor
+    ov = vazio(w)
+    d = ImageDraw.Draw(ov)
+    topo = 270                       # abaixo da interface do Instagram e dentro do recorte 3:4 da grade
+    alt_g = M.texto_rico(d, 0, 0, gancho, w - 2 * MARGEM, 94, M.TINTA, desenhar=False, max_linhas=4)
+    faixa = 72
+    ph = topo + 46 + 26 + alt_g + 40
+    d.rectangle([0, 0, w, ph], fill=M.AREIA + (255,))
+    M.rotulo(d, MARGEM, topo, M.LOCAL, 27, cor_txt)
+    M.texto_rico(d, MARGEM, topo + 46 + 26, gancho, w - 2 * MARGEM, 94, M.TINTA, cor_txt, max_linhas=4)
+    ov.alpha_composite(M.cobogo(w, faixa, faixa, cor, M.AREIA), (0, ph))
+    return ov, ph + faixa
+
+
+def legenda_sobre_foto(texto, casa, w=W):
+    """Selo da casa + legenda branca, alinhada à esquerda, acima da área dos botões."""
+    ov = vazio(w)
+    d = ImageDraw.Draw(ov)
+    texto = M.sem_emoji(texto)
+    larg = w - MARGEM - 170
+    alt_t = M.texto_rico(d, 0, 0, texto, larg, 76, M.BRANCO, desenhar=False, max_linhas=3) if texto else 0
+    base = 1470
+    y = base - alt_t
     if texto:
-        tam = tamanho or (88 if len(texto) < 28 else 72 if len(texto) < 50 else 60)
-        f = fonte(tam)
-        largura_max = int(w * 0.82)
-        chars = max(8, int(largura_max / (tam * 0.55)))
-        linhas = textwrap.wrap(texto, width=chars)[:5]
-        alt_linha = int(tam * 1.18)
-        caixa_w = max(d.textlength(l, font=f) for l in linhas) + 2 * int(tam * 0.5)
-        caixa_h = alt_linha * len(linhas) + int(tam * 0.7)
-        x0 = (w - caixa_w) / 2
-        y0 = {"topo": h * 0.14, "centro": h * 0.36 - caixa_h / 2, "base": h * 0.70 - caixa_h}[posicao]
-        d.rounded_rectangle([x0, y0, x0 + caixa_w, y0 + caixa_h], radius=int(tam * 0.4), fill=(20, 20, 20, 165))
-        y = y0 + int(tam * 0.32)
-        for l in linhas:
-            lw = d.textlength(l, font=f)
-            d.text(((w - lw) / 2, y), l, font=f, fill=(255, 255, 255, 255))
-            y += alt_linha
-    if assinatura:
-        fa = fonte(34)
-        aw = d.textlength(ASSINATURA, font=fa)
-        d.text(((w - aw) / 2, h - (h * 0.075 if h > 1500 else 70)), ASSINATURA, font=fa,
-               fill=(255, 255, 255, 220), stroke_width=2, stroke_fill=(0, 0, 0, 120))
-    return camada
+        ov = M.texto_com_sombra(w, H, lambda dd: M.texto_rico(dd, MARGEM, y, texto, larg, 76, M.BRANCO, M.AREIA, max_linhas=3))
+        d = ImageDraw.Draw(ov)
+    if casa:
+        M.selo(d, MARGEM, y - 76, M.CASAS[casa]["nome"], M.cor_da_casa(casa), 25)
+    return ov
 
 
-def imagem_com_texto(nome_foto, texto, destino, w=1080, h=1350, posicao="centro"):
-    base = recortar(Image.open(caminho(nome_foto)), w, h).convert("RGBA")
-    base.alpha_composite(camada_texto(w, h, texto, posicao))
-    base.convert("RGB").save(destino, quality=92)
-    return destino
+def fundo_foto_cheia(foto, escala=2, w=W, h=H):
+    """Foto em tela cheia (2x para o zoom ficar liso) com degradê embaixo para a legenda."""
+    big = M.recortar(foto, w * escala, h * escala).convert("RGBA")
+    big.alpha_composite(M.degrade(w * escala, h * escala, int(h * escala * 0.38), h * escala, 205))
+    return big.convert("RGB")
 
 
-# ---------------- Reels ----------------
-def _cena_foto(foto, overlay, seg, destino, idx):
-    frames = int(seg * FPS)
-    zin = idx % 2 == 0  # alterna aproximar / afastar
-    z = f"min(1+0.12*on/{frames},1.12)" if zin else f"max(1.12-0.12*on/{frames},1.0)"
-    filtro = (f"[0:v]scale=1440:2560:force_original_aspect_ratio=increase,crop=1440:2560,"
-              f"zoompan=z='{z}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s=1080x1920:fps={FPS},"
-              f"format=yuv420p[bg];[bg][1:v]overlay=0:0,setsar=1,format=yuv420p[v]")
-    rodar(["-loop", "1", "-i", foto, "-i", overlay, "-filter_complex", filtro, "-map", "[v]",
-           "-frames:v", frames, "-r", FPS, "-c:v", "libx264", "-pix_fmt", "yuv420p", "-color_range", "tv", "-preset", "medium", "-crf", "20", "-an", destino])
+def fundo_cartao(foto, texto, casa, escala=2):
+    """Foto horizontal: cartão arredondado sobre areia com cobogó suave + legenda escura."""
+    cor = M.cor_da_casa(casa)
+    s = escala
+    img = Image.new("RGBA", (W * s, H * s), M.AREIA + (255,))
+    pad = M.cobogo(W * s, H * s, 150 * s, M.AREIA_2, M.AREIA)
+    img.alpha_composite(pad)
+    veu = Image.new("RGBA", (W * s, H * s), M.AREIA + (150,))
+    img.alpha_composite(veu)
+    cw = 940 * s
+    ch = min(int(cw / (foto.width / foto.height)), 760 * s)
+    x, y = (W * s - cw) // 2, 430 * s
+    M.colar_com_sombra(img, M.cartao_foto(foto, cw, ch, 34 * s), x, y, 30 * s, 80)
+    d = ImageDraw.Draw(img)
+    ty = y + ch + 70 * s
+    if casa:
+        _, sh = M.selo(d, x, ty, M.CASAS[casa]["nome"], cor, 25 * s)
+        ty += sh + 30 * s
+    if texto:
+        M.texto_rico(d, x, ty, texto, cw, 74 * s, M.TINTA, M.cor_texto_da_casa(casa), max_linhas=3)
+    return img.convert("RGB")
 
 
-def _cena_video(video, overlay, seg, destino, inicio=0):
-    filtro = (f"[0:v]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps={FPS},"
-              f"format=yuv420p[bg];[bg][1:v]overlay=0:0,setsar=1,format=yuv420p[v]")
-    rodar(["-ss", inicio, "-t", seg, "-i", video, "-i", overlay, "-filter_complex", filtro, "-map", "[v]",
-           "-r", FPS, "-c:v", "libx264", "-pix_fmt", "yuv420p", "-color_range", "tv", "-preset", "medium", "-crf", "20", "-an", destino])
+def cartela_final(cor=M.TERRACOTA, w=W, h=H, escala=1):
+    s = escala
+    img = Image.new("RGBA", (w * s, h * s), M.AREIA + (255,))
+    faixa = 560 * s
+    img.alpha_composite(M.cobogo(w * s, faixa, 135 * s, cor, M.AREIA), (0, 0))
+    img.alpha_composite(M.degrade(w * s, faixa, 0, faixa, 255, M.AREIA), (0, 0))
+    d = ImageDraw.Draw(img)
+    cx = w * s // 2
+    tam = 150 * s
+    img.alpha_composite(M.simbolo(tam, M.TERRACOTA, M.AREIA), (cx - tam // 2, 600 * s))
+    y = 600 * s + tam + 50 * s
+    M.texto_rico(d, 0, y, "Casas em *Pipa*", w * s, 104 * s, M.TINTA, M.TERRACOTA, "centro", 540)
+    y += 150 * s
+    lw = M.rotulo(d, 0, 0, "CONDOMÍNIO PIPA NATUREZA", 27 * s, desenhar=False)
+    M.rotulo(d, (w * s - lw) / 2, y, "CONDOMÍNIO PIPA NATUREZA", 27 * s, M.TINTA_2)
+    y += 110 * s
+    f = M.sans(40 * s, 650)
+    txt = "Reserve direto pelo WhatsApp"
+    bw = d.textlength(txt, font=f) + 110 * s
+    d.rounded_rectangle([cx - bw / 2, y, cx + bw / 2, y + 108 * s], radius=54 * s, fill=M.TERRACOTA)
+    d.text((cx - d.textlength(txt, font=f) / 2, y + 28 * s), txt, font=f, fill=M.BRANCO)
+    y += 150 * s
+    f2 = M.serifa(66 * s, 500)
+    d.text((cx - d.textlength(M.WHATSAPP, font=f2) / 2, y), M.WHATSAPP, font=f2, fill=M.TINTA)
+    y += 110 * s
+    f3 = M.sans(32 * s, 500)
+    t3 = f"link na bio  ·  {M.ARROBA}"
+    d.text((cx - d.textlength(t3, font=f3) / 2, y), t3, font=f3, fill=M.TINTA_2)
+    return img.convert("RGB")
 
 
-def reels(cenas, destino, gancho=""):
-    tmp = Path(tempfile.mkdtemp())
-    partes = []
-    for i, c in enumerate(cenas):
-        texto = c["texto"] or (gancho if i == 0 else "")
-        ov = tmp / f"ov{i}.png"
-        camada_texto(1080, 1920, texto, "topo" if i == 0 else "centro").save(ov)
-        parte = tmp / f"p{i}.mp4"
-        if eh_video(c["midia"]):
-            _cena_video(caminho(c["midia"]), ov, c["segundos"], parte)
-        else:
-            _cena_foto(caminho(c["midia"]), ov, c["segundos"], parte, i)
-        partes.append(parte)
-    lista = tmp / "lista.txt"
-    lista.write_text("".join(f"file '{p.as_posix()}'\n" for p in partes), encoding="utf-8")
-    mudo = tmp / "mudo.mp4"
-    rodar(["-f", "concat", "-safe", "0", "-i", lista, "-c", "copy", mudo])
-    total = sum(c["segundos"] for c in cenas)
+# ---------------- ffmpeg: partes e montagem ----------------
+def _parte_imagem(fundo_png, seg, destino, idx, ov_estatico=None, ov_anim=None):
+    frames = int(round(seg * FPS))
+    zin = idx % 2 == 0
+    z = f"1+0.07*on/{frames}" if zin else f"1.07-0.07*on/{frames}"
+    entradas = ["-loop", "1", "-framerate", FPS, "-i", fundo_png]
+    filtro = (f"[0:v]zoompan=z='{z}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s={W}x{H}:fps={FPS},"
+              f"setsar=1,format=yuv420p[bg]")
+    filtro, entradas = _overlays(filtro, entradas, ov_estatico, ov_anim, seg, 1)
+    rodar([*entradas, "-filter_complex", filtro, "-map", "[v]", "-frames:v", frames, "-r", FPS,
+           "-c:v", "libx264", "-pix_fmt", "yuv420p", "-color_range", "tv", "-preset", "medium", "-crf", "18", "-an", destino])
+
+
+def _parte_video(video, seg, destino, ov_estatico=None, ov_anim=None, inicio=0):
+    frames = int(round(seg * FPS))
+    entradas = ["-ss", inicio, "-t", seg + 0.5, "-i", video]
+    filtro = (f"[0:v]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},"
+              f"eq=contrast=1.04:saturation=1.08,setsar=1,format=yuv420p[bg]")
+    filtro, entradas = _overlays(filtro, entradas, ov_estatico, ov_anim, seg, 1)
+    rodar([*entradas, "-filter_complex", filtro, "-map", "[v]", "-frames:v", frames, "-r", FPS,
+           "-c:v", "libx264", "-pix_fmt", "yuv420p", "-color_range", "tv", "-preset", "medium", "-crf", "18", "-an", destino])
+
+
+def _overlays(filtro, entradas, ov_estatico, ov_anim, seg, n):
+    atual = "bg"
+    if ov_estatico:
+        entradas += ["-loop", "1", "-framerate", FPS, "-t", seg + 0.5, "-i", ov_estatico]
+        filtro += f";[{n}:v]format=rgba[os];[{atual}][os]overlay=0:0:format=auto[b{n}]"
+        atual = f"b{n}"
+        n += 1
+    if ov_anim:
+        # legenda entra com fade e sobe 36 px (0,25 s -> 0,75 s)
+        entradas += ["-loop", "1", "-framerate", FPS, "-t", seg + 0.5, "-i", ov_anim]
+        filtro += (f";[{n}:v]format=rgba,fade=t=in:st=0.25:d=0.5:alpha=1[oa];"
+                   f"[{atual}][oa]overlay=x=0:y='36*pow(max(0,1-max(0,t-0.25)/0.5),2)':format=auto[b{n}]")
+        atual = f"b{n}"
+    filtro += f";[{atual}]format=yuv420p[v]"
+    return filtro, entradas
+
+
+def _juntar(partes, duracoes, destino):
+    """Encadeia as partes com fade e põe o áudio (música ou silêncio)."""
+    tmp = Path(destino).parent
+    entradas, filtro = [], []
+    for p in partes:
+        entradas += ["-i", p]
+    anterior, acum = "0:v", duracoes[0]
+    for k in range(1, len(partes)):
+        off = acum - k * TRANSICAO
+        filtro.append(f"[{anterior}][{k}:v]xfade=transition=fade:duration={TRANSICAO}:offset={off:.3f}[x{k}]")
+        anterior, acum = f"x{k}", acum + duracoes[k]
+    total = sum(duracoes) - TRANSICAO * (len(partes) - 1)
+    mudo = tmp / "_mudo.mp4"
+    if len(partes) > 1:
+        rodar([*entradas, "-filter_complex", ";".join(filtro), "-map", f"[{anterior}]", "-r", FPS,
+               "-c:v", "libx264", "-pix_fmt", "yuv420p", "-color_range", "tv", "-preset", "medium", "-crf", "19", mudo])
+    else:
+        shutil.copy(partes[0], mudo)
     musicas = [m for m in MUSICA.glob("*") if m.suffix.lower() in (".mp3", ".m4a", ".wav", ".aac")]
     if musicas:
         audio = ["-i", random.choice(musicas)]
-        af = f"afade=t=in:d=0.5,afade=t=out:st={max(0, total - 1.2):.2f}:d=1.2"
+        af = f"afade=t=in:d=0.4,afade=t=out:st={max(0, total - 1.5):.2f}:d=1.5"
     else:
         audio = ["-f", "lavfi", "-i", "anullsrc=channel_layout=stereo:sample_rate=48000"]
         af = "anull"
     rodar(["-i", mudo, *audio, "-map", "0:v", "-map", "1:a", "-af", af, "-t", f"{total:.2f}",
-           "-c:v", "copy", "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-movflags", "+faststart", destino])
+           "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-movflags", "+faststart", destino])
+    mudo.unlink(missing_ok=True)
+    return total
+
+
+def reels(cenas, destino, gancho="", com_final=True):
+    tmp = Path(tempfile.mkdtemp())
+    partes, duracoes = [], []
+    casa_principal = next((M.casa_da_midia(c["midia"]) for c in cenas if M.casa_da_midia(c["midia"])), "")
+    cor_gancho = M.cor_da_casa(casa_principal)
+    for i, c in enumerate(cenas):
+        seg = float(c["segundos"]) + (TRANSICAO if i else 0)
+        casa = M.casa_da_midia(c["midia"])
+        parte = tmp / f"p{i}.mp4"
+        ov_e = ov_a = None
+        if i == 0 and gancho:
+            ov, _ = painel_gancho(gancho, cor_gancho, cor_txt=M.cor_texto_da_casa(casa_principal))
+            ov_e = tmp / f"ove{i}.png"
+            ov.save(ov_e)
+        if eh_video(c["midia"]):
+            if not (i == 0 and gancho):
+                g = M.degrade(W, H, int(H * 0.38), H, 205)
+                ov_e = tmp / f"ove{i}.png"
+                g.save(ov_e)
+                ov_a = tmp / f"ova{i}.png"
+                legenda_sobre_foto(c["texto"], casa).save(ov_a)
+            _parte_video(caminho(c["midia"]), seg, parte, ov_e, ov_a)
+        else:
+            foto = abrir_foto(c["midia"])
+            fundo = tmp / f"bg{i}.png"
+            if i == 0 and gancho:
+                M.recortar(foto, W * 2, H * 2).save(fundo)
+            elif M.eh_paisagem(foto):
+                fundo_cartao(foto, c["texto"], casa).save(fundo)
+            else:
+                fundo_foto_cheia(foto).save(fundo)
+                ov_a = tmp / f"ova{i}.png"
+                legenda_sobre_foto(c["texto"], casa).save(ov_a)
+            _parte_imagem(fundo, seg, parte, i, ov_e, ov_a)
+        partes.append(parte)
+        duracoes.append(seg)
+    if com_final:
+        fundo = tmp / "final.png"
+        cartela_final(cor_gancho, escala=2).save(fundo)
+        parte = tmp / "pfinal.mp4"
+        _parte_imagem(fundo, FINAL_SEG + TRANSICAO, parte, 1)
+        partes.append(parte)
+        duracoes.append(FINAL_SEG + TRANSICAO)
+    _juntar(partes, duracoes, destino)
     shutil.rmtree(tmp, ignore_errors=True)
     return destino
+
+
+def capa_reels(cenas, gancho, destino):
+    """Capa = primeiro quadro (foto + painel). O painel fica dentro do recorte 3:4 da grade."""
+    primeira = cenas[0]["midia"]
+    casa = next((M.casa_da_midia(c["midia"]) for c in cenas if M.casa_da_midia(c["midia"])), "")
+    base = M.recortar(abrir_foto(primeira), W, H).convert("RGBA")
+    ov, _ = painel_gancho(gancho, M.cor_da_casa(casa), cor_txt=M.cor_texto_da_casa(casa))
+    base.alpha_composite(ov)
+    base.convert("RGB").save(destino, quality=93)
+
+
+# ---------------- feed (carrossel / foto) ----------------
+def slide_capa(nome_foto, titulo, destino, cor, carrossel=True):
+    img = Image.new("RGBA", (FW, FH), M.AREIA + (255,))
+    d = ImageDraw.Draw(img)
+    foto = abrir_foto(nome_foto)
+    x, y, cw, ch = 60, 60, FW - 120, 760
+    M.colar_com_sombra(img, M.cartao_foto(foto, cw, ch, 30), x, y, 24, 60)
+    ty = y + ch + 54
+    M.rotulo(d, MARGEM - 10, ty, M.LOCAL, 25, cor)
+    M.texto_rico(d, MARGEM - 10, ty + 50, titulo, FW - 2 * MARGEM + 20, 80, M.TINTA, cor, max_linhas=3)
+    M.assinatura(img, MARGEM - 10, FH - 108, 54)
+    if carrossel:
+        f = M.sans(28, 600)
+        t = "arraste  →"
+        d.text((FW - MARGEM + 10 - d.textlength(t, font=f), FH - 96), t, font=f, fill=M.TINTA_2)
+    img.convert("RGB").save(destino, quality=93)
+
+
+def slide_interno(nome_foto, texto, destino, n, total):
+    casa = M.casa_da_midia(nome_foto)
+    cor = M.cor_da_casa(casa)
+    foto = abrir_foto(nome_foto)
+    img = M.recortar(foto, FW, FH).convert("RGBA")
+    d = ImageDraw.Draw(img)
+    # contador
+    f = M.sans(26, 650)
+    t = f"{n}/{total}"
+    tw = d.textlength(t, font=f)
+    d.rounded_rectangle([FW - 60 - tw - 40, 56, FW - 60, 56 + 54], radius=27, fill=M.AREIA + (235,))
+    d.text((FW - 60 - tw - 20, 68), t, font=f, fill=M.TINTA)
+    texto = M.sem_emoji(texto)
+    if texto or casa:
+        larg = FW - 2 * 60 - 2 * 44
+        alt_t = M.texto_rico(d, 0, 0, texto, larg, 58, M.TINTA, desenhar=False, max_linhas=3) if texto else 0
+        alt_card = 44 + (62 if casa else 0) + alt_t + 34
+        y0 = FH - 60 - alt_card
+        card = Image.new("RGBA", (FW - 120, alt_card), (0, 0, 0, 0))
+        ImageDraw.Draw(card).rounded_rectangle([0, 0, FW - 121, alt_card - 1], radius=28, fill=M.AREIA + (246,))
+        M.colar_com_sombra(img, card, 60, y0, 22, 70)
+        d = ImageDraw.Draw(img)
+        yy = y0 + 40
+        if casa:
+            M.selo(d, 60 + 44, yy, M.CASAS[casa]["nome"], cor, 22)
+            yy += 62
+        if texto:
+            M.texto_rico(d, 60 + 44, yy, texto, larg, 58, M.TINTA, M.cor_texto_da_casa(casa), max_linhas=3)
+    img.convert("RGB").save(destino, quality=93)
+
+
+def slide_final(destino, cor=M.TERRACOTA):
+    img = cartela_final(cor, FW, 1920, 1)
+    # recorta a cartela vertical para 4:5 mantendo o miolo
+    img = img.crop((0, 330, FW, 330 + FH))
+    img.save(destino, quality=93)
+
+
+# ---------------- story ----------------
+def story(nome, texto, pasta):
+    casa = M.casa_da_midia(nome)
+    cor = M.cor_texto_da_casa(casa)
+    ov = vazio()
+    d = ImageDraw.Draw(ov)
+    texto = M.sem_emoji(texto)
+    larg = W - 2 * 70 - 2 * 56
+    alt_t = M.texto_rico(d, 0, 0, texto, larg, 70, M.TINTA, desenhar=False, max_linhas=4) if texto else 0
+    alt_card = 56 + 48 + alt_t + 40 + 60 + 50
+    y0 = 1640 - alt_card
+    card = Image.new("RGBA", (W - 140, alt_card), (0, 0, 0, 0))
+    ImageDraw.Draw(card).rounded_rectangle([0, 0, W - 141, alt_card - 1], radius=34, fill=M.AREIA + (248,))
+    M.colar_com_sombra(ov, card, 70, y0, 26, 80)
+    d = ImageDraw.Draw(ov)
+    yy = y0 + 56
+    M.rotulo(d, 70 + 56, yy, M.CASAS[casa]["nome"] if casa else M.LOCAL, 26, cor)
+    yy += 48
+    if texto:
+        M.texto_rico(d, 70 + 56, yy, texto, larg, 70, M.TINTA, cor, max_linhas=4)
+    yy += alt_t + 30
+    M.onda(d, 70 + 56, yy + 4, 120, cor, 5, 40, 4)
+    f = M.sans(28, 600)
+    t = f"link na bio  ·  {M.ARROBA}"
+    d.text((70 + 56 + 150, yy - 12), t, font=f, fill=M.TINTA_2)
+    # símbolo no topo
+    ov.alpha_composite(M.simbolo(76, M.TERRACOTA, M.AREIA), (70, 190))
+
+    if eh_video(nome):
+        tmp = Path(tempfile.mkdtemp())
+        ovp = tmp / "ov.png"
+        ov.save(ovp)
+        _parte_video(caminho(nome), 8, tmp / "s.mp4", ovp)
+        _juntar([tmp / "s.mp4"], [8], pasta / "story.mp4")
+        shutil.rmtree(tmp, ignore_errors=True)
+        return {"arquivo": "story.mp4", "video": True}
+    base = M.recortar(abrir_foto(nome), W, H).convert("RGBA")
+    base.alpha_composite(M.degrade(W, H, 0, 420, 120, topo=True))
+    base.alpha_composite(ov)
+    base.convert("RGB").save(pasta / "story.jpg", quality=93)
+    return {"arquivo": "story.jpg", "video": False}
 
 
 # ---------------- tudo ----------------
@@ -164,42 +391,32 @@ def renderizar(plano, pasta):
     pasta = Path(pasta)
     pasta.mkdir(parents=True, exist_ok=True)
     post = plano["post"]
+    cenas = post["cenas"]
     pecas = {"post": {"formato": post["formato"], "arquivos": []}, "story": {}}
+    casa_principal = next((M.casa_da_midia(c["midia"]) for c in cenas if M.casa_da_midia(c["midia"])), "")
+    cor = M.cor_texto_da_casa(casa_principal)
 
     if post["formato"] == "reels":
-        reels(post["cenas"], pasta / "reels.mp4", post["gancho"])
-        primeira = post["cenas"][0]["midia"]
-        if eh_video(primeira):
-            rodar(["-ss", 0.5, "-i", caminho(primeira), "-frames:v", 1, pasta / "capa_base.jpg"])
-            primeira_img = pasta / "capa_base.jpg"
-        else:
-            primeira_img = caminho(primeira)
-        base = recortar(Image.open(primeira_img), 1080, 1920).convert("RGBA")
-        base.alpha_composite(camada_texto(1080, 1920, post["gancho"], "centro"))
-        base.convert("RGB").save(pasta / "capa.jpg", quality=92)
-        (pasta / "capa_base.jpg").unlink(missing_ok=True)
+        reels(cenas, pasta / "reels.mp4", post["gancho"])
+        capa_reels(cenas, post["gancho"], pasta / "capa.jpg")
         pecas["post"]["arquivos"] = ["reels.mp4"]
         pecas["post"]["capa"] = "capa.jpg"
+    elif post["formato"] == "foto":
+        slide_capa(cenas[0]["midia"], post["gancho"] or cenas[0]["texto"], pasta / "slide01.jpg", cor, carrossel=False)
+        pecas["post"]["arquivos"] = ["slide01.jpg"]
     else:
-        for i, c in enumerate(post["cenas"]):
-            nome = f"slide{i + 1:02d}.jpg"
-            texto = c["texto"] or (post["gancho"] if i == 0 else "")
-            if eh_video(c["midia"]):
-                rodar(["-ss", 1, "-i", caminho(c["midia"]), "-frames:v", 1, pasta / "tmp.jpg"])
-                foto_tmp = pasta / "tmp.jpg"
-                base = recortar(Image.open(foto_tmp), 1080, 1350).convert("RGBA")
-                base.alpha_composite(camada_texto(1080, 1350, texto, "centro" if i == 0 else "base"))
-                base.convert("RGB").save(pasta / nome, quality=92)
-                foto_tmp.unlink()
-            else:
-                imagem_com_texto(c["midia"], texto, pasta / nome, posicao="centro" if i == 0 else "base")
+        internas = cenas[1:9]                     # capa + até 8 internas + slide final = 10
+        total = len(internas) + 2
+        slide_capa(cenas[0]["midia"], post["gancho"], pasta / "slide01.jpg", cor)
+        pecas["post"]["arquivos"].append("slide01.jpg")
+        for i, c in enumerate(internas):
+            nome = f"slide{i + 2:02d}.jpg"
+            slide_interno(c["midia"], c["texto"], pasta / nome, i + 2, total)
             pecas["post"]["arquivos"].append(nome)
+        nome = f"slide{total:02d}.jpg"
+        slide_final(pasta / nome, cor)
+        pecas["post"]["arquivos"].append(nome)
 
     st = plano["story"]
-    if eh_video(st["midia"]):
-        reels([{"midia": st["midia"], "texto": st["texto"], "segundos": 8}], pasta / "story.mp4")
-        pecas["story"] = {"arquivo": "story.mp4", "video": True}
-    else:
-        imagem_com_texto(st["midia"], st["texto"], pasta / "story.jpg", 1080, 1920, "centro")
-        pecas["story"] = {"arquivo": "story.jpg", "video": False}
+    pecas["story"] = story(st["midia"], st["texto"], pasta)
     return pecas
