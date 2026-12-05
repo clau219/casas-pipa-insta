@@ -157,5 +157,17 @@
   "media_id": "18112566392204060",
   "excluido": true,
   "excluido_motivo": "story sem contexto (Tapas em cartão só de texto); apagado a pedido em 05/12/2026"
+ },
+ {
+  "data": "2026-12-05T19:28:43.907402-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: detalhe-da-casa",
+  "gancho": "Quando o sol baixa em Pipa, o *cobogó* acende o jardim",
+  "midias": [
+   "terracota-jardim.jpg"
+  ],
+  "media_id": "18120340742171620",
+  "slot": "2026-12-05 15:30"
  }
 ]
