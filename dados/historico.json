@@ -52,7 +52,11 @@
    "terracota-jardim.jpg"
   ],
   "media_id": "18130745671663918",
-  "permalink": "https://www.instagram.com/reel/Dgkf1uZh2ni/"
+  "permalink": "https://www.instagram.com/reel/Dgkf1uZh2ni/",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-05T11:31:06.519303-03:00",
@@ -63,6 +67,40 @@
   "midias": [
    "terracota-caminho.jpg"
   ],
-  "media_id": "18030815669927095"
+  "media_id": "18030815669927095",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
+ },
+ {
+  "data": "2026-12-05T11:37:56.392068-03:00",
+  "tipo": "post",
+  "formato": "carrossel",
+  "pilar": "Planejamento",
+  "gancho": "Janeiro em Pipa: datas *ainda livres*",
+  "legenda": "Janeiro em Pipa ainda tem espaço ☀️\n\nSeparamos as janelas que seguem livres nas nossas 3 casas, todas no Condomínio Pipa Natureza, com trilha até a Praia do Madeiro:\n\n• Casa Terracota (até 7 pessoas): de 10 a 16/01 e de 31/01 a 13/02, emendando o Carnaval\n• Casa Frida (até 8 pessoas): de 03 a 07/01 ",
+  "midias": [
+   "terracota-varanda-gourmet.jpg",
+   "terracota-sala-cozinha.jpg",
+   "terracota-cobogo.jpg",
+   "frida-piscina-casa.jpg",
+   "frida-area-externa.jpg",
+   "azul-piscina.jpg",
+   "azul-suite-2.jpg"
+  ],
+  "media_id": "18022505588976180",
+  "permalink": "https://www.instagram.com/p/DgkgsE-j8_1/"
+ },
+ {
+  "data": "2026-12-05T11:38:16.601698-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story",
+  "gancho": "04 a 14/01: *10 noites* livres. Veja o feed",
+  "midias": [
+   "azul-fachada.jpg"
+  ],
+  "media_id": "18123413618073603"
  }
 ]
