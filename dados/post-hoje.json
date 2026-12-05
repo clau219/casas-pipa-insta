@@ -1,0 +1,43 @@
+{
+ "data": "2026-12-05",
+ "plano": {
+  "pilar": "Cabe a sua turma",
+  "porque": "Vende a janela livre mais próxima (Casa Azul, 05 a 14/12, a partir de R$ 500). Como hoje já saíram 4 posts em lote, ela vai só como story às 18h e a foto fica guardada para o feed, com o desvio registrado na planilha.",
+  "post": {
+   "formato": "foto",
+   "gancho": "Seis pessoas, uma piscina, *dezembro* em Pipa",
+   "cenas": [
+    {
+     "midia": "azul-piscina.jpg",
+     "texto": "Ainda livre de *05 a 14/12*",
+     "segundos": 3.0
+    }
+   ],
+   "legenda": "Dezembro ainda tem espaço para uma escapada a Pipa antes da correria das festas ☀️\n\nA Casa Azul está livre de 05 a 14/12. As diárias nessa janela começam em R$ 500, com mínimo de 2 noites e sem taxa de limpeza na reserva direta.\n\nCabem até 6 pessoas: são 3 suítes, cada uma com banheiro próprio e ar-condicionado (2 camas de casal e 2 de solteiro). Ideal para dois casais com amigos ou para a família inteira.\n\nTem piscina privativa cercada de jardim, varanda com mesa para comer ao ar livre, churrasqueira e cervejeira na cozinha. Fica no Condomínio Pipa Natureza, com trilha de uns 20 minutos até a Praia do Madeiro, onde o mar é calmo e é comum ver golfinhos 🐬\n\nCom quem você viria? Marca essa turma aqui embaixo.\n\nO calendário muda rápido: chama no WhatsApp (84) 99111-8864 para confirmar as datas e fechar direto com a gente.",
+   "hashtags": [
+    "#pipa",
+    "#praiadapipa",
+    "#casadetemporada",
+    "#casacompiscina",
+    "#riograndedonorte",
+    "#tibaudosul",
+    "#nordeste"
+   ]
+  },
+  "story": {
+   "midia": "azul-sala-estar.jpg",
+   "texto": "Escapada até 14/12: Casa Azul livre para 6. *Chama no WhatsApp*"
+  },
+  "ata": [
+   "Estrategista: pauta do dia — A Casa Azul está livre de 05/12 a 14/12 para uma escapada de dezembro, para até 6 pessoas, com diárias a partir de R$ 500.",
+   "Redator: foto · \"Seis pessoas, uma piscina, *dezembro* em Pipa\"",
+   "Revisor (rodada 1): aprovou — obs.: Nenhum problema grave. Conferi os fatos: 6 hóspedes, 3 suítes com banheiro e ar, 2 camas de casal e 2 de solteiro, piscina com jardim, varanda com mesa, churrasqueira, cervejeira, trilha de cerca de 20 min até o Madeiro, mar calmo e golfinhos. Conferi também o calendário: a Casa Azul está livre de 05/12 a 14/12, a partir de R$ 500, com mínimo de 2 noites e sem taxa de limpeza na reserva direta. Estão certos ainda o WhatsApp, o número de palavras e de ênfases e a combinação do texto com cada foto. | Sugestão de gosto (cena 1): a janela começa hoje (05/12). Se o post sair às 18h, 'de 05 a 14/12' já nasce com um dia quase passado. Considere trocar por 'Ainda livre *até 14/12*' (5 palavras). | Sugestão de gosto (story): o texto fala de disponibilidade sobre a foto da sala. Funciona, mas a sala com vista para a piscina pede algo como 'Sala aberta para a piscina, livre até 14/12. *Chama no WhatsApp*' (11 palavras), que liga o texto à imagem. | Sugestão de gosto (legenda): 'Ideal para dois casais com amigos' ficou um pouco vago. Algo como 'Ideal para dois casais e mais dois amigos, ou para a família inteira' deixa claro como as 6 pessoas se dividem nas camas.",
+   "Diretor de arte (rodada 1): aprovou, nota 8/10 — Story (sugestão, não bloqueia): azul-sala-estar.jpg é sem graça para um story de venda. Metade do quadro é teto com viga, a piscina aparece pequena pela janela, o frigobar vermelho está cortado na borda e a porta de vidro escura pesa. Trocar por azul-piscina-jardim.jpg, que é vertical e põe a piscina em destaque sem repetir a foto do feed. | Slide 1 (gosto): a foto da piscina ao entardecer funciona bem como capa. A lente grande-angular deixa a borda da piscina um pouco distorcida, mas não exige troca. | Slide 1: o texto planejado da cena ('Ainda livre de 05 a 14/12') não aparece na peça. Confirmar que as datas vão na legenda, porque são o principal argumento de urgência."
+  ],
+  "gerado_em": "2026-12-05T13:08:14.820963-03:00",
+  "previas": [
+   "relatorios/previas/2026-12-05/post-01.jpg",
+   "relatorios/previas/2026-12-05/post-02.jpg"
+  ]
+ }
+}
