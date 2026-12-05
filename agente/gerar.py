@@ -63,6 +63,7 @@ def agencia(historico, extra="", rodadas=3):
 
     catalogo = catalogo_midia()
     pauta = pauta_de_hoje()
+    pedidos_arte = []
     ata = [f"Estrategista: {'pauta do dia — ' + pauta['tema'] if pauta else 'sem pauta para hoje; redator decidiu'}"]
     plano = planejar(historico, extra, pauta)
     ata.append(f"Redator: {plano['post']['formato']} · \"{plano['post']['gancho']}\"")
@@ -79,12 +80,13 @@ def agencia(historico, extra="", rodadas=3):
         ata.append(f"Revisor (rodada {rodada}): aprovou" + (" — obs.: " + " | ".join(rev["problemas"]) if rev["problemas"] else ""))
 
         _renderizar(plano)
-        arte = avaliar(plano, SAIDA, catalogo)
+        arte = avaliar(plano, SAIDA, catalogo, pedidos_arte)
         if arte["aprovado"] or ultima:
             situacao = "aprovou" if arte["aprovado"] else "NÃO aprovou, mas é a última rodada: segue com aviso"
             ata.append(f"Diretor de arte (rodada {rodada}): {situacao}, nota {arte['nota']}/10"
                        + (" — " + " | ".join(arte["problemas"]) if arte["problemas"] else ""))
             return plano, ata
+        pedidos_arte = arte["problemas"]
         ata.append(f"Diretor de arte (rodada {rodada}): pediu ajustes, nota {arte['nota']}/10 — " + " | ".join(arte["problemas"]))
         plano = planejar(historico, extra, pauta, correcoes="\n".join(f"- {p}" for p in arte["problemas"]), anterior=plano)
         ata.append(f"Redator reescreveu: \"{plano['post']['gancho']}\"")

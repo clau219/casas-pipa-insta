@@ -33,7 +33,12 @@ Reprove (aprovado=false) se houver algo que um bom diretor de arte não deixaria
 - capa fraca: no Reels, o melhor da casa (piscina, fachada) precisa aparecer abaixo do painel do gancho;
 - sequência confusa (casas misturadas sem motivo, ordem sem lógica).
 Detalhes de gosto não reprovam: aprove e, se quiser, liste sugestões.
-Para trocar foto, cite o nome exato de um arquivo do CATÁLOGO. Seja curto e concreto."""
+Para trocar foto, cite o nome exato de um arquivo do CATÁLOGO, de preferência vertical e sem a marca de \
+baixa resolução. Seja curto e concreto.
+
+Contexto fixo: @casafridapipa é o perfil único das 3 casas (Terracota, Frida e Azul) e aparece em todas as \
+peças, isso está certo. Se você já pediu ajustes numa rodada anterior, seja coerente com o que pediu: não \
+peça de volta uma foto que você mesmo mandou trocar."""
 
 
 def _quadros_reels(plano, pasta):
@@ -49,7 +54,7 @@ def _quadros_reels(plano, pasta):
     return quadros
 
 
-def avaliar(plano, pasta, catalogo):
+def avaliar(plano, pasta, catalogo, pedidos_anteriores=None):
     pasta = Path(pasta)
     pecas = plano["pecas"]
     fmt = pecas["post"]["formato"]
@@ -66,8 +71,10 @@ def avaliar(plano, pasta, catalogo):
     for rotulo, arq in imagens:
         if Path(arq).exists():
             conteudo += [{"type": "text", "text": f"[{rotulo}]"}, imagem(arq)]
-    cat = [{"arquivo": c["arquivo"], "casa": c.get("casa"), "descricao": c["descricao"]} for c in catalogo]
-    conteudo.append({"type": "text", "text": f"""Formato: {fmt}. Gancho: {plano['post']['gancho']}
+    cat = [{k: c.get(k) for k in ("arquivo", "casa", "descricao", "formato")} for c in catalogo]
+    antes = ("\nO QUE VOCÊ JÁ PEDIU NA RODADA ANTERIOR:\n" + "\n".join(f"- {p}" for p in pedidos_anteriores) + "\n"
+             if pedidos_anteriores else "")
+    conteudo.append({"type": "text", "text": f"""{antes}Formato: {fmt}. Gancho: {plano['post']['gancho']}
 Cenas planejadas: {json.dumps(plano['post']['cenas'], ensure_ascii=False)}
 Story: {json.dumps(plano['story'], ensure_ascii=False)}
 

@@ -61,8 +61,18 @@ Escreva em português do Brasil.
 
 def catalogo_midia():
     fotos = ler_json(DADOS / "catalogo_fotos.json", [])
-    itens = [{"arquivo": f["arquivo"], "tipo": "foto", "casa": f["casa"], "descricao": f["descricao"]} for f in fotos]
-    from .config import VIDEOS
+    from PIL import Image
+    from .config import FOTOS, VIDEOS
+    itens = []
+    for f in fotos:
+        item = {"arquivo": f["arquivo"], "tipo": "foto", "casa": f["casa"], "descricao": f["descricao"]}
+        try:
+            w, h = Image.open(FOTOS / f["arquivo"]).size
+            orient = "vertical" if h > w * 1.1 else ("horizontal" if w > h * 1.1 else "quadrada")
+            item["formato"] = f"{orient} {w}x{h}" + (" (baixa resolução: evite em story e capa de Reels)" if max(w, h) < 1000 else "")
+        except OSError:
+            pass
+        itens.append(item)
     for v in sorted(VIDEOS.glob("*")):
         if v.suffix.lower() not in (".mp4", ".mov", ".m4v"):
             continue

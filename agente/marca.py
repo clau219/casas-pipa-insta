@@ -82,17 +82,22 @@ def sem_emoji(texto):
     return " ".join(limpo.split())
 
 
+NBSP = " "  # espaço que não quebra linha
+
+
 def _tokens(texto):
     """'Réveillon em *Pipa*:' -> [('Réveillon',F,F), ('em',F,F), ('Pipa',T,F), (':',F,True)]
     O terceiro campo diz se o pedaço gruda no anterior (sem espaço entre eles)."""
     texto = sem_emoji(texto)
+    texto = re.sub(r"(\(\d{2}\))\s+(?=\d)", lambda m: m.group(1) + NBSP, texto)  # telefone nunca quebra
     saida = []
     for m in re.finditer(r"\*([^*]+)\*|([^*]+)", texto):
         enf = m.group(1) is not None
         trecho = m.group(1) or m.group(2)
         inicio = m.start()
         antes_espaco = inicio == 0 or texto[inicio - 1].isspace()
-        for j, palavra in enumerate(trecho.split()):
+        palavras = [w.replace(NBSP, " ") for w in re.split(r"[ \t\r\n]+", trecho) if w]
+        for j, palavra in enumerate(palavras):
             colado = j == 0 and bool(saida) and not antes_espaco and not trecho[0].isspace()
             saida.append((palavra, enf, colado))
     return saida
