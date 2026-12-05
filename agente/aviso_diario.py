@@ -30,10 +30,11 @@ def montar(hoje=None):
     linhas += ["| Horário | O quê |", "|---|---|"]
     for h in STORIES:
         x = st_hoje.get(h.replace("h", ":"))
-        if x and not x.get("erro"):
-            linhas.append(f"| {h} | Story · {x['tipo']}: \"{_limpo(x['texto'])}\" |")
-        elif x and x.get("passou"):
+        if x and x.get("passou"):
             linhas.append(f"| {h} | (horário já tinha passado quando a programação foi feita) |")
+        elif x and x.get("texto") and not x.get("erro"):
+            tipo = x["tipo"].replace("-", " ").capitalize()
+            linhas.append(f"| {h} | Story · {tipo}: \"{_limpo(x['texto'])}\" |")
         elif x:
             linhas.append(f"| {h} | Story: o revisor barrou o planejado; a equipe tenta de novo na hora |")
         else:
