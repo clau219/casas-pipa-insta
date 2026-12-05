@@ -154,6 +154,8 @@
   "midias": [
    "cartao"
   ],
-  "media_id": "18112566392204060"
+  "media_id": "18112566392204060",
+  "excluido": true,
+  "excluido_motivo": "story sem contexto (Tapas em cartão só de texto); apagado a pedido em 05/12/2026"
  }
 ]
