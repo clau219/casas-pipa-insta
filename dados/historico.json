@@ -18,7 +18,7 @@
   "media_id": "17974943754077373",
   "permalink": "https://www.instagram.com/reel/DgjjzqjhHt7/",
   "metricas": {
-   "curtidas": 2,
+   "curtidas": 3,
    "comentarios": 0
   }
  },
@@ -54,7 +54,7 @@
   "media_id": "18130745671663918",
   "permalink": "https://www.instagram.com/reel/Dgkf1uZh2ni/",
   "metricas": {
-   "curtidas": 0,
+   "curtidas": 2,
    "comentarios": 0
   }
  },
@@ -90,7 +90,11 @@
    "azul-suite-2.jpg"
   ],
   "media_id": "18022505588976180",
-  "permalink": "https://www.instagram.com/p/DgkgsE-j8_1/"
+  "permalink": "https://www.instagram.com/p/DgkgsE-j8_1/",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-05T11:38:16.601698-03:00",
@@ -101,6 +105,34 @@
   "midias": [
    "azul-fachada.jpg"
   ],
-  "media_id": "18123413618073603"
+  "media_id": "18123413618073603",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
+ },
+ {
+  "data": "2026-12-05T11:42:20.209388-03:00",
+  "tipo": "post",
+  "formato": "foto",
+  "pilar": "Detalhe que encanta",
+  "gancho": "Semana Santa em Pipa, entre *jardim* e piscina",
+  "legenda": "Semana Santa, de 25 a 29/03: a Casa Azul ainda está livre. 🌿\n\nTem feriado que pede pouca agenda e muita piscina. Aqui, a piscina privativa fica cercada de jardim, numa parte tranquila e arborizada do Condomínio Pipa Natureza. São 3 suítes, cada uma com seu banheiro e ar-condicionado, para até 6 pess",
+  "midias": [
+   "azul-piscina-jardim.jpg"
+  ],
+  "media_id": "18214048123317759",
+  "permalink": "https://www.instagram.com/p/DgkhMlzlqln/"
+ },
+ {
+  "data": "2026-12-05T11:42:38.210111-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story",
+  "gancho": "Semana Santa, 25 a 29/03: *ainda livre*. Chama no WhatsApp",
+  "midias": [
+   "azul-varanda.jpg"
+  ],
+  "media_id": "17870324046675197"
  }
 ]
