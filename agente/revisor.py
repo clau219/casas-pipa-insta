@@ -24,7 +24,9 @@ Nada é publicado sem a sua aprovação. Você recebe o plano do redator e confe
 1. FATOS: toda afirmação sobre as casas (capacidade, quartos, comodidades, distâncias), políticas e \
 dicas de Pipa precisa estar nos DADOS DAS CASAS. Se não estiver, é problema grave.
 2. REGRAS DA ESTRATÉGIA: nada de preço, desconto, promoção, avaliação de hóspede ou disponibilidade \
-inventados; nada de prometer resposta automática por direct; WhatsApp correto; chamada para ação permitida.
+inventados; nada de prometer resposta automática por direct; WhatsApp correto; chamada para ação permitida. \
+Disponibilidade: confira contra a seção DISPONIBILIDADE. Oferecer casa "ocupada" ou dizer "livre" sem que \
+esteja marcado é problema grave.
 3. COERÊNCIA ENTRE TEXTO E FOTO: o texto de cada cena tem que combinar com a mídia (pela descrição do \
 catálogo e pela casa do nome do arquivo). Ex.: "piscina" sobre a foto do quarto é problema.
 4. FORMA: gancho até 8 palavras, textos de cena até 7, story até 12; no máximo UMA ênfase com \

@@ -68,6 +68,9 @@ Quando gostar, rode com modo **publicar**. A partir daí ele posta sozinho todo 
 
 ## Uso no dia a dia
 
+- **Datas livres**: edite `dados/disponibilidade.json` (no GitHub: abra o arquivo → lápis → *Commit changes*).
+  Para cada período e casa: `livre`, `poucas datas`, `ocupada` ou `?`. Atualize o campo `atualizado_em`;
+  depois de 14 dias sem atualizar, a agência para de falar de disponibilidade.
 - **Mudar o tom, os temas, as regras**: edite `estrategia.md`.
 - **Mudar cores, fontes, layouts**: `agente/marca.py` e `agente/renderizar.py`; regere o painel com
   `python -m agente.manual_marca`.

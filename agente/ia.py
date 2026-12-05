@@ -24,10 +24,41 @@ def contexto_marca():
     """Estratégia + dados das casas + aprendizados do analista: o 'briefing' que toda a equipe lê."""
     partes = ["=== ESTRATÉGIA ===\n" + ESTRATEGIA.read_text(encoding="utf-8"),
               "=== DADOS DAS CASAS ===\n" + (DADOS / "casas.json").read_text(encoding="utf-8")]
+    partes.append("=== DISPONIBILIDADE (informada pelo anfitrião) ===\n" + disponibilidade_texto())
     apr = DADOS / "aprendizados.md"
     if apr.exists():
         partes.append("=== APRENDIZADOS DO ANALISTA (últimas semanas) ===\n" + apr.read_text(encoding="utf-8"))
     return "\n\n".join(partes)
+
+
+REGRAS_DISPONIBILIDADE = """Como usar (vale para toda a equipe):
+- "livre": pode dizer que a casa ainda está livre naquele período (ex.: "ainda temos a Casa Azul para o Réveillon").
+- "poucas datas": pode dizer "últimas datas" / "poucas datas" para aquela casa e período.
+- "ocupada": NÃO ofereça essa casa para esse período; pode oferecer outra casa que esteja livre.
+- "?" ou período fora da lista: não fale de disponibilidade; use "chama no WhatsApp para consultar as datas".
+Nunca invente datas exatas, preços ou descontos a partir disso."""
+
+
+def disponibilidade_texto():
+    from datetime import date
+    from .config import agora, ler_json
+    d = ler_json(DADOS / "disponibilidade.json")
+    if not d:
+        return "(não informada)\n" + REGRAS_DISPONIBILIDADE
+    try:
+        idade = (agora().date() - date.fromisoformat(d.get("atualizado_em", ""))).days
+    except ValueError:
+        idade = 999
+    if idade > 14:
+        return (f"(desatualizada: a última atualização tem {idade} dias, trate tudo como \"?\")\n"
+                + REGRAS_DISPONIBILIDADE)
+    linhas = [f"Atualizada em {d['atualizado_em']}."]
+    for p in d.get("periodos", []):
+        casas = ", ".join(f"{k.replace('casa-', 'Casa ').title()}: {v}" for k, v in p.items() if k.startswith("casa-"))
+        linhas.append(f"- {p['periodo']} → {casas}")
+    if d.get("observacao"):
+        linhas.append(f"Observação do anfitrião: {d['observacao']}")
+    return "\n".join(linhas) + "\n" + REGRAS_DISPONIBILIDADE
 
 
 def imagem(caminho, lado=1280):

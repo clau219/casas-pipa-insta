@@ -1,0 +1,25 @@
+{
+ "atualizado_em": "2026-12-05",
+ "como_preencher": "Para cada período e casa, escreva: livre, poucas datas, ocupada ou ? (não sei). Atualize a data acima sempre que mexer. Se ficar mais de 14 dias sem atualizar, a agência volta a tratar tudo como ? (não sei).",
+ "periodos": [
+  {
+   "periodo": "Réveillon (27/12/2026 a 03/01/2027)",
+   "casa-terracota": "?",
+   "casa-frida": "?",
+   "casa-azul": "?"
+  },
+  {
+   "periodo": "Férias de janeiro (04/01 a 31/01/2027)",
+   "casa-terracota": "?",
+   "casa-frida": "?",
+   "casa-azul": "?"
+  },
+  {
+   "periodo": "Carnaval (05/02 a 10/02/2027)",
+   "casa-terracota": "?",
+   "casa-frida": "?",
+   "casa-azul": "?"
+  }
+ ],
+ "observacao": ""
+}

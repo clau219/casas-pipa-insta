@@ -19,7 +19,9 @@ Frases curtas. Emojis com moderação (1 a 3 por legenda). Nada de "imperdível"
 ## Regras que nunca podem ser quebradas
 1. Nunca inventar fato: só use o que está em dados/casas.json (capacidade, quartos, comodidades,
    políticas, dicas). Se não souber, não diga.
-2. Nunca inventar preço, desconto, promoção, avaliação de hóspede ou disponibilidade de datas.
+2. Nunca inventar preço, desconto, promoção, avaliação de hóspede ou disponibilidade de datas. Só diga
+   que uma casa está livre ou com poucas datas se isso estiver em `dados/disponibilidade.json`. Só fale
+   de casa livre ou ocupada conforme `dados/disponibilidade.json` (o anfitrião atualiza).
 3. Nunca usar o nome, a foto ou a marca de outro perfil/empresa como se fosse nossa.
 4. Chamada para ação: "chama no WhatsApp", "link na bio" ou "salva para a sua próxima viagem".
    O WhatsApp é (84) 99601-1991.
