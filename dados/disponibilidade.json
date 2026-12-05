@@ -1,12 +1,13 @@
 {
  "atualizado_em": "2026-12-05",
- "como_preencher": "Para cada período e casa, escreva: livre, poucas datas, ocupada ou ? (não sei). Atualize a data acima sempre que mexer. Se ficar mais de 14 dias sem atualizar, a agência volta a tratar tudo como ? (não sei).",
+ "como_preencher": "Para cada período e casa, escreva: livre, poucas datas, ocupada ou ? (não sei). Em 'promocao', liste as casas com valor promocional naquele período (sem valor: a agência só diz 'valor promocional' e manda chamar no WhatsApp). Atualize a data acima sempre que mexer. Se ficar mais de 14 dias sem atualizar, a agência volta a tratar tudo como ? (não sei).",
  "periodos": [
   {
    "periodo": "Réveillon (27/12/2026 a 03/01/2027)",
-   "casa-terracota": "?",
+   "casa-terracota": "livre",
    "casa-frida": "?",
-   "casa-azul": "?"
+   "casa-azul": "?",
+   "promocao": ["casa-terracota"]
   },
   {
    "periodo": "Férias de janeiro (04/01 a 31/01/2027)",

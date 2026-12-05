@@ -36,6 +36,9 @@ REGRAS_DISPONIBILIDADE = """Como usar (vale para toda a equipe):
 - "poucas datas": pode dizer "últimas datas" / "poucas datas" para aquela casa e período.
 - "ocupada": NÃO ofereça essa casa para esse período; pode oferecer outra casa que esteja livre.
 - "?" ou período fora da lista: não fale de disponibilidade; use "chama no WhatsApp para consultar as datas".
+- "COM VALOR PROMOCIONAL": o anfitrião autorizou dizer que aquela casa tem valor promocional naquele período \
+(ex.: "Casa Terracota livre para o Réveillon, com valor promocional: chama no WhatsApp"). Sem valor, \
+porcentagem, prazo ou "últimas vagas" se não estiverem escritos aqui. Promoção é só para a casa e o período marcados.
 Nunca invente datas exatas, preços ou descontos a partir disso."""
 
 
@@ -54,7 +57,9 @@ def disponibilidade_texto():
                 + REGRAS_DISPONIBILIDADE)
     linhas = [f"Atualizada em {d['atualizado_em']}."]
     for p in d.get("periodos", []):
-        casas = ", ".join(f"{k.replace('casa-', 'Casa ').title()}: {v}" for k, v in p.items() if k.startswith("casa-"))
+        promo = p.get("promocao") or []
+        casas = ", ".join(f"{k.replace('casa-', 'Casa ').title()}: {v}" + (" COM VALOR PROMOCIONAL" if k in promo else "")
+                          for k, v in p.items() if k.startswith("casa-"))
         linhas.append(f"- {p['periodo']} → {casas}")
     if d.get("observacao"):
         linhas.append(f"Observação do anfitrião: {d['observacao']}")
