@@ -1,0 +1,221 @@
+{
+ "geral": {
+  "MARCA": "Casas em Pipa",
+  "WHATSAPP": "5584996011991",
+  "INSTAGRAM": "casafridapipa",
+  "ANFITRIAO": "Claudio Roberto",
+  "CHECKIN": "14:00",
+  "CHECKOUT": "11:00",
+  "MIN_NOITES": 2,
+  "endereco": "Condomínio Pipa Natureza, Praia da Pipa, Tibau do Sul (RN)",
+  "site": "https://clau219.github.io/casas-pipa",
+  "politicas": {
+   "formas_pagamento": "Pagamento por Pix, transferência ou cartão de crédito. Para confirmar a reserva, paga-se um sinal de 50%; o restante, até 7 dias antes da entrada.",
+   "politica_cancelamento": "Cancelamento até 30 dias antes da entrada: reembolso integral. Entre 30 e 7 dias antes: reembolso de 50% do valor pago. A menos de 7 dias da entrada: sem reembolso.",
+   "animais": "Animais de estimação são bem-vindos, com taxa única de R$ 150 por estadia. Animais de serviço não pagam. Avise ao reservar.",
+   "taxa_limpeza": "Sem taxa de limpeza na reserva direta.",
+   "criancas_berco": "Crianças são bem-vindas. As casas não têm berço.",
+   "eventos_festas": "Não são permitidos eventos ou festas."
+  },
+  "dicas_praia": [
+   [
+    "Praia do Madeiro pela trilha",
+    "Do fim da rua do bosque, no condomínio, uma trilha de cerca de 20 minutos leva ao Madeiro. Peça ao anfitrião a senha do portão."
+   ],
+   [
+    "Confira a tábua das marés",
+    "Programe os passeios de praia pelo horário da maré."
+   ],
+   [
+    "Pôr do sol",
+    "Restaurante Lagoa (Tibau do Sul), Marinas, Mirante Sunset Bar, Praia do Centro e Abacate Casa do Mar."
+   ]
+  ],
+  "restaurantes": [
+   [
+    "Lagoa Restaurante",
+    "@lagoa.pipa",
+    "12 min de carro",
+    "Um dos lugares mais lindos para ver o pôr do sol, com gastronomia impecável."
+   ],
+   [
+    "Tapas Restaurante",
+    "@tapasrestaurantepipa",
+    "10 min de carro",
+    "Clássico de Pipa, com cozinha de vários países. Chegue cedo!"
+   ],
+   [
+    "Cicchetti Pipa",
+    "@cicchettipipa",
+    "10 min de carro",
+    "Alta gastronomia em pequenas porções e drinks diferenciados."
+   ]
+  ],
+  "bares": [
+   [
+    "Taipa Brasil",
+    "@taipabrasilpipa",
+    "8 min de carro",
+    "Música, drinks e cerveja gelada. Samba às quintas, a partir das 17h."
+   ],
+   [
+    "Fonte da Pipa",
+    "@fontedapipa",
+    "10 min de carro",
+    "Bar intimista com DJs, bons drinks, aperitivos e sanduíches."
+   ],
+   [
+    "Ágora Club",
+    "@agorapipa",
+    "10 min de carro",
+    "Balada com DJs e música ao vivo. Programação no Instagram."
+   ],
+   [
+    "Nativos Bar",
+    "@nativosbar",
+    "10 min de carro",
+    "Na vila mais charmosa de Pipa, para sentar e tomar drinks."
+   ]
+  ]
+ },
+ "casas": [
+  {
+   "slug": "casa-terracota",
+   "nome": "Casa Terracota",
+   "resumo": "Arquitetura moderna com cobogós terracota, piscina privativa e varanda gourmet integrada à sala e à cozinha.",
+   "ideal": "Famílias e grupos de amigos que gostam de cozinhar e reunir todo mundo à mesa.",
+   "hospedes": 7,
+   "quartos": 3,
+   "suites": 3,
+   "banheiros": "3,5",
+   "camas": "1 cama de casal, 4 de solteiro e 1 sofá-cama",
+   "quartos_detalhe": [
+    [
+     "Suíte 1",
+     "1 cama de casal e 1 sofá-cama · banheiro privativo · ar-condicionado"
+    ],
+    [
+     "Suíte 2",
+     "2 camas de solteiro · banheiro privativo · ar-condicionado"
+    ],
+    [
+     "Suíte 3",
+     "2 camas de solteiro · banheiro privativo · ar-condicionado"
+    ]
+   ],
+   "comodidades": [
+    "Piscina privativa",
+    "Varanda gourmet com mesa para 8",
+    "Ar-condicionado nos quartos",
+    "Cozinha completa com bancada",
+    "Wi-Fi",
+    "Smart TV",
+    "Jardim gramado",
+    "Vaga para 1 carro",
+    "Roupa de cama e banho"
+   ],
+   "bom_saber": [
+    "A piscina é limpa às segundas, quartas e sextas."
+   ],
+   "texto": [
+    "A Casa Terracota é uma casa de temporada em Pipa pensada para famílias e grupos de amigos que querem espaço, privacidade e conforto a poucos minutos das praias mais bonitas do litoral potiguar.",
+    "A sala, a cozinha e a varanda gourmet formam um único ambiente aberto para a piscina, com pé-direito alto e muita luz natural. São 3 suítes com ar-condicionado, cada uma com seu banheiro, e 3,5 banheiros no total, acomodando até 7 pessoas.",
+    "Fica no Condomínio Pipa Natureza, em meio à mata atlântica, com trilha de cerca de 20 minutos até a Praia do Madeiro, famosa pelos golfinhos e pelo mar calmo."
+   ],
+   "nota": "4,9",
+   "airbnb": "https://www.airbnb.com.br/rooms/28283599"
+  },
+  {
+   "slug": "casa-frida",
+   "nome": "Casa Frida",
+   "resumo": "Casa moderna e colorida, com piscina, deck com espreguiçadeiras, churrasqueira e suíte com cama king.",
+   "ideal": "Grupos de até 8 pessoas que querem área externa ampla, churrasco e piscina.",
+   "hospedes": 8,
+   "quartos": 3,
+   "suites": 3,
+   "banheiros": "3,5",
+   "camas": "1 cama king, 1 queen e 4 de solteiro",
+   "quartos_detalhe": [
+    [
+     "Suíte 1",
+     "1 cama king · banheiro privativo · ar-condicionado · ventilador de teto · TV"
+    ],
+    [
+     "Suíte 2",
+     "1 cama queen e 1 de solteiro · banheiro privativo · ar-condicionado · ventilador de teto · TV com Chromecast"
+    ],
+    [
+     "Suíte 3",
+     "3 camas de solteiro · banheiro privativo · ar-condicionado"
+    ]
+   ],
+   "comodidades": [
+    "Duas piscinas",
+    "Churrasqueira de inox na varanda",
+    "Mesa de jantar para 6",
+    "Suíte com cama king",
+    "Ar-condicionado e ventilador de teto",
+    "TV 50\" e Chromecast",
+    "Adega de vinhos",
+    "Air fryer, cafeteira e forno elétrico",
+    "Wi-Fi",
+    "Vaga para 1 carro",
+    "Roupa de cama e banho"
+   ],
+   "bom_saber": [],
+   "texto": [
+    "A Casa Frida é uma hospedagem em Pipa com personalidade: cores, arte e uma área externa feita para aproveitar o clima do Rio Grande do Norte o ano inteiro.",
+    "São 3 suítes — uma com cama king, uma com cama queen e uma com camas de solteiro — e 3,5 banheiros, para até 8 hóspedes. A varanda tem churrasqueira de inox e mesa redonda para 6, de frente para a piscina.",
+    "A cozinha é completa (cooktop, forno elétrico, micro-ondas, air fryer, cafeteira, adega) e a sala tem TV de 50 polegadas. Tudo isso no Condomínio Pipa Natureza, a poucos minutos do centro de Pipa e com trilha até a Praia do Madeiro."
+   ],
+   "nota": "4,73",
+   "airbnb": "https://www.airbnb.com.br/rooms/45895549"
+  },
+  {
+   "slug": "casa-azul",
+   "nome": "Casa Azul",
+   "resumo": "Piscina privativa, varanda com mesa ao ar livre e três suítes — perfeita para casais viajando juntos ou famílias.",
+   "ideal": "Casais viajando juntos ou famílias que querem um banheiro para cada quarto.",
+   "hospedes": 6,
+   "quartos": 3,
+   "suites": 3,
+   "banheiros": "3,5",
+   "camas": "2 camas de casal e 2 de solteiro",
+   "quartos_detalhe": [
+    [
+     "Suíte 1",
+     "1 cama de casal · banheiro privativo · ar-condicionado"
+    ],
+    [
+     "Suíte 2",
+     "1 cama de casal · banheiro privativo · ar-condicionado"
+    ],
+    [
+     "Suíte 3",
+     "2 camas de solteiro · banheiro privativo · ar-condicionado"
+    ]
+   ],
+   "comodidades": [
+    "Piscina privativa",
+    "Varanda com mesa de jantar",
+    "Churrasqueira",
+    "3 suítes com banheiro privativo e ar-condicionado",
+    "Cozinha equipada",
+    "Geladeira com freezer",
+    "Cervejeira",
+    "Smart TV na sala",
+    "Wi-Fi",
+    "Vaga para 1 carro",
+    "Roupa de cama e banho"
+   ],
+   "bom_saber": [],
+   "texto": [
+    "A Casa Azul é a opção ideal para quem procura casa para alugar em Pipa com privacidade para cada casal: são 3 suítes, cada uma com seu próprio banheiro.",
+    "Acomoda até 6 pessoas (2 camas de casal e 2 de solteiro). A casa tem piscina privativa cercada de jardim, varanda com mesa de jantar ao ar livre, churrasqueira, cozinha equipada com cervejeira, TV na sala e vaga para 1 carro.",
+    "Fica no Condomínio Pipa Natureza, ao lado da Casa Frida, em uma região tranquila e arborizada, com acesso por trilha à Praia do Madeiro e a poucos minutos do centro de Pipa."
+   ],
+   "nota": "4,82",
+   "airbnb": "https://www.airbnb.com.br/rooms/1315796557769332463"
+  }
+ ]
+}

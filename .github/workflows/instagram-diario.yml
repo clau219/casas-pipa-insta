@@ -1,0 +1,110 @@
+name: Instagram diário
+
+on:
+  schedule:
+    - cron: "0 21 * * *"   # 18h00 em Brasília, todo dia
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "publicar = posta de verdade; ensaio = só gera (veja em Artifacts)"
+        type: choice
+        options: [publicar, ensaio]
+        default: ensaio
+      pedido:
+        description: "Instrução extra só para hoje (opcional), ex.: 'post sobre o Réveillon'"
+        required: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: instagram
+  cancel-in-progress: false
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -r requirements.txt
+      - name: Planejar e renderizar
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          PEDIDO_EXTRA: ${{ inputs.pedido }}
+        run: python -m agente.gerar
+      - name: Mostrar o plano
+        run: |
+          python - <<'EOF' >> "$GITHUB_STEP_SUMMARY"
+          import json
+          p = json.load(open("saida/plano.json", encoding="utf-8"))
+          print(f"### {p['post']['formato']} · {p['pilar']}\n\n**Gancho:** {p['post']['gancho']}\n")
+          print(f"**Por quê:** {p['porque']}\n\n**Legenda:**\n\n{p['post']['legenda']}\n\n{' '.join(p['post']['hashtags'])}")
+          EOF
+      - uses: actions/upload-artifact@v4
+        with:
+          name: conteudo-do-dia
+          path: saida/
+          retention-days: 14
+      - uses: actions/upload-artifact@v4
+        with:
+          name: historico
+          path: dados/historico.json
+      - uses: actions/upload-pages-artifact@v3
+        if: github.event_name == 'schedule' || inputs.modo == 'publicar'
+        with:
+          path: saida/
+
+  hospedar:
+    needs: gerar
+    if: github.event_name == 'schedule' || inputs.modo == 'publicar'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    outputs:
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4
+
+  publicar:
+    needs: hospedar
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - uses: actions/download-artifact@v4
+        with:
+          name: conteudo-do-dia
+          path: saida/
+      - uses: actions/download-artifact@v4
+        with:
+          name: historico
+          path: dados/
+      - name: Publicar no Instagram
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          MIDIA_URL: ${{ needs.hospedar.outputs.url }}
+        run: python -m agente.publicar
+      - name: Salvar histórico
+        if: always()
+        run: |
+          git config user.name "agente-instagram"
+          git config user.email "agente-instagram@users.noreply.github.com"
+          git add dados/historico.json
+          git diff --cached --quiet || git commit -m "Histórico: post de $(date +%F)"
+          git push

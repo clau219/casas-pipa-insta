@@ -1,0 +1,73 @@
+# Agente do Instagram — @casafridapipa
+
+Todo dia às 18h (Brasília), no GitHub Actions:
+
+1. **Aprende**: busca as métricas dos últimos posts (alcance, visualizações, salvamentos, compartilhamentos).
+2. **Planeja**: o Claude lê `estrategia.md`, `dados/casas.json`, o catálogo de mídia e o histórico, e decide
+   o post do dia (Reels, carrossel ou foto) + um story: gancho, cenas, textos na tela, legenda e hashtags.
+3. **Produz**: monta o Reels (zoom nas fotos, trechos dos seus vídeos, texto, música) ou as imagens.
+4. **Publica**: coloca os arquivos num link público temporário (GitHub Pages) e publica pela API oficial
+   do Instagram. Registra tudo em `dados/historico.json`.
+
+## Configuração (uma vez)
+
+### 1. Token do Instagram (Meta) — ~15 min
+A conta @casafridapipa já é profissional e ligada a uma Página do Facebook. Falta um token:
+
+1. Entre em <https://developers.facebook.com/apps> → **Criar app** → tipo **Empresa (Business)**.
+2. No app, adicione o produto **Instagram** → "API setup with Facebook login".
+3. Abra o **Graph API Explorer** (<https://developers.facebook.com/tools/explorer>), escolha o seu app,
+   clique em **Generate Access Token** e marque as permissões:
+   `instagram_basic`, `instagram_content_publish`, `instagram_manage_insights`,
+   `pages_show_list`, `pages_read_engagement`, `business_management`.
+4. Troque por um token de longa duração: no Explorer, rode
+   `oauth/access_token?grant_type=fb_exchange_token&client_id=ID_DO_APP&client_secret=CHAVE_SECRETA&fb_exchange_token=TOKEN_GERADO`
+5. Com esse token longo, rode `me/accounts` → copie o `access_token` da Página (este **não expira**)
+   e o `id` da Página.
+6. Rode `ID_DA_PAGINA?fields=instagram_business_account` → o número que aparece é o **IG_USER_ID**.
+7. Confira em <https://developers.facebook.com/tools/debug/accesstoken> que o token da Página diz
+   "Expires: Never".
+
+O app pode ficar em modo de desenvolvimento: você é administrador, então ele pode publicar na sua própria conta.
+
+### 2. Chave da API do Claude
+<https://console.anthropic.com> → API Keys → crie uma chave. Custo estimado: alguns centavos de dólar por dia.
+
+### 3. Repositório no GitHub
+1. Crie um repositório **público** vazio, ex.: `casas-pipa-insta` (Pages grátis exige público;
+   só ficam visíveis o código, as fotos que já estão no site e o histórico de posts — as chaves ficam em segredo).
+2. Envie esta pasta para ele.
+3. Em **Settings → Pages → Source**, escolha **GitHub Actions**.
+4. Em **Settings → Secrets and variables → Actions → New repository secret**, crie:
+   - `ANTHROPIC_API_KEY`
+   - `IG_USER_ID`
+   - `IG_ACCESS_TOKEN` (o token da Página)
+
+### 4. Primeiro teste
+**Actions → Instagram diário → Run workflow**, modo **ensaio**. Ele gera o conteúdo sem postar:
+o plano aparece no resumo da execução e os arquivos em *Artifacts → conteudo-do-dia*.
+Quando gostar, rode com modo **publicar**. A partir daí ele posta sozinho todo dia às 18h.
+
+## Uso no dia a dia
+
+- **Mudar o tom, os temas, as regras**: edite `estrategia.md`.
+- **Pedir um post específico**: Run workflow → modo publicar → campo "pedido"
+  (ex.: "post sobre o Réveillon, ainda temos a Casa Azul livre").
+- **Vídeos seus**: coloque `.mp4` em `midia/videos/` (vertical, até ~100 MB) e, ao lado, um `.txt`
+  com o mesmo nome descrevendo o vídeo (ex.: `por-do-sol-madeiro.txt` → "pôr do sol visto da trilha do Madeiro").
+  O agente usa a descrição para encaixá-lo nos Reels.
+- **Fotos novas**: coloque o `.jpg` em `midia/fotos/` e adicione uma linha em `dados/catalogo_fotos.json`.
+- **Música**: a API do Instagram não permite usar as músicas do próprio Instagram. Coloque faixas
+  **livres de direitos** (ex.: Biblioteca de Áudio do YouTube, Pixabay Music) em `midia/musica/`;
+  sem música, o Reels sai sem som.
+- **Pausar**: Actions → Instagram diário → "…" → **Disable workflow**.
+
+## Limites da API do Instagram
+Stories via API não têm figurinhas (enquete, link, música). Reels sem música do Instagram.
+Até 50 publicações por dia. Se algo falhar, o GitHub manda e-mail e o histórico mostra o que saiu.
+
+## Testar no computador
+```
+pip install -r requirements.txt
+python -m agente.gerar --exemplo      # renderiza um Reels de exemplo em saida/, sem IA
+```
