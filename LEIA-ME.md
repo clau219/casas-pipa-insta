@@ -1,5 +1,22 @@
 # Agente do Instagram — @casafridapipa
 
+## A agência (equipe de agentes)
+
+| Agente | Arquivo | Quando | O que faz |
+|---|---|---|---|
+| Analista | `agente/analista.py` | segunda 9h | Lê as métricas, escreve o relatório da semana (`relatorios/`) e os aprendizados da equipe (`dados/aprendizados.md`) |
+| Estrategista | `agente/estrategista.py` | segunda 9h | Monta a pauta dos próximos 7 dias (`dados/pauta-semana.json`) |
+| Redator | `agente/planejar.py` | todo dia 18h | Escreve o post do dia seguindo a pauta: gancho, cenas, legenda, hashtags, story |
+| Revisor | `agente/revisor.py` | todo dia | Confere fatos e regras; se reprovar, o redator reescreve; na 3ª reprovação **nada é publicado** |
+| Diretor de arte | `agente/diretor_arte.py` | todo dia | Olha as peças prontas (capa, quadros do Reels, slides, story) e pede ajustes se algo ficou feio |
+| Publicador | `agente/publicar.py` | todo dia | Posta no Instagram e registra no histórico |
+
+- **Segunda-feira** (workflow *Agência semanal*): você recebe um aviso do GitHub (Issue, chega por e-mail)
+  com o relatório e a pauta da semana. Ela entra no ar sozinha; para mudar, edite `dados/pauta-semana.json`
+  ou use o campo "pedido" do Instagram diário.
+- **Todo dia**: o resumo da execução do *Instagram diário* mostra a **ata da agência** (quem aprovou,
+  o que foi corrigido).
+
 Todo dia às 18h (Brasília), no GitHub Actions:
 
 1. **Aprende**: busca as métricas dos últimos posts (alcance, visualizações, salvamentos, compartilhamentos).
@@ -32,7 +49,7 @@ A conta @casafridapipa já é profissional e ligada a uma Página do Facebook. F
 O app pode ficar em modo de desenvolvimento: você é administrador, então ele pode publicar na sua própria conta.
 
 ### 2. Chave da API do Claude
-<https://console.anthropic.com> → API Keys → crie uma chave. Custo estimado: alguns centavos de dólar por dia.
+<https://console.anthropic.com> → API Keys → crie uma chave. Custo estimado da agência: cerca de US$ 0,30 a 0,50 por dia (5 a 6 chamadas ao Claude), uns US$ 10 a 15 por mês.
 
 ### 3. Repositório no GitHub
 1. Crie um repositório **público** vazio, ex.: `casas-pipa-insta` (Pages grátis exige público;

@@ -34,7 +34,7 @@ jobs:
           cache: pip
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - run: pip install -r requirements.txt
-      - name: Planejar e renderizar
+      - name: Agência (redator, revisor, arte, diretor de arte)
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
@@ -48,6 +48,9 @@ jobs:
           p = json.load(open("saida/plano.json", encoding="utf-8"))
           print(f"### {p['post']['formato']} · {p['pilar']}\n\n**Gancho:** {p['post']['gancho']}\n")
           print(f"**Por quê:** {p['porque']}\n\n**Legenda:**\n\n{p['post']['legenda']}\n\n{' '.join(p['post']['hashtags'])}")
+          print("\n### Ata da agência\n")
+          for linha in p.get("ata", []):
+              print(f"- {linha}")
           EOF
       - uses: actions/upload-artifact@v4
         with:

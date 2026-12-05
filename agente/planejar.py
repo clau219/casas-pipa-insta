@@ -1,12 +1,10 @@
 # -*- coding: utf-8 -*-
-"""Pede ao Claude o plano do post do dia (formato, cenas, textos, legenda)."""
+"""Agente REDATOR: escreve o plano do post do dia (formato, cenas, textos, legenda)."""
 import json
 from collections import Counter
 from datetime import datetime, timedelta
 
-import anthropic
-
-from .config import ESTRATEGIA, DADOS, MODELO, agora, ler_json
+from .config import DADOS, agora, ler_json
 
 ESQUEMA = {
     "type": "object",
@@ -52,21 +50,12 @@ ESQUEMA = {
     },
 }
 
-SISTEMA = """Você é o social media das casas de temporada do anfitrião em Pipa (RN). Todo dia você \
-planeja UM post de feed (Reels, carrossel ou foto) e UM story para o Instagram, pensando em alcance \
-(conteúdo que as pessoas salvam, enviam e comentam) e em levar gente a reservar pelo WhatsApp.
+SISTEMA = """Você é o REDATOR da agência que cuida do Instagram das casas de temporada do anfitrião em Pipa (RN). Todo dia você escreve UM post de feed (Reels, carrossel ou foto) e UM story: escolhe as mídias, o gancho, os textos de tela, a legenda e as hashtags, pensando em alcance (conteúdo que as pessoas salvam, enviam e comentam) e em levar gente a reservar pelo WhatsApp.
 
-Siga a estratégia abaixo à risca, principalmente as regras que nunca podem ser quebradas: todo fato \
-sobre as casas, políticas e dicas de Pipa precisa estar nos DADOS. Use apenas arquivos que existem no \
-CATÁLOGO DE MÍDIA, com o nome exato. Varie: evite repetir pilar, gancho e mídias dos últimos dias, e \
-aprenda com as métricas do histórico (o que teve mais alcance, salvamentos e compartilhamentos).
+Siga a estratégia à risca, principalmente as regras que nunca podem ser quebradas: todo fato sobre as casas, políticas e dicas de Pipa precisa estar nos DADOS. Use apenas arquivos que existem no CATÁLOGO DE MÍDIA, com o nome exato. Se houver PAUTA DO DIA (do estrategista), siga o formato, a casa e o tema dela, e melhore o gancho se puder. Varie: evite repetir gancho e mídias dos últimos dias.
 Escreva em português do Brasil.
 
-=== ESTRATÉGIA ===
-{estrategia}
-
-=== DADOS DAS CASAS ===
-{dados}
+{contexto}
 """
 
 
@@ -95,9 +84,9 @@ def resumo_historico(historico, dias=30):
     return ("\n".join(linhas) or "(nenhum post ainda — este é o primeiro)"), uso
 
 
-def planejar(historico, extra=""):
-    estrategia = ESTRATEGIA.read_text(encoding="utf-8")
-    dados = (DADOS / "casas.json").read_text(encoding="utf-8")
+def planejar(historico, extra="", pauta=None, correcoes=None, anterior=None):
+    """Redator: escreve o plano do dia. Com `correcoes`, reescreve `anterior` atendendo à equipe."""
+    from .ia import contexto_marca, perguntar
     catalogo = catalogo_midia()
     hist_txt, uso = resumo_historico(historico)
     for item in catalogo:
@@ -105,8 +94,11 @@ def planejar(historico, extra=""):
 
     hoje = agora()
     dia = ["segunda", "terça", "quarta", "quinta", "sexta", "sábado", "domingo"][hoje.weekday()]
-    pedido = f"""Hoje é {dia}, {hoje.strftime('%d/%m/%Y')} (horário de Brasília). Pense em quais datas e \
-feriados estão chegando (férias, Réveillon, Carnaval, feriados prolongados) e se vale falar deles agora.
+    if pauta:
+        pauta_txt = "=== PAUTA DO DIA (do estrategista) ===\n" + json.dumps(pauta, ensure_ascii=False)
+    else:
+        pauta_txt = "(sem pauta do estrategista para hoje: decida você, seguindo a estratégia)"
+    pedido = f"""Hoje é {dia}, {hoje.strftime('%d/%m/%Y')} (horário de Brasília). Pense em quais datas e feriados estão chegando (férias, Réveillon, Carnaval, feriados prolongados) e se vale falar deles agora.
 
 === CATÁLOGO DE MÍDIA (usos_30_dias = quantas vezes já apareceu) ===
 {json.dumps(catalogo, ensure_ascii=False)}
@@ -114,25 +106,21 @@ feriados estão chegando (férias, Réveillon, Carnaval, feriados prolongados) e
 === HISTÓRICO DOS ÚLTIMOS POSTS (com métricas quando já existem) ===
 {hist_txt}
 
+{pauta_txt}
 {extra}
 Planeje o post e o story de hoje."""
+    if correcoes:
+        pedido += f"""
 
-    client = anthropic.Anthropic()
-    resposta = client.beta.messages.create(
-        model=MODELO,
-        max_tokens=16000,
-        betas=["server-side-fallback-2026-07-01"],
-        fallbacks="default",
-        system=SISTEMA.format(estrategia=estrategia, dados=dados),
-        output_config={"effort": "high", "format": {"type": "json_schema", "schema": ESQUEMA}},
-        messages=[{"role": "user", "content": pedido}],
-    )
-    if resposta.stop_reason == "refusal":
-        raise RuntimeError(f"O modelo recusou o pedido: {resposta.stop_details}")
-    if resposta.stop_reason == "max_tokens":
-        raise RuntimeError("Resposta cortada (max_tokens)")
-    texto = next(b.text for b in resposta.content if b.type == "text")
-    plano = json.loads(texto)
+=== SUA VERSÃO ANTERIOR ===
+{json.dumps(anterior, ensure_ascii=False)}
+
+=== CORREÇÕES PEDIDAS PELA EQUIPE (atenda TODAS) ===
+{correcoes}
+
+Reescreva o plano completo corrigindo esses pontos e mantendo o que estava bom."""
+
+    plano = perguntar(SISTEMA.format(contexto=contexto_marca()), pedido, ESQUEMA)
     return validar(plano, catalogo)
 
 
