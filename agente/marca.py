@@ -30,7 +30,7 @@ CASAS = {
 MARCA = "Casas em Pipa"
 LOCAL = "PRAIA DA PIPA · RN"
 ARROBA = "@casafridapipa"
-WHATSAPP = "(84) 99601-1991"
+WHATSAPP = "(84) 99111-8864"
 
 
 def casa_da_midia(nome):

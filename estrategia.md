@@ -32,7 +32,7 @@ Frases curtas. Emojis com moderação (1 a 3 por legenda). Nada de "imperdível"
    de casa livre ou ocupada conforme `dados/disponibilidade.json` (o anfitrião atualiza).
 3. Nunca usar o nome, a foto ou a marca de outro perfil/empresa como se fosse nossa.
 4. Chamada para ação: "chama no WhatsApp", "link na bio" ou "salva para a sua próxima viagem".
-   O WhatsApp é (84) 99601-1991.
+   O WhatsApp é (84) 99111-8864.
 5. Não prometer resposta automática por direct ("comenta X que te mando") — não temos isso.
 
 ## Pilares de conteúdo (rodízio)
