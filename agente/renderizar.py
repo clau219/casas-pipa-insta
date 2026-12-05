@@ -16,6 +16,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw
 
 from . import marca as M
+from . import terceiros as T
 from .config import FOTOS, MUSICA, VIDEOS
 
 FPS = 30
@@ -46,6 +47,8 @@ def eh_video(nome):
 
 
 def caminho(nome):
+    if (T.PASTA / nome).is_file():
+        return T.PASTA / nome
     return (VIDEOS if eh_video(nome) else FOTOS) / nome
 
 
@@ -60,6 +63,31 @@ def abrir_foto(nome, tmp=None):
 
 def vazio(w=W, h=H):
     return Image.new("RGBA", (w, h), (0, 0, 0, 0))
+
+
+def desenhar_credito(img, autor, x=MARGEM, y=1560, escala=1):
+    """Pílula discreta 'Vídeo: @autor' (crédito do criador que autorizou)."""
+    if not autor:
+        return img
+    s = escala
+    d = ImageDraw.Draw(img)
+    f = M.sans(26 * s, 600)
+    t = f"Imagens: {autor}"
+    tw = d.textlength(t, font=f)
+    pill = Image.new("RGBA", img.size, (0, 0, 0, 0))
+    ImageDraw.Draw(pill).rounded_rectangle([x, y, x + tw + 44 * s, y + 52 * s], radius=26 * s, fill=(20, 14, 10, 150))
+    img.alpha_composite(pill)
+    ImageDraw.Draw(img).text((x + 22 * s, y + 11 * s), t, font=f, fill=M.BRANCO)
+    return img
+
+
+def _ov_credito(ov_path, autor, tmp, i):
+    if not autor:
+        return ov_path
+    base = Image.open(ov_path).convert("RGBA") if ov_path else vazio()
+    destino = Path(tmp) / f"ovc{i}.png"
+    desenhar_credito(base, autor).save(destino)
+    return destino
 
 
 # ---------------- cartão tipográfico (conteúdo de Pipa, sem foto) ----------------
@@ -291,7 +319,7 @@ def reels(cenas, destino, gancho="", com_final=True):
                 g.save(ov_e)
                 ov_a = tmp / f"ova{i}.png"
                 legenda_sobre_foto(c["texto"], casa).save(ov_a)
-            _parte_video(caminho(c["midia"]), seg, parte, ov_e, ov_a)
+            _parte_video(caminho(c["midia"]), seg, parte, _ov_credito(ov_e, T.credito(c["midia"]), tmp, i), ov_a)
         else:
             foto = abrir_foto(c["midia"])
             fundo = tmp / f"bg{i}.png"
@@ -303,7 +331,7 @@ def reels(cenas, destino, gancho="", com_final=True):
                 fundo_foto_cheia(foto).save(fundo)
                 ov_a = tmp / f"ova{i}.png"
                 legenda_sobre_foto(c["texto"], casa).save(ov_a)
-            _parte_imagem(fundo, seg, parte, i, ov_e, ov_a)
+            _parte_imagem(fundo, seg, parte, i, _ov_credito(ov_e, T.credito(c["midia"]), tmp, i), ov_a)
         partes.append(parte)
         duracoes.append(seg)
     if com_final:
@@ -328,6 +356,7 @@ def capa_reels(cenas, gancho, destino):
     base = M.recortar(abrir_foto(primeira), W, H).convert("RGBA")
     ov, _ = painel_gancho(gancho, M.cor_da_casa(casa), cor_txt=M.cor_texto_da_casa(casa))
     base.alpha_composite(ov)
+    desenhar_credito(base, T.credito(primeira))
     base.convert("RGB").save(destino, quality=93)
 
 
@@ -347,6 +376,7 @@ def slide_capa(nome_foto, titulo, destino, cor, carrossel=True):
     foto = abrir_foto(nome_foto)
     x, y, cw, ch = 60, 60, FW - 120, 760
     M.colar_com_sombra(img, M.cartao_foto(foto, cw, ch, 30), x, y, 24, 60)
+    desenhar_credito(img, T.credito(nome_foto), x=x + 24, y=y + ch - 76)
     ty = y + ch + 54
     M.rotulo(d, MARGEM - 10, ty, M.LOCAL, 25, cor)
     M.texto_rico(d, MARGEM - 10, ty + 50, titulo, FW - 2 * MARGEM + 20, 80, M.TINTA, cor, max_linhas=3)
@@ -390,6 +420,7 @@ def slide_interno(nome_foto, texto, destino, n, total, cor_cartao=M.TERRACOTA):
             yy += 62
         if texto:
             M.texto_rico(d, 60 + 44, yy, texto, larg, 58, M.TINTA, M.cor_texto_da_casa(casa), max_linhas=3)
+    desenhar_credito(img, T.credito(nome_foto), x=60, y=56)
     img.convert("RGB").save(destino, quality=93)
 
 
@@ -440,6 +471,7 @@ def story(nome, texto, pasta, arquivo="story"):
     if eh_video(nome):
         tmp = Path(tempfile.mkdtemp())
         ovp = tmp / "ov.png"
+        desenhar_credito(ov, T.credito(nome), y=300)
         ov.save(ovp)
         _parte_video(caminho(nome), 8, tmp / "s.mp4", ovp)
         _juntar([tmp / "s.mp4"], [8], pasta / f"{arquivo}.mp4")
@@ -448,6 +480,7 @@ def story(nome, texto, pasta, arquivo="story"):
     base = M.recortar(abrir_foto(nome), W, H).convert("RGBA")
     base.alpha_composite(M.degrade(W, H, 0, 420, 120, topo=True))
     base.alpha_composite(ov)
+    desenhar_credito(base, T.credito(nome), y=300)
     base.convert("RGB").save(pasta / f"{arquivo}.jpg", quality=93)
     return {"arquivo": f"{arquivo}.jpg", "video": False}
 

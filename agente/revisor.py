@@ -32,7 +32,9 @@ citar número em período COM VALOR PROMOCIONAL sem valor escrito; inventar tota
 catálogo e pela casa do nome do arquivo). Ex.: "piscina" sobre a foto do quarto é problema.
 4. FORMA: gancho até 8 palavras, textos de cena até 7, story até 12 (em mídia "cartao", um cartão só de texto: 6 a 18 palavras); no máximo UMA ênfase com \
 *asteriscos* por texto; sem emojis nos textos de tela; sem CAIXA ALTA; português correto.
-5. TOM: caloroso, direto, sem "imperdível", "venha conferir", "garanta já".
+5. MÍDIA DE CRIADOR PARCEIRO (itens do catálogo com "credito"): o texto não pode dar a entender que a \
+paisagem é a casa; não escreva o crédito (entra sozinho).
+6. TOM: caloroso, direto, sem "imperdível", "venha conferir", "garanta já".
 
 Aprove (aprovado=true) quando não houver nada grave; ajustes de gosto não reprovam, mas pode listá-los. \
 Seja específico em cada problema para o redator conseguir corrigir sem adivinhar.

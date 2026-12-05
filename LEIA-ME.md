@@ -87,6 +87,9 @@ Quando gostar, rode com modo **publicar**. A partir daí ele posta sozinho todo 
 - **Vídeos seus**: coloque `.mp4` em `midia/videos/` (vertical, até ~100 MB) e, ao lado, um `.txt`
   com o mesmo nome descrevendo o vídeo (ex.: `por-do-sol-madeiro.txt` → "pôr do sol visto da trilha do Madeiro").
   O agente usa a descrição para encaixá-lo nos Reels.
+- **Vídeos de criadores de Pipa** (drone, praia, surf, noite): só com autorização. Lista de criadores em
+  `dados/criadores.json`, mensagem pronta em `pesquisa/pedido-de-autorizacao.md`. Autorizou? Arquivo em
+  `midia/terceiros/` + linha em `dados/terceiros.json`; o crédito "@autor" entra sozinho na tela e na legenda.
 - **Fotos novas**: coloque o `.jpg` em `midia/fotos/` e adicione uma linha em `dados/catalogo_fotos.json`.
 - **Música**: a API do Instagram não permite usar as músicas do próprio Instagram. Coloque faixas
   **livres de direitos** (ex.: Biblioteca de Áudio do YouTube, Pixabay Music) em `midia/musica/`;

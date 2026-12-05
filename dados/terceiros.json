@@ -1,0 +1,4 @@
+{
+ "_como_preencher": "Uma entrada por arquivo em midia/terceiros/. Só entra na agência com 'autor' e 'autorizado_em' preenchidos. Guarde o print da autorização em pesquisa/autorizacoes/. Exemplo: {\"arquivo\": \"drone-baia-golfinhos.mp4\", \"autor\": \"@sergio_drone93\", \"descricao\": \"vista aérea da Baía dos Golfinhos com o mar verde\", \"autorizado_em\": \"2026-12-08\", \"como\": \"direct\", \"prova\": \"pesquisa/autorizacoes/sergio_drone93.png\"}",
+ "midias": []
+}

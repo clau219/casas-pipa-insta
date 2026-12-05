@@ -79,6 +79,11 @@ def catalogo_midia():
         desc_arq = v.with_suffix(".txt")
         desc = desc_arq.read_text(encoding="utf-8").strip() if desc_arq.exists() else v.stem.replace("-", " ")
         itens.append({"arquivo": v.name, "tipo": "video", "casa": "", "descricao": desc})
+    from .terceiros import autorizados
+    for nome, t in sorted(autorizados().items()):
+        itens.append({"arquivo": nome, "tipo": "video" if nome.lower().endswith((".mp4", ".mov", ".m4v")) else "foto",
+                      "casa": "", "descricao": t.get("descricao", ""), "credito": t["autor"],
+                      "origem": "criador parceiro (autorizado; o crédito entra sozinho na tela e na legenda)"})
     itens.append({"arquivo": "cartao", "tipo": "cartao", "casa": "",
                   "descricao": "Cartão tipográfico da marca (papel areia, cobogó, texto grande em Fraunces), SEM foto. "
                                "Use para dicas e informações de Pipa, listas, marés, perguntas ao seguidor, contagem "

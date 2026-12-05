@@ -1,0 +1,19 @@
+{
+ "_como_usar": "Criadores que postam sobre Pipa. status: a_contatar → pedido_enviado → autorizado / recusado / sem_resposta. hospedagem=true bloqueia o perfil (concorrente ou intermediário de reservas): a agência nunca usa o conteúdo dele. Levantado no Instagram em 05/12/2026; números de seguidores aproximados.",
+ "criadores": [
+  {"perfil": "@sergio_drone93", "tema": "drone", "seguidores": "67 mil", "sobre": "Imagens aéreas do RN (Natal); posts recentes do Chapadão", "prioridade": 1, "status": "a_contatar", "hospedagem": false},
+  {"perfil": "@kennedyfotografo", "tema": "praia, pôr do sol, noite", "seguidores": "25 mil", "sobre": "Kennedy em Pipa, criador de conteúdo local; já segue @casafridapipa; faz parcerias", "prioridade": 1, "status": "a_contatar", "hospedagem": false},
+  {"perfil": "@joertti_nomad", "tema": "praia, lifestyle, noite", "seguidores": "4 mil", "sobre": "Videomaker que mora em Pipa; aceita jobs de marketing", "prioridade": 1, "status": "a_contatar", "hospedagem": false},
+  {"perfil": "@nasondasdapipa", "tema": "surf", "seguidores": "3 mil", "sobre": "Raoni Almeida, fotógrafo e videomaker de surf em Pipa", "prioridade": 1, "status": "a_contatar", "hospedagem": false},
+  {"perfil": "@mqimagens", "tema": "drone", "seguidores": "42 mil", "sobre": "Márcio Queiroz, filmmaker e drone; vídeo da Baía dos Golfinhos e do Madeiro", "prioridade": 2, "status": "a_contatar", "hospedagem": false},
+  {"perfil": "@dronefilmes__", "tema": "drone", "seguidores": "36 mil", "sobre": "Produções aéreas (Recife); Reels de Pipa com 4,8 mil curtidas", "prioridade": 2, "status": "a_contatar", "hospedagem": false},
+  {"perfil": "@odiariodogio", "tema": "gastronomia, noite", "seguidores": "24 mil", "sobre": "Giovanni, nômade digital em Pipa; 'onde comer em Pipa'", "prioridade": 2, "status": "a_contatar", "hospedagem": false},
+  {"perfil": "@godguilherme", "tema": "drone", "seguidores": "?", "sobre": "Vídeo de drone de Pipa (DJI)", "prioridade": 3, "status": "a_contatar", "hospedagem": false},
+  {"perfil": "@yagogazali", "tema": "drone, foto", "seguidores": "?", "sobre": "Fotógrafo e videomaker; post 'Pipa'", "prioridade": 3, "status": "a_contatar", "hospedagem": false},
+  {"perfil": "@erikdecavalcante", "tema": "lifestyle, surf, gastronomia", "seguidores": "7 mil", "sobre": "Erik Filho, vive em Pipa; conferir se o negócio dele (beachlifebrazil) inclui hospedagem antes de pedir", "prioridade": 3, "status": "conferir", "hospedagem": false},
+  {"perfil": "@nataldicas", "tema": "gastronomia", "seguidores": "385 mil", "sobre": "Edu Moreno, grande perfil do RN; usa assessoria, provavelmente cobra", "prioridade": 3, "status": "a_contatar", "hospedagem": false},
+  {"perfil": "@praiadapipa", "tema": "guia geral", "seguidores": "265 mil", "sobre": "Maior perfil de Pipa; vende divulgação, inclusive de hospedagens. Bom para Collab/compartilhar no story, não para repost", "prioridade": 3, "status": "a_contatar", "hospedagem": false},
+  {"perfil": "@indoprapipa", "tema": "guia geral", "seguidores": "152 mil", "sobre": "Vende hospedagem e passeios (intermediário de reservas)", "prioridade": 0, "status": "bloqueado", "hospedagem": true},
+  {"perfil": "@surfview_brasil", "tema": "surf (câmeras ao vivo)", "seguidores": "135 mil", "sobre": "Empresa de câmeras de surf; licença comercial, não é criador", "prioridade": 0, "status": "nao_contatar", "hospedagem": false}
+ ]
+}

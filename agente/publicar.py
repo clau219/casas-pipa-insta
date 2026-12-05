@@ -43,7 +43,9 @@ def main():
         esperar_no_ar(url(nome))
 
     post = plano["post"]
-    legenda = post["legenda"].strip() + "\n\n" + " ".join(post["hashtags"])
+    from .terceiros import creditos_da_legenda
+    cred = creditos_da_legenda([c["midia"] for c in post["cenas"]])
+    legenda = post["legenda"].strip() + ("\n\n" + cred if cred else "") + "\n\n" + " ".join(post["hashtags"])
     ig = Instagram()
     fmt = pecas["post"]["formato"]
     if fmt == "reels":

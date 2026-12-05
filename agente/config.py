@@ -11,6 +11,7 @@ MIDIA = RAIZ / "midia"
 FOTOS = MIDIA / "fotos"
 VIDEOS = MIDIA / "videos"
 MUSICA = MIDIA / "musica"
+TERCEIROS = MIDIA / "terceiros"   # criadores que autorizaram (ver agente/terceiros.py)
 SAIDA = RAIZ / "saida"          # o que é gerado no dia (vira página pública temporária)
 FONTES = RAIZ / "agente" / "fontes"
 HISTORICO = DADOS / "historico.json"

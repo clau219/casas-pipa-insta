@@ -60,6 +60,13 @@ Não temos fotos da região, só das casas, e não podemos usar fotos de outros 
 - Fatos de Pipa só do **GUIA DE PIPA** (`dados/pipa.json`) e das dicas de `dados/casas.json`.
 - Inspiração de formatos: `pesquisa/inspiracao.md` (mapas da maré, listas numeradas, "pouca gente conhece").
 
+## Conteúdo de criadores parceiros
+- Vídeos e fotos de outros perfis **só com autorização registrada** em `dados/terceiros.json`: o que não
+  está lá não existe para a agência. Nunca use material de pousada, casa de temporada ou site de reserva.
+- Essas mídias aparecem no catálogo com "credito"; o crédito na tela e na legenda entra sozinho, não escreva.
+- Use para o que nós não temos: aéreo, praia, surf, noite e gastronomia de Pipa. Nunca dê a entender que a
+  paisagem é a casa; faça a ponte ("…e na volta, a piscina da Casa Azul").
+
 ## Stories (perfil sempre ativo)
 Além do story que sai com o post das 18h, saem 3 stories avulsos: **9h, 12h30 e 15h30** (workflow *Stories do dia*).
 Tipos em rodízio: bom dia de Pipa, dica de Pipa, detalhe da casa, disponibilidade, pergunta ao seguidor,
