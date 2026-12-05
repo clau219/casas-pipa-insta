@@ -15,6 +15,9 @@
 - **Segunda-feira** (workflow *Agência semanal*): você recebe um aviso do GitHub (Issue, chega por e-mail)
   com o relatório e a pauta da semana. Ela entra no ar sozinha; para mudar, edite `dados/pauta-semana.json`
   ou use o campo "pedido" do Instagram diário.
+- **Todo dia às 7h45** (workflow *Programação do dia*): uma Issue "Programação de hoje" com os horários
+  (stories 9h, 12h30, 15h30 e o post das 18h com tema e gancho) e o que saiu ontem. Chega por e-mail; a do dia
+  anterior é fechada sozinha. Não usa IA (custo zero).
 - **Todo dia**: o resumo da execução do *Instagram diário* mostra a **ata da agência** (quem aprovou,
   o que foi corrigido).
 

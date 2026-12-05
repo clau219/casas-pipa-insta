@@ -1,0 +1,32 @@
+name: Programação do dia
+
+on:
+  schedule:
+    - cron: "45 10 * * *"   # 07h45 em Brasília, todo dia
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  avisar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Montar a programação
+        run: python -m agente.aviso_diario
+      - name: Enviar (Issue, chega por e-mail) e fechar a de ontem
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create programacao --color C98A1B --description "Programação diária de postagens" --force
+          for n in $(gh issue list --label programacao --state open --json number --jq '.[].number'); do
+            gh issue close "$n"
+          done
+          gh issue create --label programacao \
+            --title "Programação de hoje — $(TZ=America/Sao_Paulo date +%d/%m/%Y)" \
+            --body-file relatorios/aviso-do-dia.md
