@@ -94,7 +94,7 @@
   "media_id": "18022505588976180",
   "permalink": "https://www.instagram.com/p/DgkgsE-j8_1/",
   "metricas": {
-   "curtidas": 0,
+   "curtidas": 2,
    "comentarios": 0
   }
  },
@@ -124,7 +124,11 @@
    "azul-piscina-jardim.jpg"
   ],
   "media_id": "18214048123317759",
-  "permalink": "https://www.instagram.com/p/DgkhMlzlqln/"
+  "permalink": "https://www.instagram.com/p/DgkhMlzlqln/",
+  "metricas": {
+   "curtidas": 1,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-05T11:42:38.210111-03:00",
@@ -135,6 +139,10 @@
   "midias": [
    "azul-varanda.jpg"
   ],
-  "media_id": "17870324046675197"
+  "media_id": "17870324046675197",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  }
 ]

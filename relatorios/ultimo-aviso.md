@@ -1,54 +1,64 @@
 # Relatório semanal — 05/12/2026
 
-# Relatório semanal — @casafridapipa
-**Semana até 05/12/2026**
+# Relatório semanal: @casafridapipa (05/12/2026)
 
 ## Resumo em 3 linhas
-- Esta foi a primeira semana com post: saiu 1 Reels sobre o Réveillon em Pipa.
-- Ele foi publicado hoje, às 2h46 da madrugada. Por isso tem poucas horas no ar e os números ainda são muito parciais: 2 curtidas e nenhum comentário.
-- Ainda não dá para tirar conclusões. Na próxima semana o foco é postar com regularidade e aproveitar a procura pelo Réveillon, que está a menos de 4 semanas.
+1. Saíram 3 posts hoje: um Reels, o primeiro carrossel do perfil e uma foto. Juntos somam 5 curtidas e nenhum comentário.
+2. Os posts têm poucas horas no ar e a Meta ainda não libera alcance, salvamentos e compartilhamentos. Por isso ainda não dá para dizer o que funcionou.
+3. Os 3 posts saíram de manhã, com 11 minutos de diferença entre eles. O combinado era 1 por dia, à noite. Na próxima semana vamos espaçar as publicações.
 
 ## Números da semana
+*Alcance, salvamentos e compartilhamentos não aparecem porque falta a permissão de dados da Meta.*
 
-| Métrica | Esta semana | Semana anterior |
+| | Esta semana | Semana anterior |
 |---|---|---|
-| Posts | 1 | 0 |
-| Pessoas alcançadas | não disponível | não disponível |
+| Posts | 3 | 0 |
+| Alcance | não disponível | não disponível |
 | Salvamentos | não disponível | não disponível |
 | Compartilhamentos | não disponível | não disponível |
-| Comentários | 0 | sem post |
-| Curtidas | 2 | sem post |
+| Comentários | 0 | não disponível |
+| Curtidas | 5 | não disponível |
 
-*Alcance, salvamentos e compartilhamentos não apareceram para nós. O motivo provável é falta de permissão de acesso às estatísticas no Instagram (Meta). Por enquanto trabalhamos só com curtidas e comentários.*
+Por post:
+- Reels "Virada em Pipa com piscina *só sua*": 2 curtidas e 0 comentários.
+- Carrossel "Janeiro em Pipa: datas *ainda livres*": 2 curtidas e 0 comentários.
+- Foto "Semana Santa em Pipa, entre *jardim* e piscina": 1 curtida e 0 comentários.
 
 ## O que funcionou
-- **Começamos, e com o assunto certo.** O tema Réveillon é o que as pessoas estão procurando agora. O formato "qual casa combina com você?" ajuda quem está em dúvida entre as casas.
-  Post: "Réveillon em Pipa: qual casa combina com você?" (https://www.instagram.com/reel/DgjjzqjhHt7/)
+- **Estreamos o carrossel**, o formato de várias fotos que a pessoa passa para o lado. É o post ["Janeiro em Pipa: datas ainda livres"](https://www.instagram.com/p/DgkgsE-j8_1/). Queríamos testar esse formato porque ele costuma ser salvo. O resultado só vai aparecer quando tivermos os dados de salvamento.
+- **O Réveillon entrou na hora certa.** O Reels ["Virada em Pipa com piscina só sua"](https://www.instagram.com/reel/Dgkf1uZh2ni/) saiu a cerca de 4 semanas da virada, que é quando as pessoas fecham hospedagem.
+- A diferença de curtidas entre os posts (2, 2 e 1) é pequena demais para significar alguma coisa.
 
 ## O que não funcionou
-- **O horário.** O mesmo Reels foi publicado às 2h46 da madrugada, quando quase ninguém está no Instagram. Isso costuma derrubar o começo da divulgação.
-- **Ainda sem conversa.** O post não recebeu nenhum comentário até agora. Como ele tem poucas horas no ar, isso ainda pode mudar.
+- **Três posts quase juntos, de manhã.** Os três saíram entre 11h31 e 11h42. Assim eles disputam a atenção das mesmas pessoas, e também não conseguimos testar o horário da noite, entre 18h e 21h.
+- **Os posts não foram os da pauta.** Para hoje estava prevista uma única foto, "Fim de tarde entre cobogós", à noite.
+- **A foto ["Semana Santa em Pipa"](https://www.instagram.com/p/DgkhMlzlqln/) saiu cedo demais.** A Semana Santa de 2027 é no fim de março, daqui a uns 4 meses. Neste momento as pessoas estão decidindo o Réveillon e janeiro.
+- **Nenhum comentário ainda.** É normal com poucas horas no ar, mas vamos acompanhar.
+- **Falta um post no histórico.** O Reels publicado hoje às 2h46 não aparece nos dados. Ele foi apagado ou arquivado?
 
 ## O que vamos fazer na próxima semana
-1. **Liberar o acesso às estatísticas.** Vamos pedir sua ajuda para conectar a conta com as permissões certas. Sem isso não conseguimos ver quantas pessoas viram, salvaram ou compartilharam os posts.
-2. **Postar 3 vezes na semana, em horário melhor.** Os posts vão sair no fim da tarde ou à noite, e não de madrugada. Assim cada post começa com mais gente vendo.
-3. **Reforçar o Réveillon com um convite direto.** Faremos posts sobre as casas para o Réveillon terminando com um chamado claro, como "Manda mensagem para saber a disponibilidade". Antes, vamos confirmar com você quais casas e datas ainda estão livres.
+1. **Liberar os dados da Meta.** Precisamos da sua ajuda para aprovar o acesso aos dados do perfil, como alcance e salvamentos. Sem isso, seguimos medindo só por curtidas, que dizem pouco.
+2. **Publicar 1 post por dia, entre 18h e 21h, seguindo a pauta.** Os próximos são:
+   - um Reels da virada na Casa Frida, com chamada para o WhatsApp;
+   - um carrossel com tudo o que conferir antes de fechar o Réveillon;
+   - um Reels que pergunta "Sua turma tem quantas pessoas?" e pede para a pessoa comentar 6, 7 ou 8.
+3. **Confirmar as datas livres com você.** O carrossel diz que janeiro tem "datas ainda livres" e vamos seguir falando do Réveillon. Pode nos mandar quais datas estão realmente disponíveis em cada casa? Assim não prometemos o que não existe.
 
 
 ---
 
 ## Pauta dos próximos 7 dias
 
-**Foco da semana:** Último empurrão do Réveillon, a cerca de 4 semanas e com a janela fechando, em 2 peças com CTA para o WhatsApp, e abertura das férias de janeiro com tours e provas práticas das 3 casas. A semana também testa os aprendizados do analista: publicar entre 18h e 21h, estrear o carrossel e testar comparação com pedido de resposta explícito.
+**Foco da semana:** Fechar o Réveillon na Casa Terracota, a única livre, com valor promocional e CTA claro para o WhatsApp, e empurrar as janelas de janeiro de Frida e Azul. Ao mesmo tempo, publicar 2 posts sobre Pipa feitos para salvar e testar comentários. Regra da semana: 1 post por dia, sempre entre 18h e 21h, para finalmente ter métricas comparáveis.
 
 | Data | Formato | Casa | Tema | Gancho |
 |---|---|---|---|---|
-| 05/12 | foto | casa-terracota | O cobogó terracota e o jardim ao pôr do sol: um respiro visual depois do Reels de comparação que saiu de madrugada. | Fim de tarde entre *cobogós* |
-| 06/12 | reels | casa-frida | POV da virada do ano na Casa Frida com a turma: duas piscinas, churrasqueira de inox na varanda e espaço para até 8 pessoas, num clima de jantar entre amigos. | POV: o ano vira na *piscina* |
-| 07/12 | carrossel | casa-azul | Checklist antes de fechar o Réveillon em Pipa, só com fatos das políticas e das dicas. Itens: mínimo de 2 noites; check-in às 14h e check-out às 11h; sinal de 50% e restante até 7 dias antes; Pix, transferência ou cartão; política de cancelamento; sem taxa de limpeza na reserva direta; pets com taxa única de R$ 150; casas sem berço; sem festas ou eventos; tábua das marés. | Antes de fechar o *Réveillon*, confira isto |
-| 08/12 | reels | casa-terracota | Tour rápido da Casa Terracota. Mostrar a sala, a cozinha e a varanda gourmet integradas e abertas para a piscina, com mesa para 8. Depois as 3 suítes com ar-condicionado e o caminho do jardim. Fechar com a trilha de cerca de 20 minutos até a Praia do Madeiro. | Uma trilha até o *Madeiro*, saindo de casa |
-| 09/12 | carrossel | casa-frida | Quem dorme onde na Casa Frida com 8 pessoas. Suíte 1: cama king. Suíte 2: queen e solteiro, com TV e Chromecast. Suíte 3: 3 camas de solteiro. São 3,5 banheiros, todas as suítes com ar-condicionado e banheiro privativo. | Quem dorme onde com *oito* amigos |
-| 10/12 | reels | casa-azul | Casa Azul para dois casais ou uma família. São 3 suítes, cada uma com banheiro privativo e ar-condicionado, para até 6 pessoas. Tem piscina privativa cercada de jardim, churrasqueira e cozinha com cervejeira. | Cada casal com sua *suíte* em Pipa |
-| 11/12 | reels | todas | Comparação pelo tamanho da turma: Azul para até 6, Terracota para até 7 e Frida para até 8. Mostrar o diferencial de cada uma: suítes para casais, varanda gourmet com mesa para 8, duas piscinas com churrasqueira. | Sua turma tem quantas *pessoas*? |
+| 05/12 | foto | casa-azul | A Casa Azul está livre de 05/12 a 14/12 para uma escapada de dezembro, para até 6 pessoas, com diárias a partir de R$ 500. | Dezembro em Pipa com a piscina *livre* |
+| 06/12 | reels | casa-terracota | A manhã de 1º de janeiro na Casa Terracota: quarto com ar, café na cozinha integrada e o jardim com cobogó. É a virada vista do dia seguinte, e não dos fogos. | POV: o primeiro café de *2027* |
+| 07/12 | carrossel | casa-terracota | Checklist para a virada em Pipa: check-in às 14h e checkout às 11h, mínimo de 2 noites, sinal de 50% e o restante até 7 dias antes. Também entram: casa sem festas nem eventos, sem berço (leve o seu), pet com taxa única de R$ 150, roupa de cama e banho inclusa e tábua das marés conferida antes da praia. | Virada em Pipa: o checklist *antes da mala* |
+| 08/12 | reels | casa-frida | Onde ver o pôr do sol em Pipa: Chapadão, Lagoa de Guaraíras, Praia do Centro e Mirante Sunset Bar, em cartões. Na volta, o deck e a piscina da Casa Frida. | Pipa tem pôr do sol para *cada humor* |
+| 09/12 | carrossel | casa-frida | Quem dorme onde na Casa Frida para 8 pessoas: suíte com cama king, suíte com queen + solteiro e suíte com 3 de solteiro, cada uma com banheiro e ar. A mesa da varanda é para 6. | Oito pessoas, três suítes: *quem dorme onde* |
+| 10/12 | reels | casa-azul | Do fim da rua do bosque, no condomínio, uma trilha de cerca de 20 minutos leva à Praia do Madeiro: mar calmo, bom para aprender surf e com golfinhos frequentes. A senha do portão fica com o anfitrião. | Do portão ao *Madeiro*, 20 minutos de trilha |
+| 11/12 | reels | todas | Qual casa cabe a sua turma: Azul para 6 (3 suítes, ideal para casais), Terracota para 7 (varanda gourmet com mesa para 8) e Frida para 8 (churrasqueira e duas piscinas). Fecha pedindo 'Comenta 6, 7 ou 8'. | Sua turma tem 6, 7 ou *8*? |
 
 _Quer mudar algo? Edite `dados/pauta-semana.json` ou use o campo "pedido" ao rodar o Instagram diário. Esta pauta entra no ar sozinha._
