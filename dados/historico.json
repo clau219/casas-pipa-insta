@@ -327,5 +327,17 @@
    "terracota-varanda-gourmet.jpg"
   ],
   "media_id": "18116988743231744"
+ },
+ {
+  "data": "2026-12-06T20:02:09.146116-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: pergunta",
+  "gancho": "Com quem você viria passar o *Réveillon* em Pipa? Responde este story e conta pra gente.",
+  "midias": [
+   "cartao"
+  ],
+  "media_id": "18113479913243649",
+  "slot": "2026-12-06 20:00"
  }
 ]
