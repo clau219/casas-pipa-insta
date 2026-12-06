@@ -1,8 +1,9 @@
 name: Instagram diário
 
+run-name: ${{ inputs.origem || github.workflow }}
+
 on:
-  schedule:
-    - cron: "0 21 * * *"   # 18h00 em Brasília, todo dia
+  # Sem cron aqui: o despertador (despertador-post.yml) dispara às 18h00 em ponto, com modo=publicar.
   workflow_dispatch:
     inputs:
       modo:
@@ -12,6 +13,9 @@ on:
         default: ensaio
       pedido:
         description: "Instrução extra só para hoje (opcional), ex.: 'post sobre o Réveillon'"
+        required: false
+      origem:
+        description: "Quem disparou (preenchido pelo despertador; deixe vazio)"
         required: false
 
 permissions:

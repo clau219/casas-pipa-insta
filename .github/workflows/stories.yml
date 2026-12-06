@@ -1,10 +1,10 @@
 name: Stories do dia
 
+run-name: ${{ inputs.origem || github.workflow }}
+
 on:
-  schedule:
-    - cron: "0 12 * * *"    # 09h00 em Brasília
-    - cron: "30 15 * * *"   # 12h30
-    - cron: "30 18 * * *"   # 15h30  (o story das 18h sai junto com o post, no Instagram diário)
+  # Sem cron aqui: o despertador (despertador-stories.yml) dispara às 09h00, 12h30 e 15h30 em ponto.
+  # (o story das 18h sai junto com o post, no Instagram diário)
   workflow_dispatch:
     inputs:
       modo:
@@ -14,6 +14,12 @@ on:
         default: ensaio
       pedido:
         description: "Instrução extra só para este story (opcional)"
+        required: false
+      origem:
+        description: "Quem disparou (preenchido pelo despertador; deixe vazio)"
+        required: false
+      slot:
+        description: "Horário do story (preenchido pelo despertador; deixe vazio)"
         required: false
 
 permissions:
@@ -40,6 +46,7 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           PEDIDO_EXTRA: ${{ inputs.pedido }}
+          STORY_SLOT: ${{ inputs.slot }}
         run: python -m agente.stories gerar
       - name: Mostrar o story
         run: |
@@ -94,6 +101,7 @@ jobs:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           MIDIA_URL: ${{ needs.hospedar.outputs.url }}
+          STORY_SLOT: ${{ inputs.slot }}
         run: python -m agente.stories publicar
       - name: Salvar histórico
         if: always()

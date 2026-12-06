@@ -1,0 +1,27 @@
+name: Despertador · story 15h30
+
+on:
+  schedule:
+    - cron: "47 16 * * *"
+    - cron: "17 17 * * *"
+    - cron: "47 17 * * *"
+    - cron: "17 18 * * *"
+    - cron: "47 18 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: despertador-story-15
+  cancel-in-progress: false
+
+permissions:
+  actions: write
+  contents: read
+
+jobs:
+  despertar:
+    uses: ./.github/workflows/_despertar.yml
+    with:
+      workflow: stories.yml
+      hora: "15:30"
+      ate: "17:30"
+      extra: "--slot"

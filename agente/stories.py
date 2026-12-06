@@ -143,6 +143,8 @@ def agencia_story(historico, extra="", rodadas=3, horario=None):
 
 
 def _slot(hora):
+    if os.environ.get("STORY_SLOT") in HORARIOS:  # disparado pelo despertador para um horário certo
+        return os.environ["STORY_SLOT"]
     return HORARIOS[0] if hora < 11 else (HORARIOS[1] if hora < 14 else HORARIOS[2])
 
 

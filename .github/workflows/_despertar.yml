@@ -1,0 +1,29 @@
+name: Despertar (usado pelos despertadores)
+
+# Workflow reutilizável: espera até a hora certa e dispara o workflow de publicação.
+# Os crons do GitHub atrasam (às vezes horas); por isso cada despertador tem várias tentativas,
+# começando ~2h antes. Só a primeira que chegar dispara; as outras não fazem nada.
+on:
+  workflow_call:
+    inputs:
+      workflow: {type: string, required: true}
+      hora: {type: string, required: true}
+      ate: {type: string, required: true}
+      extra: {type: string, required: false, default: ""}
+
+jobs:
+  despertar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    permissions:
+      actions: write
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Esperar o horário e disparar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python -m agente.despertador --workflow "${{ inputs.workflow }}" --hora "${{ inputs.hora }}" --ate "${{ inputs.ate }}" ${{ inputs.extra }}

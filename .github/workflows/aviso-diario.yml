@@ -1,9 +1,14 @@
 name: Programação do dia
 
+run-name: ${{ inputs.origem || github.workflow }}
+
 on:
-  schedule:
-    - cron: "15 10 * * *"   # 07h15 em Brasília: planeja os stories do dia e manda a programação (~07h30)
+  # Sem cron aqui: o despertador (despertador-programacao.yml) dispara às 07h15 em ponto.
   workflow_dispatch:
+    inputs:
+      origem:
+        description: "Quem disparou (preenchido pelo despertador)"
+        required: false
 
 permissions:
   contents: write
