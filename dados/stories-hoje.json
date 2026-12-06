@@ -1,5 +1,5 @@
 {
- "data": "2026-12-05",
+ "data": "2026-12-06",
  "stories": [
   {
    "horario": "09:00",
@@ -9,24 +9,30 @@
    "passou": true
   },
   {
+   "tipo": "contagem",
+   "porque": "O Réveillon está a 25 dias, a Terracota é a única casa livre na virada e contagem não saiu ontem; o story aquece o Reels das 18h sem repetir o ângulo.",
+   "midia": "terracota-varanda-gourmet.jpg",
+   "rotulo": "",
+   "texto": "Faltam *25 dias* para o Réveillon. Terracota ainda livre. Chama no WhatsApp",
    "horario": "12:30",
-   "tipo": "-",
-   "midia": "",
-   "texto": "",
-   "passou": true
+   "ata": [
+    "Redator de stories: contagem · \"Faltam *25 dias* para o Réveillon. Terracota ainda livre. Chama no WhatsApp\"",
+    "Revisor (rodada 1): aprovou — obs.: Sem problemas graves. A contagem está certa: de 06/12 a 31/12 faltam 25 dias. O texto tem 12 palavras e uma única ênfase. A Casa Terracota está LIVRE no Réveillon segundo o calendário, e o texto não cita preço, o que está correto, já que o período tem valor promocional sem número divulgado. O texto também combina com a foto da varanda gourmet. | Sugestão (não reprova), no story: o valor promocional é o argumento mais forte e ficou de fora. Uma opção dentro do limite de 12 palavras: 'Réveillon em Pipa com *valor promocional*. Terracota ainda livre, chama no WhatsApp' (12 palavras). Se preferir manter a contagem, deixe como está. | Sugestão (não reprova), no story: 'Chama no WhatsApp' aparece sem o número. Se o story não tiver figurinha de link nem cartela automática com o contato, inclua o (84) 99111-8864 como link ou figurinha, para quem vê conseguir fechar sem procurar."
+   ],
+   "previa": "relatorios/previas/2026-12-06/story-1230.jpg"
   },
   {
-   "tipo": "detalhe-da-casa",
-   "porque": "Disponibilidade e dica de Pipa já saíram hoje, e às 18h vem a disponibilidade da Casa Azul; às 15h30, um detalhe bonito da Terracota varia o tipo e a mídia e antecipa o clima de fim de tarde.",
-   "midia": "terracota-jardim.jpg",
-   "rotulo": "",
-   "texto": "Quando o sol baixa em Pipa, o *cobogó* acende o jardim",
+   "tipo": "dica-de-pipa",
+   "porque": "À tarde, quem planeja Pipa ganha uma dica útil e salvável sobre a maré, um assunto diferente da contagem do meio-dia e do Reels de Réveillon das 18h.",
+   "midia": "cartao",
+   "rotulo": "Maré em Pipa",
+   "texto": "Em Pipa, a *maré* manda: várias praias só ficam acessíveis na maré baixa. Confira antes de sair.",
    "horario": "15:30",
    "ata": [
-    "Redator de stories: detalhe-da-casa · \"Quando o sol baixa em Pipa, o *cobogó* acende o jardim\"",
-    "Revisor (rodada 1): aprovou — obs.: Story aprovado, sem problemas graves. Tem 11 palavras (limite 12), uma única ênfase (*cobogó*), sem emojis e sem caixa alta. O texto combina com a foto terracota-jardim.jpg (cobogó terracota e jardim ao pôr do sol). Cobogó e jardim estão nos dados da Casa Terracota (cobogós terracota no resumo e jardim gramado nas comodidades). Não cita preço, disponibilidade nem nome de lugar sem contexto. | Sugestão opcional, não reprova: 'acende o jardim' é poético e funciona com a foto. Se quiser deixar ainda mais claro para quem vê por 3 segundos, uma alternativa é 'Quando o sol baixa em Pipa, o *cobogó* pinta o jardim'."
+    "Redator de stories: dica-de-pipa · \"Em Pipa, a *maré* manda: várias praias só ficam acessíveis na maré baixa. Confira antes de sair.\"",
+    "Revisor (rodada 1): aprovou — obs.: Sugestão de gosto, não reprova: no story (cartão), 'Confira antes de sair' fica um pouco vago. Pode trocar por 'Confira a tábua das marés.', que segue o guia e deixa o texto com 18 palavras, dentro do limite. Texto sugerido: 'Em Pipa, a *maré* manda: várias praias só ficam acessíveis na maré baixa. Confira a tábua das marés.' | Conferido e ok: o fato vem do GUIA DE PIPA (campo 'mares'). O texto tem 17 palavras (limite do cartão: 6 a 18), uma única ênfase, sem emoji e sem caixa alta. A dica é de maré, tipo de conteúdo permitido em cartão, e não cita lugar sem contexto. Não fala de preço nem de disponibilidade, e o tom está adequado."
    ],
-   "previa": "relatorios/previas/2026-12-05/story-1530.jpg"
+   "previa": "relatorios/previas/2026-12-06/story-1530.jpg"
   }
  ]
 }
