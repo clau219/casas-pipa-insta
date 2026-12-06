@@ -1,0 +1,29 @@
+name: Relógio (gatilho externo)
+
+# Chamado pelo cron-job.org nos horários exatos (07h15, 09h00, 12h30, 15h30, 18h00 de Brasília),
+# porque o agendamento do próprio GitHub atrasa horas. Descobre qual horário é este
+# (agente/despertador.py → AGENDA) e dispara o workflow certo. Se já foi disparado, não faz nada.
+on:
+  workflow_dispatch:
+
+concurrency:
+  group: relogio
+  cancel-in-progress: false
+
+permissions:
+  actions: write
+  contents: read
+
+jobs:
+  disparar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Disparar o horário de agora
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python -m agente.despertador --agora
