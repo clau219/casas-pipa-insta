@@ -7,12 +7,17 @@ from .ia import contexto_marca, perguntar
 ESQUEMA = {
     "type": "object",
     "additionalProperties": False,
-    "required": ["aprovado", "problemas"],
+    "required": ["graves", "ajustes"],
     "properties": {
-        "aprovado": {"type": "boolean", "description": "true só se não houver NENHUM problema grave"},
-        "problemas": {
+        "graves": {
             "type": "array",
-            "description": "Cada problema: onde está (gancho, cena N, legenda, story), o que está errado e como corrigir",
+            "description": "SÓ problemas graves (quebram as regras 1 a 6). Cada um: onde está (gancho, cena N, legenda, "
+                           "story), o que está errado e como corrigir. Vazio = aprovado.",
+            "items": {"type": "string"},
+        },
+        "ajustes": {
+            "type": "array",
+            "description": "Sugestões de gosto, que NÃO impedem a publicação. Não liste o que está certo.",
             "items": {"type": "string"},
         },
     },
@@ -39,7 +44,9 @@ legenda. É grave: nome próprio (restaurante, bar, praia, lugar) sem dizer o qu
 dica de restaurante, bar ou noite em cartão só de texto (sem imagem do lugar); texto que não se entende sozinho.
 7. TOM: caloroso, direto, sem "imperdível", "venha conferir", "garanta já".
 
-Aprove (aprovado=true) quando não houver nada grave; ajustes de gosto não reprovam, mas pode listá-los. \
+Separe bem: em "graves" entra só o que quebra as regras acima (fato fora dos DADOS, regra da estratégia, texto \
+que não combina com a foto, forma fora do limite, falta de clareza grave, tom proibido). Tudo o que for gosto, \
+melhoria ou "poderia ficar melhor" vai em "ajustes" e NÃO barra o post. Não liste itens que estão certos. \
 Seja específico em cada problema para o redator conseguir corrigir sem adivinhar.
 
 {contexto}
@@ -59,4 +66,6 @@ def revisar(plano, catalogo):
 {json.dumps({k: plano[k] for k in ("pilar", "post", "story")}, ensure_ascii=False)}
 
 Revise."""
-    return perguntar(SISTEMA.format(contexto=contexto_marca()), pedido, ESQUEMA, esforco="medium", quem="revisor")
+    r = perguntar(SISTEMA.format(contexto=contexto_marca()), pedido, ESQUEMA, esforco="medium", quem="revisor")
+    # mesmo formato de antes para quem chama: aprovado = nenhum problema grave
+    return {"aprovado": not r["graves"], "problemas": r["graves"] or r["ajustes"]}
