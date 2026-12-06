@@ -2,6 +2,7 @@
 """Agente REVISOR: confere fatos, regras e tom do plano antes de qualquer coisa ir ao ar."""
 import json
 
+from .config import MODELO
 from .ia import contexto_marca, perguntar
 
 ESQUEMA = {
@@ -66,6 +67,8 @@ def revisar(plano, catalogo):
 {json.dumps({k: plano[k] for k in ("pilar", "post", "story")}, ensure_ascii=False)}
 
 Revise."""
-    r = perguntar(SISTEMA.format(contexto=contexto_marca()), pedido, ESQUEMA, esforco="medium", quem="revisor")
+    r = perguntar(SISTEMA.format(contexto=contexto_marca()), pedido, ESQUEMA, esforco="high", modelo=MODELO,
+                  quem="revisor")
+    # o revisor é o portão de qualidade: no Sonnet ele barrava posts por "ajustes de gosto"; fica no Opus
     # mesmo formato de antes para quem chama: aprovado = nenhum problema grave
     return {"aprovado": not r["graves"], "problemas": r["graves"] or r["ajustes"]}
