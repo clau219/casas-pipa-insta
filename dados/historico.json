@@ -56,7 +56,7 @@
   "media_id": "18130745671663918",
   "permalink": "https://www.instagram.com/reel/Dgkf1uZh2ni/",
   "metricas": {
-   "curtidas": 2,
+   "curtidas": 3,
    "comentarios": 0
   }
  },
@@ -94,7 +94,7 @@
   "media_id": "18022505588976180",
   "permalink": "https://www.instagram.com/p/DgkgsE-j8_1/",
   "metricas": {
-   "curtidas": 2,
+   "curtidas": 7,
    "comentarios": 0
   }
  },
@@ -126,7 +126,7 @@
   "media_id": "18214048123317759",
   "permalink": "https://www.instagram.com/p/DgkhMlzlqln/",
   "metricas": {
-   "curtidas": 1,
+   "curtidas": 4,
    "comentarios": 0
   }
  },
@@ -168,7 +168,11 @@
    "terracota-jardim.jpg"
   ],
   "media_id": "18120340742171620",
-  "slot": "2026-12-05 15:30"
+  "slot": "2026-12-05 15:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-05T21:25:33.414935-03:00",
@@ -180,6 +184,35 @@
    "frida-deck.jpg"
   ],
   "media_id": "17921535420550116",
-  "slot": "2026-12-05 15:30"
+  "slot": "2026-12-05 15:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
+ },
+ {
+  "data": "2026-12-05T23:15:55.654398-03:00",
+  "tipo": "post",
+  "formato": "foto",
+  "pilar": "Cabe a sua turma",
+  "gancho": "Seis pessoas, uma piscina, *dezembro* em Pipa",
+  "legenda": "Dezembro ainda tem espaço para uma escapada a Pipa antes da correria das festas ☀️\n\nA Casa Azul está livre de 05 a 14/12. As diárias nessa janela começam em R$ 500, com mínimo de 2 noites e sem taxa de limpeza na reserva direta.\n\nCabem até 6 pessoas: são 3 suítes, cada uma com banheiro próprio e ar-",
+  "midias": [
+   "azul-piscina.jpg"
+  ],
+  "media_id": "18104142047419367",
+  "permalink": "https://www.instagram.com/p/DglwlwXmBuY/",
+  "do_plano": "2026-12-05"
+ },
+ {
+  "data": "2026-12-05T23:16:04.885166-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story",
+  "gancho": "Escapada até 14/12: Casa Azul livre para 6. *Chama no WhatsApp*",
+  "midias": [
+   "azul-piscina-jardim.jpg"
+  ],
+  "media_id": "17951526543070947"
  }
 ]
