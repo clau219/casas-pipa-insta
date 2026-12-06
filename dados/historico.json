@@ -214,5 +214,17 @@
    "azul-piscina-jardim.jpg"
   ],
   "media_id": "17951526543070947"
+ },
+ {
+  "data": "2026-12-06T10:34:29.015966-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: bom-dia",
+  "gancho": "Bom dia de domingo em Pipa: café e *piscina* antes da praia",
+  "midias": [
+   "azul-piscina.jpg"
+  ],
+  "media_id": "18098272658173272",
+  "slot": "2026-12-06 09:00"
  }
 ]
