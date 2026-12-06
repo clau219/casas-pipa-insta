@@ -105,6 +105,7 @@ def resumo_historico(historico, dias=30):
 
 def planejar(historico, extra="", pauta=None, correcoes=None, anterior=None):
     """Redator: escreve o plano do dia. Com `correcoes`, reescreve `anterior` atendendo à equipe."""
+    from .config import MODELO
     from .ia import contexto_marca, perguntar
     catalogo = catalogo_midia()
     hist_txt, uso = resumo_historico(historico)
@@ -139,7 +140,8 @@ Planeje o post e o story de hoje."""
 
 Reescreva o plano completo corrigindo esses pontos e mantendo o que estava bom."""
 
-    plano = perguntar(SISTEMA.format(contexto=contexto_marca()), pedido, ESQUEMA, esforco="high", quem="redator")
+    plano = perguntar(SISTEMA.format(contexto=contexto_marca()), pedido, ESQUEMA, esforco="high", modelo=MODELO,
+                      quem="redator")  # o post do feed é a peça principal: Opus
     return validar(plano, catalogo)
 
 

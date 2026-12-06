@@ -17,9 +17,9 @@ FONTES = RAIZ / "agente" / "fontes"
 HISTORICO = DADOS / "historico.json"
 ESTRATEGIA = RAIZ / "estrategia.md"
 
-# Economia: o dia a dia (posts, stories, revisor, diretor de arte) roda no Sonnet, metade do preço do Opus;
-# no Opus ficam o revisor (o portão de qualidade) e o trabalho semanal (estrategista e analista).
-MODELO = os.environ.get("CLAUDE_MODELO", "claude-opus-5-5")               # revisor + semanal
+# Economia: stories e diretor de arte rodam no Sonnet (metade do preço do Opus); no Opus ficam o redator do post,
+# o revisor (o portão de qualidade) e o trabalho semanal (estrategista e analista). Todos com o briefing em cache.
+MODELO = os.environ.get("CLAUDE_MODELO", "claude-opus-5-5")               # redator do post, revisor, semanal
 MODELO_DIARIO = os.environ.get("CLAUDE_MODELO_DIARIO", "claude-sonnet-5-5")  # diário
 IG_API = "https://graph.facebook.com/" + os.environ.get("IG_API_VERSION", "v27.0")
 
