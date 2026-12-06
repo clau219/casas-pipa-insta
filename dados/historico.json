@@ -34,10 +34,7 @@
    "frida-piscina.jpg"
   ],
   "media_id": "17879869458637809",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-05T11:31:00.249404-03:00",
@@ -70,10 +67,7 @@
    "terracota-caminho.jpg"
   ],
   "media_id": "18030815669927095",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-05T11:37:56.392068-03:00",
@@ -94,7 +88,7 @@
   "media_id": "18022505588976180",
   "permalink": "https://www.instagram.com/p/DgkgsE-j8_1/",
   "metricas": {
-   "curtidas": 7,
+   "curtidas": 10,
    "comentarios": 0
   }
  },
@@ -108,10 +102,7 @@
    "azul-fachada.jpg"
   ],
   "media_id": "18123413618073603",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-05T11:42:20.209388-03:00",
@@ -126,7 +117,7 @@
   "media_id": "18214048123317759",
   "permalink": "https://www.instagram.com/p/DgkhMlzlqln/",
   "metricas": {
-   "curtidas": 4,
+   "curtidas": 5,
    "comentarios": 0
   }
  },
@@ -140,10 +131,7 @@
    "azul-varanda.jpg"
   ],
   "media_id": "17870324046675197",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-05T12:29:11.545641-03:00",
@@ -202,7 +190,11 @@
   ],
   "media_id": "18104142047419367",
   "permalink": "https://www.instagram.com/p/DglwlwXmBuY/",
-  "do_plano": "2026-12-05"
+  "do_plano": "2026-12-05",
+  "metricas": {
+   "curtidas": 3,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-05T23:16:04.885166-03:00",
@@ -213,7 +205,11 @@
   "midias": [
    "azul-piscina-jardim.jpg"
   ],
-  "media_id": "17951526543070947"
+  "media_id": "17951526543070947",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-06T10:34:29.015966-03:00",
@@ -225,7 +221,11 @@
    "azul-piscina.jpg"
   ],
   "media_id": "18098272658173272",
-  "slot": "2026-12-06 09:00"
+  "slot": "2026-12-06 09:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-06T11:02:19.512490-03:00",
@@ -237,6 +237,41 @@
    "cartao"
   ],
   "media_id": "18113009651213024",
-  "slot": "2026-12-06 11:00"
+  "slot": "2026-12-06 11:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
+ },
+ {
+  "data": "2026-12-06T12:34:29.195728-03:00",
+  "tipo": "post",
+  "formato": "carrossel",
+  "pilar": "Viver Pipa",
+  "gancho": "Em Pipa, a *maré* escolhe a praia",
+  "legenda": "Primeira lição de quem vem a Pipa: aqui quem manda no roteiro é a maré 🌊\n\nVárias praias e passagens entre elas só ficam livres na maré baixa. A Baía dos Golfinhos, aquela enseada cercada de falésias onde os golfinhos costumam aparecer perto da areia, é o exemplo clássico: pela areia, só com a maré b",
+  "midias": [
+   "azul-jardim.jpg",
+   "cartao",
+   "cartao",
+   "cartao",
+   "cartao",
+   "cartao",
+   "azul-varanda.jpg"
+  ],
+  "media_id": "18186626074426135",
+  "permalink": "https://www.instagram.com/p/DgnL-c7iXdw/",
+  "do_plano": "2026-12-06 12:30"
+ },
+ {
+  "data": "2026-12-06T12:34:37.130126-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story",
+  "gancho": "Novo post: em Pipa, a *maré* escolhe a praia. Corre no feed",
+  "midias": [
+   "azul-sala-estar.jpg"
+  ],
+  "media_id": "18039744323908698"
  }
 ]
