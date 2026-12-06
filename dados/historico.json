@@ -261,7 +261,11 @@
   ],
   "media_id": "18186626074426135",
   "permalink": "https://www.instagram.com/p/DgnL-c7iXdw/",
-  "do_plano": "2026-12-06 12:30"
+  "do_plano": "2026-12-06 12:30",
+  "metricas": {
+   "curtidas": 5,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-06T12:34:37.130126-03:00",
@@ -272,7 +276,11 @@
   "midias": [
    "azul-sala-estar.jpg"
   ],
-  "media_id": "18039744323908698"
+  "media_id": "18039744323908698",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-06T15:31:55.189613-03:00",
@@ -284,6 +292,40 @@
    "cartao"
   ],
   "media_id": "18027966926924340",
-  "slot": "2026-12-06 15:30"
+  "slot": "2026-12-06 15:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
+ },
+ {
+  "data": "2026-12-06T18:03:49.758652-03:00",
+  "tipo": "post",
+  "formato": "reels",
+  "pilar": "POV / sonho",
+  "gancho": "POV: o primeiro café de *2027* em Pipa",
+  "legenda": "A virada é uma noite só. O dia 1º é o que fica na memória ☀️\n\nAcordar numa suíte com ar-condicionado, sem despertador. Passar o café na cozinha completa, com bancada. Sala e cozinha abertas para o jardim, a varanda gourmet com mesa para 8 ao lado da piscina privativa. Depois, o primeiro mergulho do ",
+  "midias": [
+   "terracota-jardim.jpg",
+   "terracota-quarto-casal.jpg",
+   "terracota-cozinha.jpg",
+   "terracota-sala-cozinha.jpg",
+   "terracota-varanda-gourmet.jpg",
+   "cartao"
+  ],
+  "media_id": "18052076444825500",
+  "permalink": "https://www.instagram.com/reel/Dgnxm4IJPDG/",
+  "do_plano": "2026-12-06 18:00"
+ },
+ {
+  "data": "2026-12-06T18:04:11.444103-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story",
+  "gancho": "Seu 1º de janeiro pode começar assim. Terracota *ainda livre*",
+  "midias": [
+   "terracota-varanda-gourmet.jpg"
+  ],
+  "media_id": "18116988743231744"
  }
 ]
