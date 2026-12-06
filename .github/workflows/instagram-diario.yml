@@ -3,7 +3,7 @@ name: Instagram diário
 run-name: ${{ inputs.origem || github.workflow }}
 
 on:
-  # Sem cron aqui: o despertador (despertador-post.yml) dispara às 18h00 em ponto, com modo=publicar.
+  # Sem cron aqui: o cron-job.org chama o Relógio (relogio.yml), que dispara às 12h30 e às 18h00 com modo=publicar.
   workflow_dispatch:
     inputs:
       modo:
@@ -15,7 +15,10 @@ on:
         description: "Instrução extra só para hoje (opcional), ex.: 'post sobre o Réveillon'"
         required: false
       origem:
-        description: "Quem disparou (preenchido pelo despertador; deixe vazio)"
+        description: "Quem disparou (preenchido pelo relógio; deixe vazio)"
+        required: false
+      slot:
+        description: "Qual post: 12:30 ou 18:00 (vazio = decide pela hora)"
         required: false
 
 permissions:
@@ -44,6 +47,7 @@ jobs:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           PEDIDO_EXTRA: ${{ inputs.pedido }}
+          POST_SLOT: ${{ inputs.slot }}
         run: python -m agente.gerar
       - name: Mostrar o plano
         run: |

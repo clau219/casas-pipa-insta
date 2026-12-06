@@ -3,7 +3,7 @@ name: Programação do dia
 run-name: ${{ inputs.origem || github.workflow }}
 
 on:
-  # Sem cron aqui: o despertador (despertador-programacao.yml) dispara às 07h15 em ponto.
+  # Sem cron aqui: o cron-job.org chama o Relógio (relogio.yml) a cada 30 min e ele dispara às 07h30.
   workflow_dispatch:
     inputs:
       origem:
@@ -34,7 +34,10 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python -m agente.stories planejar-dia
-      - name: Montar e aprovar o post das 18h (com prévias)
+      - name: Prévia da tábua de marés
+        continue-on-error: true
+        run: python -m agente.mares previa
+      - name: Montar e aprovar os posts das 12h30 e 18h00 (com prévias)
         continue-on-error: true
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}

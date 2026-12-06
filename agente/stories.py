@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
-"""Stories avulsos ao longo do dia (manhã, almoço, tarde), além do story que sai com o post das 18h.
+"""Stories avulsos ao longo do dia, além dos stories que saem com os posts das 12h30 e 18h00.
+Às 07h00 sai a tábua de marés de Pipa (sem IA: dados da Marinha, ver agente/mares.py).
 
     python -m agente.stories gerar            # redator de stories → revisor → arte, em saida/
     python -m agente.stories gerar --exemplo  # sem IA (teste de renderização)
@@ -12,7 +13,8 @@ import sys
 
 from .config import DADOS, HISTORICO, RAIZ, SAIDA, agora, gravar_json, ler_json
 
-HORARIOS = ["09:00", "12:30", "15:30"]
+HORARIOS = ["09:00", "11:00", "15:30", "20:00"]  # stories da equipe (IA)
+MARES = "07:00"  # tábua de marés
 PLANO_DIA = DADOS / "stories-hoje.json"
 PREVIAS = RAIZ / "relatorios" / "previas"
 
@@ -104,7 +106,7 @@ def planejar_story(historico, extra="", correcoes=None, anterior=None, horario=N
 === STORIES DE ONTEM E DE HOJE ===
 {_stories_recentes(historico)}
 
-=== POST DE FEED DE HOJE (sai às 18h; o story pode conversar com ele, sem repetir) ===
+=== PAUTA DO POST DE FEED DAS 18h DE HOJE (há também um post às 12h30; o story pode conversar com eles, sem repetir) ===
 {json.dumps(pauta, ensure_ascii=False) if pauta else "(sem pauta)"}
 {extra}
 Planeje o story."""
@@ -145,11 +147,12 @@ def agencia_story(historico, extra="", rodadas=3, horario=None):
 def _slot(hora):
     if os.environ.get("STORY_SLOT") in HORARIOS:  # disparado pelo despertador para um horário certo
         return os.environ["STORY_SLOT"]
-    return HORARIOS[0] if hora < 11 else (HORARIOS[1] if hora < 14 else HORARIOS[2])
+    antes = [h for h in HORARIOS if int(h[:2]) <= hora]
+    return antes[-1] if antes else HORARIOS[0]
 
 
 def planejar_dia(historico=None):
-    """De manhã: a equipe planeja e revisa os 3 stories do dia e gera as prévias (dados/stories-hoje.json)."""
+    """De manhã: a equipe planeja e revisa os stories do dia e gera as prévias (dados/stories-hoje.json)."""
     from PIL import Image
     from .renderizar import rodar, story
     historico = ler_json(HISTORICO, []) if historico is None else historico
@@ -202,6 +205,8 @@ def _do_plano(hora):
 def gerar(exemplo=False, pedido=""):
     from .renderizar import story
     historico = ler_json(HISTORICO, [])
+    if os.environ.get("STORY_SLOT") == MARES and not (exemplo or pedido):
+        return _gerar_mares()
     planejado = None if (exemplo or pedido) else _do_plano(agora().hour)
     if exemplo:
         st, ata = dict(EXEMPLO), ["Story de exemplo (sem IA)."]
@@ -223,6 +228,24 @@ def gerar(exemplo=False, pedido=""):
     (SAIDA / "index.html").write_text("<!doctype html><title>midia</title>", encoding="utf-8")
     (SAIDA / "robots.txt").write_text("User-agent: *\nDisallow: /\n", encoding="utf-8")
     print(f"Story: {st['tipo']} · {st['midia']} · \"{st['texto']}\"")
+
+
+def _gerar_mares():
+    """Story das 07h00: tábua de marés de hoje (dados oficiais, sem IA)."""
+    from . import mares
+    hoje = agora().date()
+    if SAIDA.exists():
+        shutil.rmtree(SAIDA)
+    SAIDA.mkdir(parents=True)
+    peca = mares.story(hoje, SAIDA, "mares-" + hoje.strftime("%Y%m%d"))
+    st = {"tipo": "mares", "midia": "tabua-de-mares", "rotulo": "Tábua de marés", "texto": "Marés de hoje: " + mares.resumo(hoje),
+          "porque": "Tábua de marés diária (Marinha do Brasil, Porto de Natal).", "peca": peca,
+          "slot": f"{hoje.isoformat()} {MARES}", "ata": ["Tábua de marés gerada dos dados da Marinha (sem IA)."],
+          "gerado_em": agora().isoformat()}
+    gravar_json(SAIDA / "story.json", st)
+    (SAIDA / "index.html").write_text("<!doctype html><title>midia</title>", encoding="utf-8")
+    (SAIDA / "robots.txt").write_text("User-agent: *\nDisallow: /\n", encoding="utf-8")
+    print(f"Story: {st['texto']}")
 
 
 def publicar():

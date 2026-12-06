@@ -15,11 +15,12 @@
 - **Segunda-feira** (workflow *Agência semanal*): você recebe um aviso do GitHub (Issue, chega por e-mail)
   com o relatório e a pauta da semana. Ela entra no ar sozinha; para mudar, edite `dados/pauta-semana.json`
   ou use o campo "pedido" do Instagram diário.
-- **Todo dia às ~7h30** (workflow *Programação do dia*): a equipe já planeja e revisa os 3 stories do dia
-  (9h, 12h30, 15h30) e você recebe uma Issue "Programação de hoje" com o texto e a **prévia em imagem** de cada
-  story, o post das 18h (tema e gancho) e o que saiu ontem. Chega por e-mail; a do dia anterior é fechada.
-  O **post das 18h também já vem pronto e aprovado** (revisor e diretor de arte), com a prévia da capa, das cenas
-  ou slides, a legenda e o story; às 18h sai exatamente ele (`dados/post-hoje.json`).
+- **Todo dia às 7h** sai o story da **tábua de marés** de Pipa (dados oficiais da Marinha, sem IA; `agente/mares.py`).
+- **Todo dia às ~7h30** (workflow *Programação do dia*): a equipe já planeja e revisa os 4 stories do dia
+  (9h, 11h, 15h30, 20h) e você recebe uma Issue "Programação de hoje" com o texto e a **prévia em imagem** de cada
+  story, a tábua de marés, os 2 posts e o que saiu ontem. Chega por e-mail; a do dia anterior é fechada.
+  Os **posts das 12h30 e das 18h já vêm prontos e aprovados** (revisor e diretor de arte), com a prévia da capa,
+  das cenas ou slides, a legenda e o story; nos horários sai exatamente o que está lá (`dados/post-hoje.json`).
   Não gostou? Me avise ou apague `dados/post-hoje.json` / a entrada em `dados/stories-hoje.json`: a equipe refaz na hora.
 - **Todo dia**: o resumo da execução do *Instagram diário* mostra a **ata da agência** (quem aprovou,
   o que foi corrigido).
@@ -84,8 +85,15 @@ Quando gostar, rode com modo **publicar**. A partir daí ele posta sozinho todo 
 - **Mudar o tom, os temas, as regras**: edite `estrategia.md`.
 - **Guia de Pipa** (`dados/pipa.json`): os fatos sobre praias, marés e passeios que a agência pode usar.
   Corrija ou acrescente o que quiser; o que não estiver lá a equipe não afirma.
-- **Stories do dia**: workflow *Stories do dia* (9h, 12h30, 15h30). Para pausar só os stories: Actions →
-  Stories do dia → "…" → Disable workflow.
+- **Stories do dia**: workflow *Stories do dia* (7h marés, 9h, 11h, 15h30, 20h). Para pausar só os stories:
+  Actions → Stories do dia → "…" → Disable workflow.
+- **Horários**: quem dispara tudo é o **cron-job.org** (conta própria, job "Casas Pipa - relogio a cada 30 min"),
+  que chama o workflow *Relógio* a cada 30 min das 7h às 21h30; os horários ficam em `AGENDA`, no
+  `agente/despertador.py`. O cron do próprio GitHub atrasava 4–5 h e não é mais usado nesses workflows.
+  O token do GitHub usado lá ("cron-job relogio") só pode disparar workflows deste repositório.
+- **Tábua de marés do ano seguinte** (todo dezembro): baixe em marinha.mil.br/chm → Tábuas de Maré → ano →
+  "22 - PORTO DE NATAL" e rode `python -m agente.mares importar "arquivo.pdf"` (grava `dados/mares/natal-AAAA.json`).
+  Já estão importados 2026 e 2027.
 - **Mudar cores, fontes, layouts**: `agente/marca.py` e `agente/renderizar.py`; regere o painel com
   `python -m agente.manual_marca`.
 - **Pedir um post específico**: Run workflow → modo publicar → campo "pedido"

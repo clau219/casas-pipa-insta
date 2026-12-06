@@ -1,9 +1,11 @@
 # -*- coding: utf-8 -*-
 """Etapa 1 (o dia da agência): métricas → redator → revisor → arte → diretor de arte, tudo em saida/.
+São 2 posts de feed por dia: 12h30 e 18h00 (POST_SLOT escolhe qual; sem ele, decide pela hora).
 
     python -m agente.gerar                 # completo (precisa de ANTHROPIC_API_KEY)
     python -m agente.gerar --exemplo       # sem IA, usa um plano de exemplo (teste de renderização)
     python -m agente.gerar --pedido "..."  # instrução extra só para hoje
+    python -m agente.gerar --manha         # de manhã: monta e aprova os 2 posts do dia, com prévias
 """
 import argparse
 import os
@@ -52,7 +54,7 @@ def _renderizar(plano):
     plano["pecas"] = renderizar(plano, SAIDA)
 
 
-def agencia(historico, extra="", rodadas=3):
+def agencia(historico, extra="", rodadas=3, usar_pauta=True):
     """O dia da agência: redator escreve → revisor confere → arte é produzida → diretor de arte aprova.
     Reprovou? O redator reescreve com as correções. O revisor tem poder de veto; o diretor de arte não
     trava o post na última rodada (só registra o aviso)."""
@@ -62,9 +64,9 @@ def agencia(historico, extra="", rodadas=3):
     from .revisor import revisar
 
     catalogo = catalogo_midia()
-    pauta = pauta_de_hoje()
+    pauta = pauta_de_hoje() if usar_pauta else None
     pedidos_arte = []
-    ata = [f"Estrategista: {'pauta do dia — ' + pauta['tema'] if pauta else 'sem pauta para hoje; redator decidiu'}"]
+    ata = [f"Estrategista: {'pauta do dia — ' + pauta['tema'] if pauta else ('sem pauta para hoje; redator decidiu' if usar_pauta else 'post extra do dia; redator decidiu')}"]
     plano = planejar(historico, extra, pauta)
     ata.append(f"Redator: {plano['post']['formato']} · \"{plano['post']['gancho']}\"")
     for rodada in range(1, rodadas + 1):
@@ -95,15 +97,38 @@ def agencia(historico, extra="", rodadas=3):
 
 POST_HOJE = DADOS / "post-hoje.json"
 PREVIAS = RAIZ / "relatorios" / "previas"
+POSTS = ["12:30", "18:00"]  # horários dos posts de feed (Brasília)
 
 
-def _previas_post(plano, pasta):
-    """Imagens leves do post (capa/quadros do Reels ou slides) para a programação do dia."""
+def _slot_post():
+    s = os.environ.get("POST_SLOT", "")
+    if s in POSTS:
+        return s
+    return POSTS[0] if agora().hour < 15 else POSTS[1]
+
+
+def _extra_do_slot(slot, salvos):
+    """O post das 12h30 é o 'extra' do dia: tema, pilar e mídias diferentes do das 18h."""
+    if slot != "12:30":
+        return ""
+    from .estrategista import pauta_de_hoje
+    outro = (salvos.get("18:00") or {}).get("post")
+    pauta = pauta_de_hoje()
+    sobre = (f"gancho \"{outro['gancho']}\", mídias {[c['midia'] for c in outro['cenas']]}" if outro
+             else (f"pauta \"{pauta['tema']}\"" if pauta else "ainda não definido"))
+    return ("Este é o POST DAS 12h30, o primeiro dos dois posts de feed de hoje (o outro sai às 18h00: "
+            f"{sobre}). Faça um post com TEMA, PILAR e MÍDIAS diferentes do das 18h. Bom horário para Pipa "
+            "(pilares Viver Pipa ou Segredo local) e para conteúdo leve de salvar/compartilhar.\n")
+
+
+def _previas_post(plano, pasta, slot):
+    """Imagens leves do post (capa/quadros do Reels ou slides + o story) para a programação do dia."""
     from PIL import Image
     from . import renderizar as R
     destino = PREVIAS / agora().date().isoformat()
     destino.mkdir(parents=True, exist_ok=True)
-    for velho in destino.glob("post-*.jpg"):
+    pref = "post-" + slot.replace(":", "")
+    for velho in destino.glob(f"{pref}-*.jpg"):
         velho.unlink()
     pecas, fontes = plano["pecas"], []
     if pecas["post"]["formato"] == "reels":
@@ -130,7 +155,7 @@ def _previas_post(plano, pasta):
     for i, f in enumerate(fontes):
         im = Image.open(f).convert("RGB")
         im.thumbnail((540, 960))
-        alvo = destino / f"post-{i + 1:02d}.jpg"
+        alvo = destino / f"{pref}-{i + 1:02d}.jpg"
         im.save(alvo, quality=82)
         saida.append(alvo.relative_to(RAIZ).as_posix())
     for q in pasta.glob("_previa*.jpg"):
@@ -138,55 +163,83 @@ def _previas_post(plano, pasta):
     return saida
 
 
-def _plano_da_manha(historico):
-    """Post montado e aprovado de manhã para hoje, se ainda não foi publicado."""
+def _salvos_hoje():
     salvo = ler_json(POST_HOJE) or {}
+    if salvo.get("data") != agora().date().isoformat():
+        return {}
+    if "plano" in salvo and "posts" not in salvo:  # formato antigo (só o post das 18h)
+        return {"18:00": salvo["plano"]}
+    return salvo.get("posts", {})
+
+
+def _plano_da_manha(historico, slot):
+    """Post montado e aprovado de manhã para este horário, se ainda não foi publicado."""
     hoje = agora().date().isoformat()
-    if salvo.get("data") != hoje:
-        return None
-    if any(h.get("do_plano") == hoje for h in historico):
-        return None  # já saiu hoje (ex.: execução manual): a equipe faz outro
-    return salvo["plano"]
+    if any(h.get("do_plano") == f"{hoje} {slot}" for h in historico):
+        return None  # já saiu (ex.: execução manual): a equipe faz outro
+    return _salvos_hoje().get(slot)
+
+
+def _montar_manha(historico, pedido=""):
+    """De manhã: monta e aprova os posts do dia (18h primeiro, que segue a pauta; depois 12h30, diferente)."""
+    hoje = agora().date().isoformat()
+    salvos = _salvos_hoje()
+    for slot in ["18:00", "12:30"]:
+        if slot in salvos:
+            print(f"Post das {slot} já montado hoje: mantido.")
+            continue
+        if slot < agora().strftime("%H:%M"):
+            print(f"Post das {slot}: horário já passou.")
+            continue
+        try:
+            extra = _extra_do_slot(slot, salvos) + (f"Instrução extra do anfitrião para hoje: {pedido}\n" if pedido else "")
+            plano, ata = agencia(historico, extra, usar_pauta=(slot == "18:00"))
+        except Exception as e:  # um post barrado não derruba o outro
+            print(f"aviso: post das {slot} não montado: {e}", file=sys.stderr)
+            continue
+        plano["ata"], plano["slot"], plano["gerado_em"] = ata, slot, agora().isoformat()
+        plano["previas"] = _previas_post(plano, SAIDA, slot)
+        salvos[slot] = {k: v for k, v in plano.items() if k != "pecas"}
+        gravar_json(POST_HOJE, {"data": hoje, "posts": salvos})
+        print(f"Post das {slot} pronto: {plano['post']['formato']} · \"{plano['post']['gancho']}\"")
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--exemplo", action="store_true")
-    ap.add_argument("--manha", action="store_true", help="monta o post das 18h de manhã e gera as prévias")
+    ap.add_argument("--manha", action="store_true", help="monta os posts do dia de manhã e gera as prévias")
     ap.add_argument("--pedido", default=os.environ.get("PEDIDO_EXTRA", ""))
     a = ap.parse_args()
 
     historico = ler_json(HISTORICO, [])
-    if not a.manha:
-        atualizar_metricas(historico)
-        gravar_json(HISTORICO, historico)
+    if a.manha:
+        return _montar_manha(historico)
+    atualizar_metricas(historico)
+    gravar_json(HISTORICO, historico)
 
-    manha = None if (a.exemplo or a.pedido or a.manha) else _plano_da_manha(historico)
+    slot = _slot_post()
+    manha = None if (a.exemplo or a.pedido) else _plano_da_manha(historico, slot)
     if a.exemplo:
         plano = EXEMPLO
         _renderizar(plano)
         ata = ["Plano de exemplo (sem a equipe de IA)."]
     elif manha:
         plano = manha
-        ata = plano.pop("ata", []) + ["Post montado e aprovado de manhã (é o que está na programação do dia)."]
+        ata = plano.pop("ata", []) + [f"Post montado e aprovado de manhã para as {slot} (é o que está na programação do dia)."]
         _renderizar(plano)
-        plano["do_plano"] = agora().date().isoformat()
     else:
-        extra = f"Instrução extra do anfitrião para hoje: {a.pedido}\n" if a.pedido else ""
-        plano, ata = agencia(historico, extra)
+        extra = _extra_do_slot(slot, _salvos_hoje())
+        extra += f"Instrução extra do anfitrião para hoje: {a.pedido}\n" if a.pedido else ""
+        plano, ata = agencia(historico, extra, usar_pauta=(slot == "18:00"))
 
+    plano["slot"] = slot
+    plano["do_plano"] = f"{agora().date().isoformat()} {slot}"
     plano["ata"] = ata
     plano["gerado_em"] = agora().isoformat()
-    if a.manha:
-        plano["previas"] = _previas_post(plano, SAIDA)
-        gravar_json(POST_HOJE, {"data": agora().date().isoformat(),
-                                "plano": {k: v for k, v in plano.items() if k != "pecas"}})
-        print(f"Post das 18h pronto: {plano['post']['formato']} · \"{plano['post']['gancho']}\"")
-        return
     gravar_json(SAIDA / "plano.json", plano)
     (SAIDA / "index.html").write_text("<!doctype html><title>midia</title>", encoding="utf-8")
     (SAIDA / "robots.txt").write_text("User-agent: *\nDisallow: /\n", encoding="utf-8")
-    print(f"Plano: {plano['post']['formato']} · {plano['pilar']} · \"{plano['post']['gancho']}\"")
+    print(f"Plano ({slot}): {plano['post']['formato']} · {plano['pilar']} · \"{plano['post']['gancho']}\"")
     print(f"Arquivos em {SAIDA}")
 
 

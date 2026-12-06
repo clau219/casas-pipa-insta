@@ -73,7 +73,9 @@ Não temos fotos da região, só das casas, e não podemos usar fotos de outros 
   paisagem é a casa; faça a ponte ("…e na volta, a piscina da Casa Azul").
 
 ## Stories (perfil sempre ativo)
-Além do story que sai com o post das 18h, saem 3 stories avulsos: **9h, 12h30 e 15h30** (workflow *Stories do dia*).
+São 2 posts de feed por dia, às **12h30** e às **18h00**, cada um com seu story. Além deles saem 4 stories avulsos:
+**9h, 11h, 15h30 e 20h** (workflow *Stories do dia*), e às **7h** a **tábua de marés** de Pipa (dados da Marinha,
+sem IA). O post das 12h30 tem tema, pilar e mídias diferentes do das 18h.
 Tipos em rodízio: bom dia de Pipa, dica de Pipa, detalhe da casa, disponibilidade, pergunta ao seguidor,
 contagem para a próxima data. Nunca o mesmo tipo nem a mesma mídia duas vezes no dia.
 

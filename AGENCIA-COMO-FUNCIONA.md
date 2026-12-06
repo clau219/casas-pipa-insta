@@ -18,10 +18,11 @@ arte olha as peças prontas, e o post é publicado pela API oficial do Instagram
                      │
    segunda ──► ANALISTA ──► ESTRATEGISTA ──► pauta da semana
                      │
-   07h15 ───► REDATOR ─► REVISOR (veto) ─► ARTE (código) ─► DIRETOR DE ARTE ─► prévia por e-mail
+   07h00 ───► tábua de marés (dados da Marinha, sem IA) ─► story
+   07h30 ───► REDATOR ─► REVISOR (veto) ─► ARTE (código) ─► DIRETOR DE ARTE ─► prévia por e-mail
                      │
-   09h/12h30/15h30 ─► stories planejados de manhã ─► publica
-   18h ──────────► post + story aprovados de manhã ─► publica ─► histórico
+   09h/11h/15h30/20h ─► stories planejados de manhã ─► publica
+   12h30 e 18h ──► posts + stories aprovados de manhã ─► publica ─► histórico
 ```
 
 ---
@@ -38,7 +39,7 @@ fixo** (`output_config.format = json_schema`). Assim o código sempre consegue l
 | **Redator** | `agente/planejar.py` | todo dia | pauta do dia, catálogo de mídia, histórico | plano: formato, gancho, cenas (mídia + texto), legenda, hashtags, story |
 | **Revisor** | `agente/revisor.py` | todo dia | plano + catálogo | `{aprovado, problemas[]}`; **tem veto** |
 | **Diretor de arte** | `agente/diretor_arte.py` | todo dia | **as imagens renderizadas** (visão) | `{aprovado, nota, problemas[]}` |
-| **Redator de stories** | `agente/stories.py` | todo dia, de manhã | catálogo, stories recentes, post do dia | 3 stories (tipo, mídia, rótulo, texto), cada um revisado |
+| **Redator de stories** | `agente/stories.py` | todo dia, de manhã | catálogo, stories recentes, post do dia | 4 stories (tipo, mídia, rótulo, texto), cada um revisado |
 | **Publicador** | `agente/publicar.py` | 18h | peças + plano | posta no Instagram e grava `dados/historico.json` |
 
 **Ciclo de qualidade (até 3 rodadas):**
@@ -62,22 +63,24 @@ fixo** (`output_config.format = json_schema`). Assim o código sempre consegue l
 
 | Hora | Workflow | O que acontece |
 |---|---|---|
-| 07h15 | `aviso-diario.yml` | Planeja e revisa os 3 stories do dia. Monta o post das 18h com a equipe inteira. Gera **prévias em imagem**. Abre uma Issue "Programação de hoje", que chega por **e-mail**, e fecha a do dia anterior. |
-| 09h00, 12h30, 15h30 | `stories.yml` | Publica o story planejado para aquele horário. Se não houver plano, cria um na hora. |
-| 18h00 | `instagram-diario.yml` | Publica **exatamente** o post e o story que estavam na prévia. Se não houver prévia, a equipe faz na hora. |
+| 07h00 | `stories.yml` | Story da **tábua de marés** de Pipa, desenhado pelo código com os dados oficiais da Marinha (`agente/mares.py`, `dados/mares/`). |
+| 07h30 | `aviso-diario.yml` | Planeja e revisa os 4 stories do dia. Monta os posts das 12h30 e 18h com a equipe inteira (temas diferentes). Gera **prévias em imagem**. Abre uma Issue "Programação de hoje", que chega por **e-mail**, e fecha a do dia anterior. |
+| 09h00, 11h00, 15h30, 20h00 | `stories.yml` | Publica o story planejado para aquele horário. Se não houver plano, cria um na hora. |
+| 12h30 e 18h00 | `instagram-diario.yml` | Publica **exatamente** o post e o story que estavam na prévia. Se não houver prévia, a equipe faz na hora. |
 | Segunda 09h00 | `agencia-semanal.yml` | Analista e estrategista rodam e mandam o relatório + a pauta da semana por Issue/e-mail. |
 
 Os workflows usam `concurrency: group: instagram` para nunca rodarem ao mesmo tempo, o que evita conflito no
 histórico.
 
-**Despertadores (horário garantido):** o cron do GitHub atrasa, às vezes por horas. Em 05/12 o post das 18h saiu
-às 23h16. Por isso os workflows de publicação não têm cron próprio. Quem os dispara são os despertadores
-(`despertador-*.yml` + `_despertar.yml` + `agente/despertador.py`):
-- Cada despertador é agendado várias vezes, começando cerca de 2h antes do horário.
-- A primeira tentativa que chega espera até a hora exata e dispara o workflow (título "Automático DATA HORA").
-- As outras tentativas veem esse título e não fazem nada.
-- Se todas atrasarem, a primeira que chegar dentro da janela dispara na hora em que chegar. A janela vai até
-  23h para o post e até um pouco antes do próximo horário para os stories.
+**Relógio externo (horário garantido):** o cron do GitHub atrasa, às vezes 4–5 horas (em 05/12 o post das 18h saiu
+às 23h16, e cron com antecedência também não resolveu). Por isso os workflows de publicação não têm cron:
+- O **cron-job.org** (grátis) chama a API do GitHub a cada 30 min, das 07h00 às 21h30, disparando o workflow
+  `relogio.yml`. Disparo por API começa em segundos.
+- O relógio roda `agente/despertador.py --agora`: olha a `AGENDA` e dispara o workflow do horário (título
+  "Automático DATA HORA"). Se já saiu, não faz nada; se uma chamada falhou, a seguinte recupera dentro da janela.
+- Para mudar horários, mude só a `AGENDA` (em :00 ou :30).
+- Precisa de um token do GitHub de escopo mínimo (só aquele repositório, só *Actions: read and write*), colado
+  no cabeçalho `Authorization: Bearer …` do job no cron-job.org.
 
 **Para corrigir antes de sair:** edite ou apague `dados/post-hoje.json` ou a entrada em `dados/stories-hoje.json`.
 A equipe refaz na hora. Também dá para rodar o workflow manualmente com o campo "pedido".
@@ -157,7 +160,7 @@ O revisor cobra esses limites.
   para não falhar por indisponibilidade.
 - **Avisos por e-mail:** Issues do GitHub. Precisa ligar o *Watch → Custom → Issues* no repositório, senão o
   e-mail não chega.
-- **Custo:** cerca de US$ 20–25/mês de API do Claude, com post diário, 3 stories e relatório semanal. GitHub e
+- **Custo:** cerca de US$ 35–45/mês de API do Claude, com 2 posts por dia, 4 stories e relatório semanal (a tábua de marés não usa IA). GitHub e
   Instagram: grátis.
   - Mantenha **crédito na conta da Anthropic**. Sem saldo, tudo para; aconteceu uma vez.
 

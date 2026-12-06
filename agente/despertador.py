@@ -1,11 +1,10 @@
 # -*- coding: utf-8 -*-
 """Despertador: garante o horário das publicações apesar dos atrasos do agendamento do GitHub.
 
-O cron do GitHub Actions atrasa horas. O gatilho principal é EXTERNO: o cron-job.org chama o
-workflow "Relógio" (relogio.yml) nos horários da AGENDA; o relógio roda `--agora`, que descobre
-qual horário é este e dispara o workflow certo (disparo manual/API começa em segundos).
-Os despertadores com cron do GitHub (despertador-*.yml) ficam de reserva: chegam cedo, esperam a
-hora, e não fazem nada se o horário já foi disparado (título "Automático DATA HORA").
+O cron do GitHub Actions atrasa horas, então o gatilho é EXTERNO: o cron-job.org chama o workflow
+"Relógio" (relogio.yml) a cada 30 min, das 07h00 às 21h30. O relógio roda `--agora`, que dispara cada
+horário da AGENDA que está na janela e ainda não saiu hoje (título "Automático DATA HORA"); disparo por
+API começa em segundos. Para mudar horários, mude só a AGENDA (horários em :00 ou :30).
 
     python -m agente.despertador --agora                 # usado pelo Relógio
     python -m agente.despertador --workflow stories.yml --hora 09:00 --ate 12:00 --slot
@@ -23,11 +22,14 @@ from .config import agora
 
 # workflow, hora (Brasília), até quando ainda vale disparar, opções
 AGENDA = [
-    ("aviso-diario.yml", "07:15", "08:40", {"sem_modo": True}),
-    ("stories.yml", "09:00", "12:00", {"slot": True}),
-    ("stories.yml", "12:30", "15:00", {"slot": True}),
-    ("stories.yml", "15:30", "17:30", {"slot": True}),
-    ("instagram-diario.yml", "18:00", "23:00", {}),
+    ("stories.yml", "07:00", "08:45", {"slot": True}),          # tábua de marés
+    ("aviso-diario.yml", "07:30", "08:45", {"sem_modo": True}),  # programação do dia (e-mail)
+    ("stories.yml", "09:00", "10:45", {"slot": True}),
+    ("stories.yml", "11:00", "12:15", {"slot": True}),
+    ("instagram-diario.yml", "12:30", "15:00", {"slot": True}),   # post 1 + story
+    ("stories.yml", "15:30", "17:45", {"slot": True}),
+    ("instagram-diario.yml", "18:00", "19:45", {"slot": True}),   # post 2 + story
+    ("stories.yml", "20:00", "21:45", {"slot": True}),
 ]
 ANTECEDENCIA = timedelta(minutes=10)  # o relógio pode chegar um pouco antes: espera a hora
 
@@ -76,14 +78,14 @@ def disparar(workflow, hora, ate, slot=False, sem_modo=False, teste=False):
 
 
 def agora_mesmo(teste=False):
-    """Relógio: dispara o horário da agenda que está valendo agora (o mais recente dentro da janela)."""
+    """Relógio: dispara cada horário da agenda que está na janela agora e ainda não saiu hoje
+    (normalmente só o desta meia hora; se uma chamada falhou, recupera o que ficou para trás)."""
     agora_ = agora()
     valendo = [x for x in AGENDA if _hora(x[1], agora_) - ANTECEDENCIA <= agora_ <= _hora(x[2], agora_)]
     if not valendo:
         print(f"{agora_:%H:%M}: nenhum horário da agenda agora.")
-        return
-    wf, hora, ate, op = valendo[-1]
-    disparar(wf, hora, ate, teste=teste, **op)
+    for wf, hora, ate, op in valendo:
+        disparar(wf, hora, ate, teste=teste, **op)
 
 
 def main():

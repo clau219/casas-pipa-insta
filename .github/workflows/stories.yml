@@ -3,8 +3,8 @@ name: Stories do dia
 run-name: ${{ inputs.origem || github.workflow }}
 
 on:
-  # Sem cron aqui: o despertador (despertador-stories.yml) dispara às 09h00, 12h30 e 15h30 em ponto.
-  # (o story das 18h sai junto com o post, no Instagram diário)
+  # Sem cron aqui: o cron-job.org chama o Relógio (relogio.yml), que dispara 07h00 (tábua de marés),
+  # 09h00, 11h00, 15h30 e 20h00. (Os stories das 12h30 e 18h00 saem junto com os posts, no Instagram diário.)
   workflow_dispatch:
     inputs:
       modo:
@@ -16,10 +16,10 @@ on:
         description: "Instrução extra só para este story (opcional)"
         required: false
       origem:
-        description: "Quem disparou (preenchido pelo despertador; deixe vazio)"
+        description: "Quem disparou (preenchido pelo relógio; deixe vazio)"
         required: false
       slot:
-        description: "Horário do story (preenchido pelo despertador; deixe vazio)"
+        description: "Horário do story, ex.: 09:00 (07:00 = tábua de marés; vazio = decide pela hora)"
         required: false
 
 permissions:

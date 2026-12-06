@@ -11,7 +11,6 @@ from .config import DADOS, HISTORICO, RAIZ, agora, ler_json
 NOMES = {"casa-terracota": "Casa Terracota", "casa-frida": "Casa Frida", "casa-azul": "Casa Azul", "todas": "as 3 casas"}
 FORMATOS = {"reels": "Reels", "carrossel": "Carrossel", "foto": "Foto"}
 DIAS = ["segunda", "terça", "quarta", "quinta", "sexta", "sábado", "domingo"]
-STORIES = ["09h00", "12h30", "15h30"]
 RAW = "https://raw.githubusercontent.com/clau219/casas-pipa-insta/main"
 
 
@@ -19,7 +18,24 @@ def _limpo(t):
     return (t or "").replace("*", "")
 
 
+def _post_md(slot, post):
+    imgs = post.get("previas", [])
+    rotulo = ("Capa e cenas do Reels" if post["post"]["formato"] == "reels" else "Slides") + " (a última imagem é o story)"
+    linhas = [f"### Post das {slot.replace(':', 'h')}", "", f"**{rotulo}:**", "",
+              " ".join(f'<img src="{RAW}/{i}" width="150">' for i in imgs), "",
+              "**Legenda:**", "", "> " + post["post"]["legenda"].replace("\n", "\n> "), "",
+              "> " + " ".join(post["post"]["hashtags"]), "",
+              f"**Story junto com o post:** \"{_limpo(post['story']['texto'])}\"", "",
+              f"**Por quê:** {post.get('porque', '')}", ""]
+    ata = post.get("ata", [])
+    if ata:
+        linhas += ["<details><summary>Ata da agência</summary>", ""] + [f"- {x}" for x in ata] + ["", "</details>", ""]
+    return linhas
+
+
 def montar(hoje=None):
+    from .gerar import POSTS, _salvos_hoje
+    from .stories import HORARIOS, MARES
     hoje = hoje or agora().date()
     pauta = ler_json(DADOS / "pauta-semana.json") or {}
     dia = next((d for d in pauta.get("dias", []) if d.get("data") == hoje.isoformat()), None)
@@ -27,9 +43,28 @@ def montar(hoje=None):
 
     plano_st = ler_json(DADOS / "stories-hoje.json") or {}
     st_hoje = {x["horario"]: x for x in plano_st.get("stories", [])} if plano_st.get("data") == hoje.isoformat() else {}
+    posts = _salvos_hoje() if hoje == agora().date() else {}
+    try:
+        from . import mares
+        txt_mares = mares.resumo(hoje)
+    except Exception as e:
+        txt_mares = f"sem dados ({e})"
     linhas += ["| Horário | O quê |", "|---|---|"]
-    for h in STORIES:
-        x = st_hoje.get(h.replace("h", ":"))
+    linhas.append(f"| {MARES.replace(':', 'h')} | Story · Tábua de marés: {txt_mares} |")
+    for hr in sorted(HORARIOS + POSTS):
+        h = hr.replace(":", "h")
+        if hr in POSTS:
+            post = posts.get(hr)
+            if post:
+                linhas.append(f"| **{h}** | **{FORMATOS.get(post['post']['formato'], post['post']['formato'])}** — "
+                              f"\"{_limpo(post['post']['gancho'])}\" + story do post (pronto e aprovado, prévia abaixo) |")
+            elif hr == "18:00" and dia:
+                linhas.append(f"| **{h}** | **{FORMATOS.get(dia['formato'], dia['formato'])} · {NOMES.get(dia['casa'], dia['casa'])}** "
+                              f"— \"{_limpo(dia['gancho_sugerido'])}\" + story do post (montado na hora) |")
+            else:
+                linhas.append(f"| **{h}** | **Post** (montado na hora pela equipe) + story do post |")
+            continue
+        x = st_hoje.get(hr)
         if x and x.get("passou"):
             linhas.append(f"| {h} | (horário já tinha passado quando a programação foi feita) |")
         elif x and x.get("texto") and not x.get("erro"):
@@ -39,41 +74,25 @@ def montar(hoje=None):
             linhas.append(f"| {h} | Story: o revisor barrou o planejado; a equipe tenta de novo na hora |")
         else:
             linhas.append(f"| {h} | Story (planejado na hora) |")
-    salvo = ler_json(DADOS / "post-hoje.json") or {}
-    post = salvo.get("plano") if salvo.get("data") == hoje.isoformat() else None
-    if post:
-        linhas.append(f"| **18h00** | **{FORMATOS.get(post['post']['formato'], post['post']['formato'])}** — "
-                      f"\"{_limpo(post['post']['gancho'])}\" + story do post (pronto e aprovado, prévia abaixo) |")
-    elif dia:
-        linhas.append(f"| **18h00** | **{FORMATOS.get(dia['formato'], dia['formato'])} · {NOMES.get(dia['casa'], dia['casa'])}** "
-                      f"— \"{_limpo(dia['gancho_sugerido'])}\" + story do post |")
-    else:
-        linhas.append("| **18h00** | **Post do dia** (sem pauta para hoje: o redator decide) + story do post |")
     linhas.append("")
     prontos = [x for x in st_hoje.values() if x.get("previa")]
-    if prontos:
-        linhas += ["### Prévia dos stories", "",
-                   "| " + " | ".join(x["horario"].replace(":", "h") for x in prontos) + " |",
-                   "|" + "---|" * len(prontos),
-                   "| " + " | ".join(f'<img src="{RAW}/{x["previa"]}" width="200">' for x in prontos) + " |", ""]
-    if post:
-        imgs = post.get("previas", [])
-        rotulo = ("Capa e cenas do Reels" if post["post"]["formato"] == "reels" else "Slides") + " (a última imagem é o story)"
-        linhas += ["### Post das 18h", "", f"**{rotulo}:**", "",
-                   " ".join(f'<img src="{RAW}/{i}" width="150">' for i in imgs), "",
-                   "**Legenda:**", "", "> " + post["post"]["legenda"].replace("\n", "\n> "), "",
-                   "> " + " ".join(post["post"]["hashtags"]), "",
-                   f"**Story junto com o post:** \"{_limpo(post['story']['texto'])}\"", "",
-                   f"**Por quê:** {post.get('porque', '')}", ""]
-        ata = post.get("ata", [])
-        if ata:
-            linhas += ["<details><summary>Ata da agência</summary>", ""] + [f"- {x}" for x in ata] + ["", "</details>", ""]
-    elif dia:
-        linhas += [f"**Tema do post:** {dia['tema']}", "", f"**Por quê:** {dia['porque']}", ""]
+    mares_img = f"relatorios/previas/{hoje.isoformat()}/mares.jpg"
+    cab = (["07h00"] if (RAIZ / mares_img).exists() else []) + [x["horario"].replace(":", "h") for x in prontos]
+    imgs = ([mares_img] if (RAIZ / mares_img).exists() else []) + [x["previa"] for x in prontos]
+    if imgs:
+        linhas += ["### Prévia dos stories", "", "| " + " | ".join(cab) + " |", "|" + "---|" * len(cab),
+                   "| " + " | ".join(f'<img src="{RAW}/{i}" width="200">' for i in imgs) + " |", ""]
+    for slot in POSTS:
+        if posts.get(slot):
+            linhas += _post_md(slot, posts[slot])
+    if dia and not posts.get("18:00"):
+        linhas += [f"**Tema do post das 18h:** {dia['tema']}", "", f"**Por quê:** {dia['porque']}", ""]
+    post = posts
     if pauta.get("foco_da_semana"):
         linhas += [f"**Foco da semana:** {pauta['foco_da_semana']}", ""]
-    if not post:
-        linhas += ["O post das 18h ainda vai ser montado pela equipe (sem prévia hoje).", ""]
+    faltam = [x.replace(":", "h") for x in POSTS if not posts.get(x)]
+    if faltam:
+        linhas += [f"Post das {' e '.join(faltam)} ainda vai ser montado pela equipe na hora (sem prévia).", ""]
     linhas += ["Não gostou de algo? Me avise antes do horário, ou apague a entrada em `dados/post-hoje.json` / "
                "`dados/stories-hoje.json` para a equipe refazer na hora.", ""]
 
