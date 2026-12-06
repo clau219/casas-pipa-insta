@@ -54,7 +54,7 @@ def _renderizar(plano):
     plano["pecas"] = renderizar(plano, SAIDA)
 
 
-def agencia(historico, extra="", rodadas=3, usar_pauta=True):
+def agencia(historico, extra="", rodadas=4, usar_pauta=True):
     """O dia da agência: redator escreve → revisor confere → arte é produzida → diretor de arte aprova.
     Reprovou? O redator reescreve com as correções. O revisor tem poder de veto; o diretor de arte não
     trava o post na última rodada (só registra o aviso)."""
