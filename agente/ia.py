@@ -3,12 +3,14 @@
 import base64
 import io
 import json
+import os
+from datetime import datetime
 from pathlib import Path
 
 import anthropic
 from PIL import Image
 
-from .config import DADOS, ESTRATEGIA, MODELO
+from .config import DADOS, ESTRATEGIA, MODELO_DIARIO
 
 _cliente = None
 
@@ -36,7 +38,7 @@ def contexto_marca():
     return "\n\n".join(partes)
 
 
-def imagem(caminho, lado=1280):
+def imagem(caminho, lado=900):
     """Bloco de imagem para o Claude ver (reduzida, JPEG)."""
     img = Image.open(caminho).convert("RGB")
     img.thumbnail((lado, lado))
@@ -46,22 +48,57 @@ def imagem(caminho, lado=1280):
                                         "data": base64.standard_b64encode(buf.getvalue()).decode()}}
 
 
-def perguntar(sistema, conteudo, esquema=None, esforco="high", max_tokens=16000):
+# US$ por milhão de tokens: entrada, saída, leitura de cache, gravação de cache (5 min)
+PRECOS = {"claude-opus-5-5": (4, 20, 0.20, 5), "claude-sonnet-5-5": (2, 10, 0.10, 2.5)}
+USO = DADOS / "uso-api.jsonl"
+
+
+def _registrar_uso(modelo, uso, quem):
+    p = PRECOS.get(modelo, PRECOS["claude-opus-5-5"])
+    lido = getattr(uso, "cache_read_input_tokens", 0) or 0
+    gravado = getattr(uso, "cache_creation_input_tokens", 0) or 0
+    custo = (uso.input_tokens * p[0] + uso.output_tokens * p[1] + lido * p[2] + gravado * p[3]) / 1e6
+    linha = {"quando": datetime.now().isoformat(timespec="seconds"), "quem": quem, "modelo": modelo,
+             "entrada": uso.input_tokens, "cache_lido": lido, "cache_gravado": gravado,
+             "saida": uso.output_tokens, "usd": round(custo, 4)}
+    print(f"[uso] {quem}: {modelo} · entrada {uso.input_tokens} · cache {lido} lidos/{gravado} gravados · "
+          f"saída {uso.output_tokens} · US$ {custo:.3f}", flush=True)
+    try:
+        with USO.open("a", encoding="utf-8") as f:
+            f.write(json.dumps(linha, ensure_ascii=False) + chr(10))
+    except OSError:
+        pass
+
+
+def _sistema(sistema):
+    """O briefing da marca (o mesmo para todos os agentes) vai primeiro e fica em cache: as chamadas seguintes
+    do mesmo horário (revisor, segunda rodada, story) pagam ~5% do preço por ele."""
+    ctx = contexto_marca()
+    if ctx not in sistema:
+        return sistema
+    papel = sistema.replace(ctx, "").strip()
+    return [{"type": "text", "text": ctx, "cache_control": {"type": "ephemeral"}},
+            {"type": "text", "text": papel}]
+
+
+def perguntar(sistema, conteudo, esquema=None, esforco="medium", max_tokens=16000, modelo=None, quem="agente"):
     """Uma chamada ao Claude. Com `esquema`, devolve o JSON já lido; sem, devolve o texto."""
+    modelo = modelo or MODELO_DIARIO
     output_config = {"effort": esforco}
     if esquema:
         output_config["format"] = {"type": "json_schema", "schema": esquema}
     if isinstance(conteudo, str):
         conteudo = [{"type": "text", "text": conteudo}]
+    extra = {"betas": ["server-side-fallback-2026-07-01"], "fallbacks": "default"} if "opus" in modelo else {}
     resp = cliente().beta.messages.create(
-        model=MODELO,
+        model=modelo,
         max_tokens=max_tokens,
-        betas=["server-side-fallback-2026-07-01"],
-        fallbacks="default",
-        system=sistema,
+        system=_sistema(sistema),
         output_config=output_config,
         messages=[{"role": "user", "content": conteudo}],
+        **extra,
     )
+    _registrar_uso(modelo, resp.usage, quem)
     if resp.stop_reason == "refusal":
         raise RuntimeError(f"O modelo recusou o pedido: {resp.stop_details}")
     if resp.stop_reason == "max_tokens":

@@ -83,7 +83,7 @@ CATÁLOGO DE MÍDIA disponível para trocas:
 
 Avalie as peças acima."""})
     try:
-        return perguntar(SISTEMA, conteudo, ESQUEMA, esforco="high")
+        return perguntar(SISTEMA, conteudo, ESQUEMA, esforco="medium", quem="diretor de arte")
     finally:
         for q in pasta.glob("_quadro*.jpg"):
             q.unlink()

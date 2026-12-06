@@ -59,4 +59,4 @@ def revisar(plano, catalogo):
 {json.dumps({k: plano[k] for k in ("pilar", "post", "story")}, ensure_ascii=False)}
 
 Revise."""
-    return perguntar(SISTEMA.format(contexto=contexto_marca()), pedido, ESQUEMA, esforco="high")
+    return perguntar(SISTEMA.format(contexto=contexto_marca()), pedido, ESQUEMA, esforco="medium", quem="revisor")

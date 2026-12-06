@@ -108,6 +108,6 @@ jobs:
         run: |
           git config user.name "agente-instagram"
           git config user.email "agente-instagram@users.noreply.github.com"
-          git add dados/historico.json
+          git add dados/historico.json dados/uso-api.jsonl
           git diff --cached --quiet || git commit -m "Histórico: story de $(date +%F)"
           git push

@@ -9,6 +9,7 @@ import sys
 from datetime import timedelta
 
 from .config import DADOS, HISTORICO, RAIZ, agora, gravar_json, ler_json
+from .config import MODELO
 from .ia import perguntar
 
 RELATORIOS = RAIZ / "relatorios"
@@ -84,7 +85,7 @@ def analisar():
 {previos}
 
 Escreva o relatório e os aprendizados."""
-    r = perguntar(SISTEMA, pedido, ESQUEMA, esforco="high")
+    r = perguntar(SISTEMA, pedido, ESQUEMA, esforco="high", modelo=MODELO, quem="analista")
     RELATORIOS.mkdir(exist_ok=True)
     arq = RELATORIOS / f"{hoje.date().isoformat()}.md"
     arq.write_text(f"# Relatório semanal — {hoje.strftime('%d/%m/%Y')}\n\n{r['relatorio']}\n", encoding="utf-8")

@@ -139,7 +139,7 @@ Planeje o post e o story de hoje."""
 
 Reescreva o plano completo corrigindo esses pontos e mantendo o que estava bom."""
 
-    plano = perguntar(SISTEMA.format(contexto=contexto_marca()), pedido, ESQUEMA)
+    plano = perguntar(SISTEMA.format(contexto=contexto_marca()), pedido, ESQUEMA, esforco="high", quem="redator")
     return validar(plano, catalogo)
 
 

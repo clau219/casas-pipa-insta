@@ -119,7 +119,7 @@ Planeje o story."""
 === CORREÇÕES DO REVISOR (atenda TODAS) ===
 {correcoes}"""
     sistema = SISTEMA.format(tipos="\n".join(f"- {k}: {v}" for k, v in TIPOS.items()), contexto=contexto_marca())
-    st = perguntar(sistema, pedido, ESQUEMA)
+    st = perguntar(sistema, pedido, ESQUEMA, esforco="medium", quem="redator de stories")
     existentes = {c["arquivo"] for c in catalogo}
     if st["midia"] not in existentes:
         st["midia"] = "cartao"
