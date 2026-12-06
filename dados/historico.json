@@ -169,5 +169,17 @@
   ],
   "media_id": "18120340742171620",
   "slot": "2026-12-05 15:30"
+ },
+ {
+  "data": "2026-12-05T21:25:33.414935-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: pergunta",
+  "gancho": "Seu dia em Pipa: praia ou *piscina*? Responde este story",
+  "midias": [
+   "frida-deck.jpg"
+  ],
+  "media_id": "17921535420550116",
+  "slot": "2026-12-05 15:30"
  }
 ]
