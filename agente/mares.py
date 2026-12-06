@@ -99,38 +99,32 @@ def resumo(d):
 
 
 def story(d, pasta, arquivo="mares"):
-    """Story 1080x1920 da tábua de marés do dia, na identidade Casas em Pipa."""
+    """Story 1080x1920 da tábua de marés do dia: minimalista, na identidade Casas em Pipa
+    (fundo areia liso, uma linha fina de maré, horários em serifa, muito respiro)."""
     from PIL import Image, ImageDraw
     from . import marca as M
-    from .renderizar import MARGEM, W, H
+    from .renderizar import W, H
 
     ext = extremos(d)
     hoje = [x for x in ext if x[0].date() == d]
-    cor, cor2 = M.AZUL, M.TERRACOTA
-    img = Image.new("RGBA", (W, H), M.AREIA + (255,))
-    img.alpha_composite(M.cobogo(W, H, 150, M.AREIA_2, M.AREIA))
-    img.alpha_composite(Image.new("RGBA", (W, H), M.AREIA + (170,)))
-    faixa = int(H * 0.15)
-    img.alpha_composite(M.cobogo(W, faixa, 120, cor, M.AREIA), (0, 0))
-    img.alpha_composite(M.degrade(W, faixa, 0, faixa, 255, M.AREIA), (0, 0))
-    img.alpha_composite(M.simbolo(76, M.TERRACOTA, M.AREIA), (70, 190))
+    cor, cor2, fio = M.AZUL, M.TERRACOTA, (225, 216, 204)
+    S = 2  # superamostragem: linhas finas e lisas
+    img = Image.new("RGB", (W * S, H * S), M.AREIA)
     d_ = ImageDraw.Draw(img)
-    x = MARGEM
-    M.rotulo(d_, x, 330, "Tábua de marés · Praia da Pipa", 27, cor)
-    M.texto_rico(d_, x, 380, "Marés de *hoje*", W - 2 * x, 118, M.TINTA, cor, max_linhas=1)
-    d_.text((x, 530), f"{DIAS[d.weekday()]}, {d.day} de {MESES[d.month - 1].lower()}", font=M.sans(40, 560),
-            fill=M.TINTA_2)
+    x = 110 * S
+    larg = W * S - 2 * x
 
-    # curva do dia (interpolação cosseno entre os extremos: o formato real da maré)
-    cx0, cy0, cw, ch = 70, 620, W - 140, 380
-    card = Image.new("RGBA", (cw, ch), (0, 0, 0, 0))
-    ImageDraw.Draw(card).rounded_rectangle([0, 0, cw - 1, ch - 1], radius=34, fill=M.BRANCO + (235,))
-    M.colar_com_sombra(img, card, cx0, cy0, 26, 60)
-    d_ = ImageDraw.Draw(img)
-    px0, px1, py0, py1 = cx0 + 50, cx0 + cw - 50, cy0 + 70, cy0 + ch - 70
+    # cabeçalho
+    M.rotulo(d_, x, 250 * S, "Praia da Pipa · Tábua de marés", 24 * S, cor2, peso=600)
+    d_.text((x, 300 * S), "Marés de hoje", font=M.serifa(96 * S, 480), fill=M.TINTA)
+    d_.text((x, 425 * S), f"{DIAS[d.weekday()].split('-')[0].lower()}, {d.day} de {MESES[d.month - 1].lower()}",
+            font=M.serifa(40 * S, 420, True), fill=M.TINTA_2)
+
+    # curva: uma linha fina, sem moldura
+    px0, px1, py0, py1 = x, x + larg, 600 * S, 820 * S
     inicio = datetime.combine(d, datetime.min.time())
-    amin = min(a for _, a, _ in ext) - 0.1
-    amax = max(a for _, a, _ in ext) + 0.1
+    amin = min(a for _, a, _ in ext)
+    amax = max(a for _, a, _ in ext)
 
     def nivel(t):
         for (t0, a0, _), (t1, a1, _) in zip(ext, ext[1:]):
@@ -143,43 +137,46 @@ def story(d, pasta, arquivo="mares"):
         fx = (t - inicio).total_seconds() / 86400
         return px0 + fx * (px1 - px0), py1 - (a - amin) / (amax - amin) * (py1 - py0)
 
-    pts = [ponto(inicio + timedelta(minutes=m), nivel(inicio + timedelta(minutes=m))) for m in range(0, 1441, 6)]
-    area = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    ImageDraw.Draw(area).polygon(pts + [(px1, py1 + 20), (px0, py1 + 20)], fill=cor + (40,))
-    img.alpha_composite(area)
-    d_ = ImageDraw.Draw(img)
-    d_.line(pts, fill=cor, width=7, joint="curve")
-    fh = M.sans(24, 600)
+    d_.line([(px0, py1 + 70 * S), (px1, py1 + 70 * S)], fill=fio, width=2 * S)
+    pts = [ponto(inicio + timedelta(minutes=m), nivel(inicio + timedelta(minutes=m))) for m in range(0, 1441, 4)]
+    d_.line(pts, fill=cor, width=4 * S, joint="curve")
+    fh = M.sans(22 * S, 500)
     for h in (0, 6, 12, 18, 24):
         hx = px0 + h / 24 * (px1 - px0)
-        rot = f"{h:02d}h" if h < 24 else "24h"
-        d_.text((hx - d_.textlength(rot, font=fh) / 2, py1 + 30), rot, font=fh, fill=M.TINTA_2)
+        rot = f"{h:02d}h"
+        tx = min(max(hx - d_.textlength(rot, font=fh) / 2, px0), px1 - d_.textlength(rot, font=fh))
+        d_.text((tx, py1 + 88 * S), rot, font=fh, fill=M.TINTA_2)
     for t, a, tp in hoje:
         X, Y = ponto(t, a)
-        c = cor if tp == "alta" else cor2
-        d_.ellipse([X - 13, Y - 13, X + 13, Y + 13], fill=M.BRANCO, outline=c, width=6)
-        lab = _hora(t)
-        f = M.sans(26, 700)
-        ly = Y - 52 if tp == "alta" else Y + 22
-        d_.text((min(max(X - d_.textlength(lab, font=f) / 2, cx0 + 20), cx0 + cw - 20 - d_.textlength(lab, font=f)), ly),
-                lab, font=f, fill=c)
+        r = 9 * S
+        d_.ellipse([X - r, Y - r, X + r, Y + r], fill=cor if tp == "alta" else cor2)
 
-    # lista
-    y = 1050
-    fhora, falt = M.serifa(88, 560), M.sans(44, 560)
+    # lista: uma linha por maré, separadas por fios
+    y = 1060 * S
+    passo = 132 * S
+    ftp, fhora, falt = M.sans(24 * S, 600), M.serifa(80 * S, 440), M.sans(34 * S, 500)
+    d_.line([(x, y), (x + larg, y)], fill=fio, width=2 * S)
     for t, a, tp in hoje:
         c = cor if tp == "alta" else cor2
-        M.selo(d_, x, y + 26, "maré alta" if tp == "alta" else "maré baixa", c, 26)
-        d_.text((x + 330, y), _hora(t), font=fhora, fill=M.TINTA)
-        d_.text((W - x - d_.textlength(_br(a), font=falt), y + 28), _br(a), font=falt, fill=M.TINTA_2)
-        y += 118
-    M.onda(d_, x, y + 10, 140, cor, 6, 50, 5)
-    M.texto_rico(d_, x, y + 50, "Baía dos Golfinhos pela areia? Só na maré *baixa*.", W - 2 * x, 46, M.TINTA, cor2,
-                 max_linhas=2)
-    d_.text((x, 1700), f"Fonte: {FONTE} (referência para Pipa)", font=M.sans(24, 500), fill=M.TINTA_2)
+        meio = y + passo / 2
+        M.rotulo(d_, x, meio - 14 * S, tp, 24 * S, c, peso=600)
+        hora = _hora(t)
+        d_.text((x + 230 * S, meio - 52 * S), hora, font=fhora, fill=M.TINTA)
+        alt = _br(a)
+        d_.text((x + larg - d_.textlength(alt, font=falt), meio - 20 * S), alt, font=falt, fill=M.TINTA_2)
+        y += passo
+        d_.line([(x, y), (x + larg, y)], fill=fio, width=2 * S)
+
+    # rodapé discreto
+    d_.text((x, y + 70 * S), "Baía dos Golfinhos pela areia: só na maré baixa.", font=M.serifa(34 * S, 420, True),
+            fill=M.TINTA)
+    d_.text((x, 1760 * S), "Fonte: Marinha do Brasil · Porto de Natal", font=M.sans(20 * S, 500), fill=M.TINTA_2)
+    img = img.resize((W, H), Image.LANCZOS).convert("RGBA")
+    img.alpha_composite(M.simbolo(56, M.TERRACOTA, M.AREIA), (W - 110 - 56, 1742))
+    img = img.convert("RGB")
     pasta = Path(pasta)
     pasta.mkdir(parents=True, exist_ok=True)
-    img.convert("RGB").save(pasta / f"{arquivo}.jpg", quality=93)
+    img.save(pasta / f"{arquivo}.jpg", quality=93)
     return {"arquivo": f"{arquivo}.jpg", "video": False}
 
 
