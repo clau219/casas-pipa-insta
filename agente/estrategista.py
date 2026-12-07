@@ -29,11 +29,12 @@ ESQUEMA = {
                 "required": ["data", "formato", "pilar", "casa", "tema", "gancho_sugerido", "midias_sugeridas", "porque"],
                 "properties": {
                     "data": {"type": "string", "description": "AAAA-MM-DD"},
-                    "formato": {"type": "string", "enum": ["reels", "carrossel", "foto"]},
+                    "formato": {"type": "string", "enum": ["reels"]},
                     "pilar": {"type": "string"},
-                    "casa": {"type": "string", "enum": ["casa-terracota", "casa-frida", "casa-azul", "todas"]},
+                    "casa": {"type": "string", "enum": ["casa-terracota", "casa-frida", "casa-azul", "pipa"],
+                             "description": "O tema do Reels: UMA casa, ou \"pipa\" (só paisagens de banco)"},
                     "tema": {"type": "string", "description": "O assunto do post em uma frase"},
-                    "gancho_sugerido": {"type": "string", "description": "Até 8 palavras, UMA ênfase com *asteriscos*"},
+                    "gancho_sugerido": {"type": "string", "description": "A frase da capa: 3 a 7 palavras, diz o tema, UMA ênfase com *asteriscos*"},
                     "midias_sugeridas": {"type": "array", "items": {"type": "string"},
                                          "description": "Arquivos do catálogo que combinam (o redator pode trocar)"},
                     "porque": {"type": "string"},
@@ -47,8 +48,8 @@ SISTEMA = """Você é o ESTRATEGISTA da agência que cuida do Instagram das casa
 Toda segunda você monta a pauta dos próximos 7 dias, que o redator vai executar dia a dia.
 
 Monte uma semana equilibrada e com intenção:
-- siga o ritmo da estratégia (por semana: 4 Reels, 2 carrosséis, 1 foto única) e o rodízio de pilares;
-- distribua as 3 casas (cada uma aparece pelo menos 2 vezes; comparações valem como "todas");
+- todo post é um REELS DE UM TEMA com uma frase só na capa (modelo escolhido pelo anfitrião em 07/12/2026): ou o \n  dia numa casa (só fotos dela), ou um tema de Pipa (só paisagens de banco). Nunca misture casa com banco nem duas casas;
+- siga o rodízio de pilares e distribua: cada casa pelo menos 2 vezes na semana, Pipa 1 ou 2 vezes;
 - pense no calendário: férias, Réveillon, Carnaval e feriados prolongados devem ser anunciados 4 a 8 \
   semanas antes; diga no "porque" quando um post serve a uma data;
 - aprenda com as métricas e com os aprendizados do analista: repita o que trouxe alcance, salvamentos e \

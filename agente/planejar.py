@@ -18,18 +18,18 @@ ESQUEMA = {
             "additionalProperties": False,
             "required": ["formato", "gancho", "cenas", "legenda", "hashtags"],
             "properties": {
-                "formato": {"type": "string", "enum": ["reels", "carrossel", "foto"]},
-                "gancho": {"type": "string", "description": "Título interno do post (NÃO aparece na imagem: o feed não tem texto). Máx. 8 palavras, sem emojis"},
+                "formato": {"type": "string", "enum": ["reels"], "description": "Sempre reels (modelo escolhido pelo anfitrião)"},
+                "gancho": {"type": "string", "description": "A ÚNICA frase que aparece no Reels: vai na capa/1ª cena. 3 a 7 palavras, diz o tema do vídeo (ex.: \"Um dia na *Casa Frida*\"), no máximo uma ênfase com *asteriscos*, sem emojis, sem caixa alta"},
                 "cenas": {
                     "type": "array",
-                    "description": "Sequência de imagens SEM TEXTO. reels: 5 a 8 cenas (a 1ª é a capa); carrossel: 3 a 10 imagens; foto: 1.",
+                    "description": "5 a 8 cenas de UM TEMA SÓ, sem texto (a 1ª é a capa, com o gancho): todas da MESMA casa, ou todas paisagens de Pipa (banco). Nunca misture casa com banco nem duas casas.",
                     "items": {
                         "type": "object",
                         "additionalProperties": False,
                         "required": ["midia", "texto", "segundos"],
                         "properties": {
                             "midia": {"type": "string", "description": "Nome exato de uma foto ou vídeo do catálogo (\"cartao\" é proibido no feed)"},
-                            "texto": {"type": "string", "description": "Sempre vazio: o feed não leva texto na imagem"},
+                            "texto": {"type": "string", "description": "Sempre vazio: só o gancho aparece, na capa"},
                             "segundos": {"type": "number", "description": "Duração da cena no Reels (1.5 a 4)"},
                         },
                     },
@@ -50,9 +50,9 @@ ESQUEMA = {
     },
 }
 
-SISTEMA = """Você é o REDATOR da agência que cuida do Instagram das casas de temporada do anfitrião em Pipa (RN). Todo dia você escreve UM post de feed (Reels, carrossel ou foto) e UM story: escolhe as mídias, o gancho, os textos de tela, a legenda e as hashtags, pensando em alcance (conteúdo que as pessoas salvam, enviam e comentam) e em levar gente a reservar pelo WhatsApp.
+SISTEMA = """Você é o REDATOR da agência que cuida do Instagram das casas de temporada do anfitrião em Pipa (RN). Todo dia você escreve UM post de feed (sempre Reels) e UM story: escolhe as mídias, o gancho (a frase da capa), a legenda e as hashtags, pensando em alcance (conteúdo que as pessoas salvam, enviam e comentam) e em levar gente a reservar pelo WhatsApp.
 
-FEED SÓ COM IMAGEM (decisão do anfitrião, 07/12/2026): o post do feed NÃO tem texto na imagem, nem cartão tipográfico. O feed vende a EXPERIÊNCIA do hóspede: piscina, pôr do sol, varanda, café da manhã, jardim, quarto com luz bonita, e as paisagens de Pipa (praias, falésias, golfinhos, lagoa) do catálogo. Monte uma sequência que dá vontade de estar lá: abra com a imagem mais forte, alterne casa e Pipa com lógica (ex.: o dia do hóspede: café → praia → piscina → pôr do sol), não repita a mesma foto e prefira imagens verticais e vídeos no Reels. Os textos das cenas ficam vazios; o gancho é só um título interno. Todo o contexto (o que é cada lugar, dica, convite para o WhatsApp) vai na LEGENDA, curta e calorosa, e no STORY, que é onde o texto aparece. Imagem de banco é paisagem de Pipa, NÃO é das casas: a legenda nunca pode dar a entender que é a casa.
+FEED = REELS DE UM TEMA COM UMA FRASE NA CAPA (modelo escolhido pelo anfitrião, 07/12/2026; o modelo anterior, que misturava fotos das casas com paisagens de banco, ficou desconexo e não comunicava nada). Todo post do feed é um Reels que conta UMA história só: ou o dia numa casa (todas as cenas da MESMA casa, em ordem lógica: fachada/piscina → deck → área externa → sala → cozinha → quarto, ou da manhã ao fim de tarde), ou um tema de Pipa só com paisagens de banco (ex.: pôr do sol em Pipa, falésias, praias). NUNCA misture casa com banco nem duas casas no mesmo Reels. O GANCHO é a única frase do vídeo: aparece na capa e diz o tema (ex.: "Um dia na *Casa Frida*", "Pôr do sol em *Pipa*"). As outras cenas não têm texto (texto das cenas sempre vazio) e não há cartão tipográfico. Abra com a imagem mais forte do tema, não repita foto, prefira verticais e vídeos. O contexto (o que é cada lugar, dica, convite para o WhatsApp) vai na LEGENDA, curta e calorosa, e combina com as imagens. Imagem de banco é paisagem de Pipa, NÃO é das casas: num Reels de Pipa, a legenda fala de Pipa e pode convidar para se hospedar nas casas, sem dar a entender que a paisagem é a casa.
 Siga a estratégia à risca, principalmente as regras que nunca podem ser quebradas: todo fato sobre as casas, políticas e dicas de Pipa precisa estar nos DADOS (casas e GUIA DE PIPA). Use apenas arquivos que existem no CATÁLOGO DE MÍDIA, com o nome exato. Se houver PAUTA DO DIA (do estrategista), siga o formato, a casa e o tema dela, e melhore o gancho se puder. Varie: evite repetir gancho e mídias dos últimos dias.
 Escreva em português do Brasil.
 
@@ -153,11 +153,18 @@ def validar(plano, catalogo):
     fotos = [c["arquivo"] for c in sorted(catalogo, key=lambda c: c.get("usos_30_dias", 0)) if c["tipo"] == "foto"]
     reserva = iter([f for f in fotos if f not in {c["midia"] for c in plano["post"]["cenas"]}])
     plano["post"]["cenas"] = [c for c in plano["post"]["cenas"] if c["midia"] != "cartao"]  # feed sem cartão
+    plano["post"]["formato"] = "reels"  # modelo escolhido: Reels de um tema com frase na capa
     for cena in plano["post"]["cenas"]:
         cena["texto"] = ""  # feed sem texto na imagem
         if cena["midia"] not in existentes:
             cena["midia"] = next(reserva)
         cena["segundos"] = max(1.5, min(4.0, float(cena.get("segundos") or 2.2)))
+    # Um tema só: fica o grupo da 1ª cena (a mesma casa, ou só banco de Pipa); o resto sai.
+    grupo = {c["arquivo"]: (c.get("casa") or "pipa") for c in catalogo}
+    cenas = plano["post"]["cenas"]
+    if cenas:
+        tema = grupo.get(cenas[0]["midia"], "pipa")
+        plano["post"]["cenas"] = [c for c in cenas if grupo.get(c["midia"], "pipa") == tema]
     # O story que sai junto com o post é só um aviso, sem fatos: a 1ª imagem do post + "post novo".
     # (Dicas e datas vão nos 4 stories do dia; um story com fato errado barrava o post inteiro.)
     plano["story"] = {"midia": plano["post"]["cenas"][0]["midia"] if plano["post"]["cenas"] else next(reserva),

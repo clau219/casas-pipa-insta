@@ -26,10 +26,10 @@ SISTEMA = """Você é o DIRETOR DE ARTE da agência que cuida do Instagram "Casa
 automático (identidade "modernismo tropical": papel areia, cobogó, Fraunces, uma cor por casa); você \
 não muda o design, você julga se ESTE post ficou bonito e eficaz, olhando as imagens reais das peças.
 
-O FEED NÃO TEM TEXTO NA IMAGEM (decisão do anfitrião): o post é só imagem e precisa passar a vibe e a experiência de estar em Pipa (piscina, pôr do sol, casa, praias). Só o story leva texto.
+O FEED É UM REELS DE UM TEMA (decisão do anfitrião): fotos de UMA casa, ou só paisagens de Pipa, em sequência, com UMA frase (o gancho) só na capa/1ª cena, no painel areia do topo; as outras cenas não têm texto.
 Reprove (aprovado=false) se houver algo que um bom diretor de arte não deixaria sair:
-- no feed: foto escura, borrada, torta, sem graça, de baixa resolução, mal recortada (assunto cortado) ou   repetida; capa que não é a imagem mais forte; sequência sem ritmo ou sem lógica;
-- no story: texto ilegível (branco sobre área clara, cortado, encostando na borda, quebra feia de linha) ou   foto que não mostra o que o texto diz.
+- no Reels: foto escura, borrada, torta, sem graça, de baixa resolução, mal recortada (assunto cortado) ou repetida; cenas que não parecem do mesmo tema; capa que não é a imagem mais forte do tema; frase da capa ilegível, cortada ou que não combina com a foto; sequência sem ritmo ou sem lógica;
+- no story: texto ilegível (branco sobre área clara, cortado, encostando na borda, quebra feia de linha) ou foto que não mostra o que o texto diz.
 Detalhes de gosto não reprovam: aprove e, se quiser, liste sugestões.
 Para trocar foto, cite o nome exato de um arquivo do CATÁLOGO, de preferência vertical e sem a marca de \
 baixa resolução. Seja curto e concreto.

@@ -6,9 +6,10 @@
   transições em fade; cartela final com marca e WhatsApp.
 - Carrossel 1080x1350: capa editorial, slides com cartão de legenda e contador, slide final de reserva.
 - Story 1080x1920: foto + cartão areia com o texto.
-- FEED "SÓ VIBE" (pedido do anfitrião, 07/12/2026): o feed não leva texto na imagem. Reels = fotos/vídeos em
-  tela cheia com zoom lento e música; carrossel e foto = imagens limpas em 4:5. Só o crédito obrigatório de
-  imagem de banco aparece (pílula discreta). Texto, dicas e chamadas ficam na legenda e nos stories.
+- FEED "REELS DE UM TEMA" (escolha do anfitrião, 07/12/2026): Reels com fotos/vídeos de UM tema em tela
+  cheia, zoom lento e música; UMA frase (o gancho) só na capa/1ª cena, no painel areia; as outras cenas sem
+  texto; sem cartela final. Carrossel e foto (se usados) = imagens limpas em 4:5. Só o crédito obrigatório de
+  imagem de banco aparece (pílula discreta). Dicas e chamadas ficam na legenda e nos stories.
 """
 import random
 import shutil
@@ -496,14 +497,25 @@ def feed_imagem(nome, destino):
     img.convert("RGB").save(destino, quality=95)
 
 
-def reels_vibe(cenas, destino):
-    """Reels sem texto: cenas em tela cheia, zoom lento, fade e música. Sem cartela final."""
+def _casa_das_cenas(cenas):
+    return next((M.casa_da_midia(c["midia"]) for c in cenas if M.casa_da_midia(c["midia"])), "")
+
+
+def reels_vibe(cenas, destino, gancho=""):
+    """Reels de um tema: cenas em tela cheia, zoom lento, fade e música. A frase (gancho) aparece SÓ na
+    1ª cena, no painel areia do topo; as outras cenas não têm texto. Sem cartela final."""
     tmp = Path(tempfile.mkdtemp())
     partes, duracoes = [], []
+    casa = _casa_das_cenas(cenas)
     for i, c in enumerate(cenas):
         seg = float(c["segundos"]) + (TRANSICAO if i else 0)
         parte = tmp / f"p{i}.mp4"
-        ov = _ov_credito(None, T.credito(c["midia"]), tmp, i)
+        ov = None
+        if i == 0 and gancho:
+            painel, _ = painel_gancho(gancho, M.cor_da_casa(casa), cor_txt=M.cor_texto_da_casa(casa))
+            ov = tmp / "ove0.png"
+            painel.save(ov)
+        ov = _ov_credito(ov, T.credito(c["midia"]), tmp, i)
         if eh_video(c["midia"]):
             _parte_video(caminho(c["midia"]), seg, parte, ov)
         else:
@@ -517,9 +529,12 @@ def reels_vibe(cenas, destino):
     return destino
 
 
-def capa_vibe(cenas, destino):
-    """Capa do Reels: a primeira cena, limpa (na grade aparece recortada em 3:4)."""
+def capa_vibe(cenas, destino, gancho=""):
+    """Capa do Reels: a primeira cena com a frase no painel do topo (dentro do recorte 3:4 da grade)."""
     base = M.recortar(abrir_foto(cenas[0]["midia"]), W, H).convert("RGBA")
+    if gancho:
+        casa = _casa_das_cenas(cenas)
+        base.alpha_composite(painel_gancho(gancho, M.cor_da_casa(casa), cor_txt=M.cor_texto_da_casa(casa))[0])
     desenhar_credito(base, T.credito(cenas[0]["midia"]))
     base.convert("RGB").save(destino, quality=93)
 
@@ -534,8 +549,8 @@ def renderizar(plano, pasta):
     pecas = {"post": {"formato": post["formato"], "arquivos": []}, "story": {}}
     cenas = [c for c in cenas if not eh_cartao(c["midia"])]  # feed sem texto: cartão não entra
     if post["formato"] == "reels":
-        reels_vibe(cenas, pasta / "reels.mp4")
-        capa_vibe(cenas, pasta / "capa.jpg")
+        reels_vibe(cenas, pasta / "reels.mp4", post.get("gancho", ""))
+        capa_vibe(cenas, pasta / "capa.jpg", post.get("gancho", ""))
         pecas["post"]["arquivos"] = ["reels.mp4"]
         pecas["post"]["capa"] = "capa.jpg"
     else:

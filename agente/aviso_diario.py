@@ -8,7 +8,7 @@ from datetime import date, timedelta
 
 from .config import DADOS, HISTORICO, RAIZ, agora, ler_json
 
-NOMES = {"casa-terracota": "Casa Terracota", "casa-frida": "Casa Frida", "casa-azul": "Casa Azul", "todas": "as 3 casas"}
+NOMES = {"casa-terracota": "Casa Terracota", "casa-frida": "Casa Frida", "casa-azul": "Casa Azul", "todas": "as 3 casas", "pipa": "Pipa"}
 FORMATOS = {"reels": "Reels", "carrossel": "Carrossel", "foto": "Foto"}
 DIAS = ["segunda", "terça", "quarta", "quinta", "sexta", "sábado", "domingo"]
 RAW = "https://raw.githubusercontent.com/clau219/casas-pipa-insta/main"
