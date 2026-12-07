@@ -62,6 +62,11 @@ jobs:
           name: story
           path: saida/
           retention-days: 7
+      - uses: actions/upload-artifact@v4
+        with:
+          name: uso
+          path: dados/uso-api.jsonl
+          retention-days: 3
       - uses: actions/upload-pages-artifact@v3
         if: github.event_name == 'schedule' || inputs.modo == 'publicar'
         with:
@@ -96,6 +101,10 @@ jobs:
           path: saida/
       - name: Pegar o histórico mais recente
         run: git pull -q --rebase origin "${GITHUB_REF_NAME}"
+      - uses: actions/download-artifact@v4
+        with:
+          name: uso
+          path: dados/
       - name: Publicar o story
         env:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
