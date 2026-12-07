@@ -74,11 +74,12 @@ def _registrar(reg, **item):
     print(f"OK: midia/terceiros/{item['arquivo']}  ({item['autor']} / {item['fonte']}, {item['licenca']}) — pendente de aprovação")
 
 
-def _comprimir_video(origem, destino):
-    """1080p, sem áudio, até 30 s, ~10-20 MB (o repositório é público e o GitHub limita 100 MB)."""
+def _comprimir_video(origem, destino, inicio=0, duracao=30):
+    """1080p, sem áudio, até 30 s, ~10-20 MB (o repositório é público e o GitHub limita 100 MB).
+    inicio/duracao cortam um trecho: um vídeo longo vira várias opções diferentes na triagem."""
     import imageio_ffmpeg
     ff = imageio_ffmpeg.get_ffmpeg_exe()
-    subprocess.run([ff, "-y", "-loglevel", "error", "-i", str(origem), "-an", "-t", "30",
+    subprocess.run([ff, "-y", "-loglevel", "error", "-ss", str(inicio), "-i", str(origem), "-an", "-t", str(min(duracao, 30)),
                     "-vf", "scale='if(gt(iw,ih),-2,1080)':'if(gt(iw,ih),1080,-2)',fps=30",
                     "-c:v", "libx264", "-crf", "24", "-preset", "slow", "-pix_fmt", "yuv420p",
                     "-movflags", "+faststart", str(destino)], check=True)
@@ -206,29 +207,33 @@ def buscar():
             print("  " + t)
 
 
-def importar(caminho, pagina, autor, descricao, fonte="Pexels", nome=None):
+def importar(caminho, pagina, autor, descricao, fonte="Pexels", nome=None, inicio=0, duracao=30):
     """Arquivo baixado à mão pelo botão do site (ex.: Pexels com a API fechada). Entra como pendente."""
     origem = Path(caminho)
     if not origem.is_file():
         sys.exit(f"Arquivo não encontrado: {origem}")
     reg = _registro()
-    if _ja_tem(reg, pagina):
-        return print(f"já registrado: {pagina}")
-    pid = re.findall(r"(\d+)/?$", pagina)
-    base = nome or f"{_slug(descricao, 40)}-{_slug(fonte, 10)}" + (f"-{pid[0]}" if pid else "")
+    if any(m.get("pagina") == pagina and m.get("inicio", 0) == inicio for m in reg["midias"]):
+        return print(f"já registrado: {pagina} (a partir de {inicio}s)")
+    pid = re.findall(r"[?&]v=([\w-]+)", pagina) or re.findall(r"(\d+)/?$", pagina)
+    base = nome or f"{_slug(descricao, 40)}-{_slug(fonte, 10)}" + (f"-{pid[0]}" if pid else "") + (
+        f"-t{inicio}" if inicio else "")
     TERCEIROS.mkdir(parents=True, exist_ok=True)
     if origem.suffix.lower() in (".mp4", ".mov", ".m4v"):
         arquivo = base + ".mp4"
-        _comprimir_video(origem, TERCEIROS / arquivo)
+        _comprimir_video(origem, TERCEIROS / arquivo, inicio, duracao)
     else:
         from PIL import Image
         arquivo = base + ".jpg"
         im = Image.open(origem).convert("RGB")
         im.thumbnail((2000, 2000))
         im.save(TERCEIROS / arquivo, quality=88)
-    lic = {"Pexels": ("Pexels License", "https://www.pexels.com/license/")}.get(fonte, ("", ""))
+    lic = {"Pexels": ("Pexels License", "https://www.pexels.com/license/"),
+           # YouTube só com o filtro "Creative Commons" (CC BY 3.0, uso comercial com crédito)
+           "YouTube": ("CC BY 3.0", "https://creativecommons.org/licenses/by/3.0/")}.get(fonte, ("", ""))
     _registrar(reg, arquivo=arquivo, autor=autor, fonte=fonte, licenca=lic[0], licenca_url=lic[1],
-               pagina=pagina, descricao=descricao, como="download manual")
+               pagina=pagina, descricao=descricao, como="download manual",
+               **({"inicio": inicio} if inicio else {}))
 
 
 def main():
@@ -253,9 +258,12 @@ def main():
     m.add_argument("--autor", required=True)
     m.add_argument("--descricao", required=True)
     m.add_argument("--nome")
+    m.add_argument("--fonte", default="Pexels", choices=["Pexels", "YouTube"])
+    m.add_argument("--inicio", type=int, default=0, help="segundo onde começa o trecho (vídeo longo → vários trechos)")
+    m.add_argument("--duracao", type=int, default=30, help="duração do trecho em segundos (máx. 30)")
     a = ap.parse_args()
     if a.cmd == "importar":
-        return importar(a.arquivo, a.pagina, a.autor, a.descricao, nome=a.nome)
+        return importar(a.arquivo, a.pagina, a.autor, a.descricao, fonte=a.fonte, nome=a.nome, inicio=a.inicio, duracao=a.duracao)
     if a.cmd == "buscar":
         buscar()
     elif a.cmd == "pexels":
