@@ -484,5 +484,17 @@
    "terracota-jardim.jpg"
   ],
   "media_id": "18108329471367735"
+ },
+ {
+  "data": "2026-12-07T20:04:42.753628-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: pergunta",
+  "gancho": "Na sua viagem a Pipa: *praia* o dia todo ou piscina na volta? Conta pra gente.",
+  "midias": [
+   "cartao"
+  ],
+  "media_id": "18022307753973396",
+  "slot": "2026-12-07 20:00"
  }
 ]
