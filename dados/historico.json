@@ -418,5 +418,17 @@
    "azul-fachada.jpg"
   ],
   "media_id": "18030451505868698"
+ },
+ {
+  "data": "2026-12-07T11:03:48.840536-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: dica-de-pipa",
+  "gancho": "Uma trilha de cerca de *20 minutos* leva do nosso condomínio à Praia do Madeiro, de mar calmo.",
+  "midias": [
+   "cartao"
+  ],
+  "media_id": "18138789124678540",
+  "slot": "2026-12-07 11:00"
  }
 ]
