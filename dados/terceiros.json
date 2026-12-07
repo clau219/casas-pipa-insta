@@ -178,7 +178,8 @@
    "pagina": "https://commons.wikimedia.org/wiki/File:Praia_da_Pipa,_Tibau_do_Sul_(RN).jpg",
    "descricao": "Praia de Pipa vista do alto entre a vegetação, morro verde e mar",
    "baixado_em": "2026-12-07",
-   "status": "pendente"
+   "status": "aprovado",
+   "decidido_em": "2026-12-07"
   },
   {
    "arquivo": "ondas-e-falesia-com-mata-commons.jpg",
@@ -311,6 +312,44 @@
    "baixado_em": "2026-12-07",
    "status": "recusado",
    "decidido_em": "2026-12-07"
+  },
+  {
+   "arquivo": "video-de-drone-falesia-alta-de-pipa-com-pexels-28851644.mp4",
+   "autor": "Andre Dantas",
+   "fonte": "Pexels",
+   "licenca": "Pexels License",
+   "licenca_url": "https://www.pexels.com/license/",
+   "pagina": "https://www.pexels.com/video/stunning-aerial-view-of-pipa-beach-cliffs-28851644/",
+   "descricao": "Vídeo de drone: falésia alta de Pipa com mata no topo e pedras na beira do mar, maré baixa",
+   "como": "download manual",
+   "baixado_em": "2026-12-07",
+   "status": "aprovado",
+   "decidido_em": "2026-12-07"
+  },
+  {
+   "arquivo": "video-de-drone-mar-azul-com-ondas-batend-pexels-20613565.mp4",
+   "autor": "Vinicius Barbosa",
+   "fonte": "Pexels",
+   "licenca": "Pexels License",
+   "licenca_url": "https://www.pexels.com/license/",
+   "pagina": "https://www.pexels.com/video/praia-de-pipa-20613565/",
+   "descricao": "Vídeo de drone: mar azul com ondas batendo nas falésias vermelhas de Pipa",
+   "como": "download manual",
+   "baixado_em": "2026-12-07",
+   "status": "aprovado",
+   "decidido_em": "2026-12-07"
+  },
+  {
+   "arquivo": "video-de-drone-visto-de-cima-estrada-ent-pexels-37663617.mp4",
+   "autor": "Lavoisyer M",
+   "fonte": "Pexels",
+   "licenca": "Pexels License",
+   "licenca_url": "https://www.pexels.com/license/",
+   "pagina": "https://www.pexels.com/video/aerial-view-of-pipa-beach-cliffs-and-sand-dunes-37663617/",
+   "descricao": "Vídeo de drone visto de cima: estrada entre mata e dunas, falésia e ondas no litoral de Pipa",
+   "como": "download manual",
+   "baixado_em": "2026-12-07",
+   "status": "pendente"
   }
  ]
 }

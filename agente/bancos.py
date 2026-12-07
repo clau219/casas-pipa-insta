@@ -205,6 +205,31 @@ def buscar():
             print("  " + t)
 
 
+def importar(caminho, pagina, autor, descricao, fonte="Pexels", nome=None):
+    """Arquivo baixado à mão pelo botão do site (ex.: Pexels com a API fechada). Entra como pendente."""
+    origem = Path(caminho)
+    if not origem.is_file():
+        sys.exit(f"Arquivo não encontrado: {origem}")
+    reg = _registro()
+    if _ja_tem(reg, pagina):
+        return print(f"já registrado: {pagina}")
+    pid = re.findall(r"(\d+)/?$", pagina)
+    base = nome or f"{_slug(descricao, 40)}-{_slug(fonte, 10)}" + (f"-{pid[0]}" if pid else "")
+    TERCEIROS.mkdir(parents=True, exist_ok=True)
+    if origem.suffix.lower() in (".mp4", ".mov", ".m4v"):
+        arquivo = base + ".mp4"
+        _comprimir_video(origem, TERCEIROS / arquivo)
+    else:
+        from PIL import Image
+        arquivo = base + ".jpg"
+        im = Image.open(origem).convert("RGB")
+        im.thumbnail((2000, 2000))
+        im.save(TERCEIROS / arquivo, quality=88)
+    lic = {"Pexels": ("Pexels License", "https://www.pexels.com/license/")}.get(fonte, ("", ""))
+    _registrar(reg, arquivo=arquivo, autor=autor, fonte=fonte, licenca=lic[0], licenca_url=lic[1],
+               pagina=pagina, descricao=descricao, como="download manual")
+
+
 def main():
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
@@ -220,7 +245,15 @@ def main():
     c.add_argument("titulo")
     c.add_argument("--descricao", required=True)
     c.add_argument("--nome")
+    m = sub.add_parser("importar", help="arquivo baixado à mão do site (Pexels)")
+    m.add_argument("arquivo")
+    m.add_argument("--pagina", required=True, help="link da página do vídeo/foto")
+    m.add_argument("--autor", required=True)
+    m.add_argument("--descricao", required=True)
+    m.add_argument("--nome")
     a = ap.parse_args()
+    if a.cmd == "importar":
+        return importar(a.arquivo, a.pagina, a.autor, a.descricao, nome=a.nome)
     if a.cmd == "buscar":
         buscar()
     elif a.cmd == "pexels":
