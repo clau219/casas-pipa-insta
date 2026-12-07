@@ -351,5 +351,17 @@
   ],
   "media_id": "18422535169080262",
   "slot": "2026-12-07 07:00"
+ },
+ {
+  "data": "2026-12-07T09:02:37.602400-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: detalhe-da-casa",
+  "gancho": "Cozinha completa: bancada *amarela*, adega e cafeteira",
+  "midias": [
+   "frida-cozinha.jpg"
+  ],
+  "media_id": "17938214787421964",
+  "slot": "2026-12-07 09:00"
  }
 ]
