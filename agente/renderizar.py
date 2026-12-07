@@ -6,6 +6,9 @@
   transições em fade; cartela final com marca e WhatsApp.
 - Carrossel 1080x1350: capa editorial, slides com cartão de legenda e contador, slide final de reserva.
 - Story 1080x1920: foto + cartão areia com o texto.
+- FEED "SÓ VIBE" (pedido do anfitrião, 07/12/2026): o feed não leva texto na imagem. Reels = fotos/vídeos em
+  tela cheia com zoom lento e música; carrossel e foto = imagens limpas em 4:5. Só o crédito obrigatório de
+  imagem de banco aparece (pílula discreta). Texto, dicas e chamadas ficam na legenda e nos stories.
 """
 import random
 import shutil
@@ -485,6 +488,42 @@ def story(nome, texto, pasta, arquivo="story", rotulo=""):
     return {"arquivo": f"{arquivo}.jpg", "video": False}
 
 
+# ---------------- feed "só vibe": imagem pura, sem texto ----------------
+def feed_imagem(nome, destino):
+    """Slide 4:5 limpo: só a foto (ou um quadro do vídeo) e, se for de banco, o crédito discreto."""
+    img = M.recortar(abrir_foto(nome), FW, FH).convert("RGBA")
+    desenhar_credito(img, T.credito(nome), x=48, y=FH - 52 - 48)
+    img.convert("RGB").save(destino, quality=95)
+
+
+def reels_vibe(cenas, destino):
+    """Reels sem texto: cenas em tela cheia, zoom lento, fade e música. Sem cartela final."""
+    tmp = Path(tempfile.mkdtemp())
+    partes, duracoes = [], []
+    for i, c in enumerate(cenas):
+        seg = float(c["segundos"]) + (TRANSICAO if i else 0)
+        parte = tmp / f"p{i}.mp4"
+        ov = _ov_credito(None, T.credito(c["midia"]), tmp, i)
+        if eh_video(c["midia"]):
+            _parte_video(caminho(c["midia"]), seg, parte, ov)
+        else:
+            fundo = tmp / f"bg{i}.png"
+            M.recortar(abrir_foto(c["midia"]), W * 2, H * 2).save(fundo)
+            _parte_imagem(fundo, seg, parte, i, ov)
+        partes.append(parte)
+        duracoes.append(seg)
+    _juntar(partes, duracoes, destino)
+    shutil.rmtree(tmp, ignore_errors=True)
+    return destino
+
+
+def capa_vibe(cenas, destino):
+    """Capa do Reels: a primeira cena, limpa (na grade aparece recortada em 3:4)."""
+    base = M.recortar(abrir_foto(cenas[0]["midia"]), W, H).convert("RGBA")
+    desenhar_credito(base, T.credito(cenas[0]["midia"]))
+    base.convert("RGB").save(destino, quality=93)
+
+
 # ---------------- tudo ----------------
 def renderizar(plano, pasta):
     """Gera os arquivos do dia em `pasta` e devolve a lista do que publicar."""
@@ -493,29 +532,18 @@ def renderizar(plano, pasta):
     post = plano["post"]
     cenas = post["cenas"]
     pecas = {"post": {"formato": post["formato"], "arquivos": []}, "story": {}}
-    casa_principal = next((M.casa_da_midia(c["midia"]) for c in cenas if M.casa_da_midia(c["midia"])), "")
-    cor = M.cor_texto_da_casa(casa_principal)
-
+    cenas = [c for c in cenas if not eh_cartao(c["midia"])]  # feed sem texto: cartão não entra
     if post["formato"] == "reels":
-        reels(cenas, pasta / "reels.mp4", post["gancho"])
-        capa_reels(cenas, post["gancho"], pasta / "capa.jpg")
+        reels_vibe(cenas, pasta / "reels.mp4")
+        capa_vibe(cenas, pasta / "capa.jpg")
         pecas["post"]["arquivos"] = ["reels.mp4"]
         pecas["post"]["capa"] = "capa.jpg"
-    elif post["formato"] == "foto":
-        slide_capa(cenas[0]["midia"], post["gancho"] or cenas[0]["texto"], pasta / "slide01.jpg", cor, carrossel=False)
-        pecas["post"]["arquivos"] = ["slide01.jpg"]
     else:
-        internas = cenas[1:9]                     # capa + até 8 internas + slide final = 10
-        total = len(internas) + 2
-        slide_capa(cenas[0]["midia"], post["gancho"], pasta / "slide01.jpg", cor)
-        pecas["post"]["arquivos"].append("slide01.jpg")
-        for i, c in enumerate(internas):
-            nome = f"slide{i + 2:02d}.jpg"
-            slide_interno(c["midia"], c["texto"], pasta / nome, i + 2, total, cor)
+        limite = 1 if post["formato"] == "foto" else 10
+        for i, c in enumerate(cenas[:limite]):
+            nome = f"slide{i + 1:02d}.jpg"
+            feed_imagem(c["midia"], pasta / nome)
             pecas["post"]["arquivos"].append(nome)
-        nome = f"slide{total:02d}.jpg"
-        slide_final(pasta / nome, cor)
-        pecas["post"]["arquivos"].append(nome)
 
     st = plano["story"]
     pecas["story"] = story(st["midia"], st["texto"], pasta)

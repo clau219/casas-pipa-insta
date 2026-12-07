@@ -19,22 +19,22 @@ ESQUEMA = {
             "required": ["formato", "gancho", "cenas", "legenda", "hashtags"],
             "properties": {
                 "formato": {"type": "string", "enum": ["reels", "carrossel", "foto"]},
-                "gancho": {"type": "string", "description": "Texto da capa / primeiros 2 segundos, máx. 8 palavras, sem emojis; marque UMA ênfase com *asteriscos*"},
+                "gancho": {"type": "string", "description": "Título interno do post (NÃO aparece na imagem: o feed não tem texto). Máx. 8 palavras, sem emojis"},
                 "cenas": {
                     "type": "array",
-                    "description": "reels: 4 a 7 cenas (a 1ª é a capa); carrossel: capa + 2 a 8 slides; foto: 1. A cartela/slide final de reserva é automática.",
+                    "description": "Sequência de imagens SEM TEXTO. reels: 5 a 8 cenas (a 1ª é a capa); carrossel: 3 a 10 imagens; foto: 1.",
                     "items": {
                         "type": "object",
                         "additionalProperties": False,
                         "required": ["midia", "texto", "segundos"],
                         "properties": {
-                            "midia": {"type": "string", "description": "Nome exato de um arquivo do catálogo, ou \"cartao\" para um cartão tipográfico sem foto"},
-                            "texto": {"type": "string", "description": "Texto na tela (pode ser vazio), máx. 7 palavras (em cena \"cartao\": 6 a 18 palavras, nunca vazio), sem emojis; no máximo UMA ênfase com *asteriscos*"},
+                            "midia": {"type": "string", "description": "Nome exato de uma foto ou vídeo do catálogo (\"cartao\" é proibido no feed)"},
+                            "texto": {"type": "string", "description": "Sempre vazio: o feed não leva texto na imagem"},
                             "segundos": {"type": "number", "description": "Duração da cena no Reels (1.5 a 4)"},
                         },
                     },
                 },
-                "legenda": {"type": "string", "description": "Legenda completa, sem as hashtags"},
+                "legenda": {"type": "string", "description": "Legenda completa, sem as hashtags: aqui vão o contexto, a dica e o convite (WhatsApp)"},
                 "hashtags": {"type": "array", "items": {"type": "string"}},
             },
         },
@@ -44,7 +44,7 @@ ESQUEMA = {
             "required": ["midia", "texto"],
             "properties": {
                 "midia": {"type": "string"},
-                "texto": {"type": "string", "description": "Texto na tela, máx. 12 palavras, sem emojis; no máximo UMA ênfase com *asteriscos*"},
+                "texto": {"type": "string", "description": "Texto na tela do story, máx. 12 palavras, sem emojis; no máximo UMA ênfase com *asteriscos*. O story é onde vai o texto."},
             },
         },
     },
@@ -52,7 +52,8 @@ ESQUEMA = {
 
 SISTEMA = """Você é o REDATOR da agência que cuida do Instagram das casas de temporada do anfitrião em Pipa (RN). Todo dia você escreve UM post de feed (Reels, carrossel ou foto) e UM story: escolhe as mídias, o gancho, os textos de tela, a legenda e as hashtags, pensando em alcance (conteúdo que as pessoas salvam, enviam e comentam) e em levar gente a reservar pelo WhatsApp.
 
-Siga a estratégia à risca, principalmente as regras que nunca podem ser quebradas: todo fato sobre as casas, políticas e dicas de Pipa precisa estar nos DADOS (casas e GUIA DE PIPA). Não temos fotos de Pipa (só das casas): para falar de Pipa use o CARTÃO tipográfico (midia "cartao") ou combine a dica com uma foto da casa que faça sentido (ex.: pôr do sol → varanda). Use apenas arquivos que existem no CATÁLOGO DE MÍDIA, com o nome exato. Se houver PAUTA DO DIA (do estrategista), siga o formato, a casa e o tema dela, e melhore o gancho se puder. Varie: evite repetir gancho e mídias dos últimos dias.
+FEED SÓ COM IMAGEM (decisão do anfitrião, 07/12/2026): o post do feed NÃO tem texto na imagem, nem cartão tipográfico. O feed vende a EXPERIÊNCIA do hóspede: piscina, pôr do sol, varanda, café da manhã, jardim, quarto com luz bonita, e as paisagens de Pipa (praias, falésias, golfinhos, lagoa) do catálogo. Monte uma sequência que dá vontade de estar lá: abra com a imagem mais forte, alterne casa e Pipa com lógica (ex.: o dia do hóspede: café → praia → piscina → pôr do sol), não repita a mesma foto e prefira imagens verticais e vídeos no Reels. Os textos das cenas ficam vazios; o gancho é só um título interno. Todo o contexto (o que é cada lugar, dica, convite para o WhatsApp) vai na LEGENDA, curta e calorosa, e no STORY, que é onde o texto aparece. Imagem de banco é paisagem de Pipa, NÃO é das casas: a legenda nunca pode dar a entender que é a casa.
+Siga a estratégia à risca, principalmente as regras que nunca podem ser quebradas: todo fato sobre as casas, políticas e dicas de Pipa precisa estar nos DADOS (casas e GUIA DE PIPA). Use apenas arquivos que existem no CATÁLOGO DE MÍDIA, com o nome exato. Se houver PAUTA DO DIA (do estrategista), siga o formato, a casa e o tema dela, e melhore o gancho se puder. Varie: evite repetir gancho e mídias dos últimos dias.
 Escreva em português do Brasil.
 
 {contexto}
@@ -86,8 +87,8 @@ def catalogo_midia():
                       "origem": ("banco de imagens livre: paisagem de Pipa, NÃO é das casas" if t.get("fonte")
                                  else "criador parceiro (autorizado)") + "; o crédito entra sozinho na tela e na legenda"})
     itens.append({"arquivo": "cartao", "tipo": "cartao", "casa": "",
-                  "descricao": "Cartão tipográfico da marca (papel areia, cobogó, texto grande em Fraunces), SEM foto. "
-                               "Use para dicas e informações de Pipa, listas, marés, perguntas ao seguidor, contagem "
+                  "descricao": "SÓ PARA STORY (proibido no feed). Cartão tipográfico da marca (papel areia, cobogó, "
+                               "texto grande em Fraunces), SEM foto. Use para dicas e informações de Pipa, listas, marés, perguntas ao seguidor, contagem "
                                "para datas. O texto da cena vira o título do cartão (6 a 18 palavras). Pode ser a capa."})
     return itens
 
@@ -150,8 +151,10 @@ def validar(plano, catalogo):
     """Garante que só arquivos existentes sejam usados."""
     existentes = {c["arquivo"] for c in catalogo}
     fotos = [c["arquivo"] for c in sorted(catalogo, key=lambda c: c.get("usos_30_dias", 0)) if c["tipo"] == "foto"]
-    reserva = iter(fotos)
+    reserva = iter([f for f in fotos if f not in {c["midia"] for c in plano["post"]["cenas"]}])
+    plano["post"]["cenas"] = [c for c in plano["post"]["cenas"] if c["midia"] != "cartao"]  # feed sem cartão
     for cena in plano["post"]["cenas"]:
+        cena["texto"] = ""  # feed sem texto na imagem
         if cena["midia"] not in existentes:
             cena["midia"] = next(reserva)
         cena["segundos"] = max(1.5, min(4.0, float(cena.get("segundos") or 2.2)))

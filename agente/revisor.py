@@ -34,19 +34,22 @@ inventados; nada de prometer resposta automática por direct; WhatsApp correto; 
 Disponibilidade e preço: confira contra o CALENDÁRIO DAS CASAS. É grave: oferecer casa OCUPADA no período; \
 dizer "livre" sem estar lá; qualquer valor em R$ diferente do menor valor mostrado para aquela casa e período/janela; \
 citar número em período COM VALOR PROMOCIONAL sem valor escrito; inventar total, desconto ou porcentagem.
-3. COERÊNCIA ENTRE TEXTO E FOTO: o texto de cada cena tem que combinar com a mídia (pela descrição do \
-catálogo e pela casa do nome do arquivo). Ex.: "piscina" sobre a foto do quarto é problema.
-4. FORMA: gancho até 8 palavras, textos de cena até 7, story até 12 (em mídia "cartao", um cartão só de texto: 6 a 18 palavras); no máximo UMA ênfase com \
+3. FEED SÓ COM IMAGEM: o post do feed NÃO tem texto na imagem (os textos de cena ficam vazios e o gancho é só \
+título interno; não revise a forma deles). Confira a SEQUÊNCIA de imagens: mostra a experiência do hóspede \
+(piscina, pôr do sol, casa, praias de Pipa), sem repetir foto. Confira a LEGENDA contra as imagens: falar de \
+piscina sem nenhuma imagem de piscina, ou tratar paisagem de banco como se fosse a casa, é problema grave. \
+No STORY, o texto tem que combinar com a mídia.
+4. FORMA: story até 12 (em mídia "cartao", um cartão só de texto: 6 a 18 palavras); no máximo UMA ênfase com \
 *asteriscos* por texto; sem emojis nos textos de tela; sem CAIXA ALTA; português correto.
 5. MÍDIA DE CRIADOR PARCEIRO (itens do catálogo com "credito"): o texto não pode dar a entender que a \
 paisagem é a casa; não escreva o crédito (entra sozinho).
-6. CLAREZA (grave): leia cada texto de tela como alguém que NÃO conhece Pipa e vê a peça por 3 segundos, sem \
+6. CLAREZA (grave): leia o texto do story como alguém que NÃO conhece Pipa e vê a peça por 3 segundos, sem \
 legenda. É grave: nome próprio (restaurante, bar, praia, lugar) sem dizer o que é; distância sem dizer de onde; \
 dica de restaurante, bar ou noite em cartão só de texto (sem imagem do lugar); texto que não se entende sozinho.
 7. TOM: caloroso, direto, sem "imperdível", "venha conferir", "garanta já".
 
 Separe bem: em "graves" entra só o que quebra as regras acima (fato fora dos DADOS, regra da estratégia, texto \
-que não combina com a foto, forma fora do limite, falta de clareza grave, tom proibido). Tudo o que for gosto, \
+ou legenda que não combina com as imagens, forma fora do limite, falta de clareza grave, tom proibido). Tudo o que for gosto, \
 melhoria ou "poderia ficar melhor" vai em "ajustes" e NÃO barra o post. Não liste itens que estão certos. \
 Seja específico em cada problema para o redator conseguir corrigir sem adivinhar.
 
