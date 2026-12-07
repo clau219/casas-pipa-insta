@@ -157,10 +157,7 @@
   ],
   "media_id": "18120340742171620",
   "slot": "2026-12-05 15:30",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-05T21:25:33.414935-03:00",
@@ -173,10 +170,7 @@
   ],
   "media_id": "17921535420550116",
   "slot": "2026-12-05 15:30",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-05T23:15:55.654398-03:00",
@@ -206,10 +200,7 @@
    "azul-piscina-jardim.jpg"
   ],
   "media_id": "17951526543070947",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-06T10:34:29.015966-03:00",
@@ -315,7 +306,8 @@
   ],
   "media_id": "18052076444825500",
   "permalink": "https://www.instagram.com/reel/Dgnxm4IJPDG/",
-  "do_plano": "2026-12-06 18:00"
+  "do_plano": "2026-12-06 18:00",
+  "metricas": {}
  },
  {
   "data": "2026-12-06T18:04:11.444103-03:00",
@@ -326,7 +318,11 @@
   "midias": [
    "terracota-varanda-gourmet.jpg"
   ],
-  "media_id": "18116988743231744"
+  "media_id": "18116988743231744",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-06T20:02:09.146116-03:00",
@@ -338,7 +334,11 @@
    "cartao"
   ],
   "media_id": "18113479913243649",
-  "slot": "2026-12-06 20:00"
+  "slot": "2026-12-06 20:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-07T07:02:31.918039-03:00",
@@ -350,7 +350,11 @@
    "tabua-de-mares"
   ],
   "media_id": "18422535169080262",
-  "slot": "2026-12-07 07:00"
+  "slot": "2026-12-07 07:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-07T09:02:37.602400-03:00",
@@ -362,7 +366,11 @@
    "frida-cozinha.jpg"
   ],
   "media_id": "17938214787421964",
-  "slot": "2026-12-07 09:00"
+  "slot": "2026-12-07 09:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-07T09:53:08.146238-03:00",
@@ -374,6 +382,41 @@
    "frida-piscina.jpg"
   ],
   "media_id": "18045618827638858",
-  "slot": "2026-12-07 09:00"
+  "slot": "2026-12-07 09:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
+ },
+ {
+  "data": "2026-12-07T10:38:19.103101-03:00",
+  "tipo": "post",
+  "formato": "reels",
+  "pilar": "Segredo local",
+  "gancho": "Da piscina ao Madeiro a pé",
+  "legenda": "Pouca gente sabe, mas dá para sair da piscina e chegar à praia a pé 🌿\n\nDo fim da rua do bosque, no Condomínio Pipa Natureza, onde ficam as nossas casas, sai uma trilha de cerca de 20 minutos até a Praia do Madeiro. O Madeiro tem mar mais calmo, é bom para banho e para aprender surf, e é comum ver go",
+  "midias": [
+   "azul-fachada.jpg",
+   "azul-entrada.jpg",
+   "praia-de-pipa-vista-do-alto-da-falesia-m-pexels-27237395.jpg",
+   "falesia-verde-praia-em-curva-e-mar-azul-pexels-30911921.jpg",
+   "mata-da-pipa-falesia-vertical-commons.jpg",
+   "azul-piscina.jpg",
+   "azul-piscina-jardim.jpg"
+  ],
+  "media_id": "18136907053794320",
+  "permalink": "https://www.instagram.com/reel/Dgpjardh7Rn/",
+  "do_plano": "2026-12-07 12:30"
+ },
+ {
+  "data": "2026-12-07T10:38:35.942682-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story",
+  "gancho": "Post novo no *feed*: vem ver",
+  "midias": [
+   "azul-fachada.jpg"
+  ],
+  "media_id": "18030451505868698"
  }
 ]
