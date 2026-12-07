@@ -1,0 +1,34 @@
+{"quando": "2026-12-07T10:32:14", "quem": "redator de stories", "modelo": "claude-sonnet-5-5", "entrada": 16101, "cache_lido": 0, "cache_gravado": 11814, "saida": 150, "usd": 0.0632}
+{"quando": "2026-12-07T10:32:21", "quem": "revisor", "modelo": "claude-opus-5-5", "entrada": 1277, "cache_lido": 0, "cache_gravado": 11599, "saida": 670, "usd": 0.0765}
+{"quando": "2026-12-07T10:32:22", "quem": "redator de stories", "modelo": "claude-sonnet-5-5", "entrada": 16428, "cache_lido": 11814, "cache_gravado": 0, "saida": 143, "usd": 0.0355}
+{"quando": "2026-12-07T10:32:27", "quem": "revisor", "modelo": "claude-opus-5-5", "entrada": 1270, "cache_lido": 11599, "cache_gravado": 0, "saida": 419, "usd": 0.0158}
+{"quando": "2026-12-07T10:32:30", "quem": "redator de stories", "modelo": "claude-sonnet-5-5", "entrada": 16203, "cache_lido": 11814, "cache_gravado": 0, "saida": 184, "usd": 0.0354}
+{"quando": "2026-12-07T10:32:44", "quem": "revisor", "modelo": "claude-opus-5-5", "entrada": 1298, "cache_lido": 11599, "cache_gravado": 0, "saida": 1548, "usd": 0.0385}
+{"quando": "2026-12-07T10:32:47", "quem": "redator de stories", "modelo": "claude-sonnet-5-5", "entrada": 16640, "cache_lido": 11814, "cache_gravado": 0, "saida": 152, "usd": 0.036}
+{"quando": "2026-12-07T10:32:58", "quem": "revisor", "modelo": "claude-opus-5-5", "entrada": 1284, "cache_lido": 11599, "cache_gravado": 0, "saida": 1219, "usd": 0.0318}
+{"quando": "2026-12-07T10:33:00", "quem": "redator de stories", "modelo": "claude-sonnet-5-5", "entrada": 16611, "cache_lido": 11814, "cache_gravado": 0, "saida": 146, "usd": 0.0359}
+{"quando": "2026-12-07T10:33:14", "quem": "revisor", "modelo": "claude-opus-5-5", "entrada": 1278, "cache_lido": 11599, "cache_gravado": 0, "saida": 1415, "usd": 0.0357}
+{"quando": "2026-12-07T10:33:16", "quem": "redator de stories", "modelo": "claude-sonnet-5-5", "entrada": 16203, "cache_lido": 11814, "cache_gravado": 0, "saida": 163, "usd": 0.0352}
+{"quando": "2026-12-07T10:33:32", "quem": "revisor", "modelo": "claude-opus-5-5", "entrada": 1296, "cache_lido": 11599, "cache_gravado": 0, "saida": 1781, "usd": 0.0431}
+{"quando": "2026-12-07T10:33:34", "quem": "redator de stories", "modelo": "claude-sonnet-5-5", "entrada": 16678, "cache_lido": 11814, "cache_gravado": 0, "saida": 156, "usd": 0.0361}
+{"quando": "2026-12-07T10:33:51", "quem": "revisor", "modelo": "claude-opus-5-5", "entrada": 1287, "cache_lido": 11599, "cache_gravado": 0, "saida": 1660, "usd": 0.0407}
+{"quando": "2026-12-07T10:33:52", "quem": "redator de stories", "modelo": "claude-sonnet-5-5", "entrada": 16635, "cache_lido": 11814, "cache_gravado": 0, "saida": 150, "usd": 0.036}
+{"quando": "2026-12-07T10:34:01", "quem": "revisor", "modelo": "claude-opus-5-5", "entrada": 1282, "cache_lido": 11599, "cache_gravado": 0, "saida": 854, "usd": 0.0245}
+{"quando": "2026-12-07T10:34:04", "quem": "redator de stories", "modelo": "claude-sonnet-5-5", "entrada": 16266, "cache_lido": 11814, "cache_gravado": 0, "saida": 191, "usd": 0.0356}
+{"quando": "2026-12-07T10:34:13", "quem": "revisor", "modelo": "claude-opus-5-5", "entrada": 1364, "cache_lido": 11599, "cache_gravado": 0, "saida": 960, "usd": 0.027}
+{"quando": "2026-12-07T10:34:45", "quem": "redator", "modelo": "claude-opus-5-5", "entrada": 17688, "cache_lido": 0, "cache_gravado": 12351, "saida": 3438, "usd": 0.2013}
+{"quando": "2026-12-07T10:35:08", "quem": "revisor", "modelo": "claude-opus-5-5", "entrada": 2780, "cache_lido": 11599, "cache_gravado": 0, "saida": 2580, "usd": 0.065}
+{"quando": "2026-12-07T10:35:17", "quem": "diretor de arte", "modelo": "claude-sonnet-5-5", "entrada": 18502, "cache_lido": 0, "cache_gravado": 0, "saida": 821, "usd": 0.0452}
+{"quando": "2026-12-07T10:35:44", "quem": "redator", "modelo": "claude-opus-5-5", "entrada": 19896, "cache_lido": 12351, "cache_gravado": 0, "saida": 3139, "usd": 0.1448}
+{"quando": "2026-12-07T10:36:02", "quem": "revisor", "modelo": "claude-opus-5-5", "entrada": 2978, "cache_lido": 11599, "cache_gravado": 0, "saida": 1930, "usd": 0.0528}
+{"quando": "2026-12-07T10:36:06", "quem": "diretor de arte", "modelo": "claude-sonnet-5-5", "entrada": 19351, "cache_lido": 0, "cache_gravado": 0, "saida": 282, "usd": 0.0415}
+{"quando": "2026-12-07T10:36:35", "quem": "redator", "modelo": "claude-opus-5-5", "entrada": 17534, "cache_lido": 12351, "cache_gravado": 0, "saida": 3055, "usd": 0.1337}
+{"quando": "2026-12-07T10:37:00", "quem": "revisor", "modelo": "claude-opus-5-5", "entrada": 2893, "cache_lido": 11599, "cache_gravado": 0, "saida": 2923, "usd": 0.0724}
+{"quando": "2026-12-07T10:37:14", "quem": "redator", "modelo": "claude-opus-5-5", "entrada": 18894, "cache_lido": 12351, "cache_gravado": 0, "saida": 1761, "usd": 0.1133}
+{"quando": "2026-12-07T10:37:39", "quem": "revisor", "modelo": "claude-opus-5-5", "entrada": 2896, "cache_lido": 11599, "cache_gravado": 0, "saida": 2798, "usd": 0.0699}
+{"quando": "2026-12-07T10:38:31", "quem": "diretor de arte", "modelo": "claude-sonnet-5-5", "entrada": 15198, "cache_lido": 0, "cache_gravado": 0, "saida": 715, "usd": 0.0375}
+{"quando": "2026-12-07T10:38:51", "quem": "redator", "modelo": "claude-opus-5-5", "entrada": 19439, "cache_lido": 12351, "cache_gravado": 0, "saida": 2329, "usd": 0.1268}
+{"quando": "2026-12-07T10:39:20", "quem": "revisor", "modelo": "claude-opus-5-5", "entrada": 2818, "cache_lido": 11599, "cache_gravado": 0, "saida": 3089, "usd": 0.0754}
+{"quando": "2026-12-07T10:39:31", "quem": "redator", "modelo": "claude-opus-5-5", "entrada": 18846, "cache_lido": 12351, "cache_gravado": 0, "saida": 1369, "usd": 0.1052}
+{"quando": "2026-12-07T10:40:02", "quem": "revisor", "modelo": "claude-opus-5-5", "entrada": 2821, "cache_lido": 11599, "cache_gravado": 0, "saida": 3472, "usd": 0.083}
+{"quando": "2026-12-07T10:40:52", "quem": "diretor de arte", "modelo": "claude-sonnet-5-5", "entrada": 15926, "cache_lido": 0, "cache_gravado": 0, "saida": 390, "usd": 0.0358}
