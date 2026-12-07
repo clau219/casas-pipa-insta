@@ -44,7 +44,7 @@ ESQUEMA = {
             "required": ["midia", "texto"],
             "properties": {
                 "midia": {"type": "string"},
-                "texto": {"type": "string", "description": "Texto na tela do story, máx. 12 palavras, sem emojis; no máximo UMA ênfase com *asteriscos*. O story é onde vai o texto."},
+                "texto": {"type": "string", "description": "Ignorado: o story que sai com o post é automático (a 1ª imagem do post + aviso de post novo). Preencha com a 1ª mídia e texto vazio."},
             },
         },
     },
@@ -158,8 +158,10 @@ def validar(plano, catalogo):
         if cena["midia"] not in existentes:
             cena["midia"] = next(reserva)
         cena["segundos"] = max(1.5, min(4.0, float(cena.get("segundos") or 2.2)))
-    if plano["story"]["midia"] not in existentes:
-        plano["story"]["midia"] = next(reserva)
+    # O story que sai junto com o post é só um aviso, sem fatos: a 1ª imagem do post + "post novo".
+    # (Dicas e datas vão nos 4 stories do dia; um story com fato errado barrava o post inteiro.)
+    plano["story"] = {"midia": plano["post"]["cenas"][0]["midia"] if plano["post"]["cenas"] else next(reserva),
+                      "texto": "Post novo no *feed*: vem ver"}
     fmt = plano["post"]["formato"]
     cenas = plano["post"]["cenas"]
     if fmt == "foto":
