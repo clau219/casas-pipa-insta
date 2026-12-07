@@ -151,7 +151,7 @@ def _commons_info(titulo):
     return ii, g("LicenseShortName"), g("LicenseUrl"), g("Artist") or g("Credit")
 
 
-def commons(titulo, descricao, nome=None):
+def commons(titulo, descricao, nome=None, autor_credito=None):
     if not titulo.startswith("File:"):
         titulo = "File:" + titulo
     reg = _registro()
@@ -161,7 +161,8 @@ def commons(titulo, descricao, nome=None):
         return print(f"já registrado: {pagina}")
     if not LICENCAS_OK.match(licenca):
         sys.exit(f"Licença '{licenca}' não aceita (só CC0, domínio público, CC BY, CC BY-SA). Nada baixado.")
-    autor = re.sub(r" from .*$", "", re.sub(r"\s+", " ", autor)).strip()[:50] or "autor desconhecido"
+    limpo = re.sub(r"^Flickr user:\s*", "", re.sub(r" from .*$", "", re.sub(r"\s+", " ", autor))).strip()[:50]
+    autor = autor_credito or limpo or "autor desconhecido"
     base = nome or f"{_slug(descricao, 40)}-commons"
     arquivo = base + ".jpg"
     TERCEIROS.mkdir(parents=True, exist_ok=True)
@@ -245,6 +246,7 @@ def main():
     c.add_argument("titulo")
     c.add_argument("--descricao", required=True)
     c.add_argument("--nome")
+    c.add_argument("--autor", help="crédito exigido pelo autor, se diferente do campo do Commons")
     m = sub.add_parser("importar", help="arquivo baixado à mão do site (Pexels)")
     m.add_argument("arquivo")
     m.add_argument("--pagina", required=True, help="link da página do vídeo/foto")
@@ -259,7 +261,7 @@ def main():
     elif a.cmd == "pexels":
         pexels(a.id, a.descricao, a.video, a.nome)
     else:
-        commons(a.titulo, a.descricao, a.nome)
+        commons(a.titulo, a.descricao, a.nome, a.autor)
 
 
 if __name__ == "__main__":
