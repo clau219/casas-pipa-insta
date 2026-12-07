@@ -1,8 +1,14 @@
 {
- "atualizado_em": "2026-12-05",
- "como_preencher": "A disponibilidade e as diárias agora vêm sozinhas (calendário do Stays + dados/precos.csv). Aqui você só marca PROMOÇÕES: casa, período (Réveillon, Férias de janeiro, Carnaval ou Semana Santa) e, se quiser divulgar, o valor por noite (ou null para só dizer 'valor promocional'). Atualize a data acima; depois de 14 dias sem atualizar, as promoções deixam de valer.",
- "promocoes": [
-  {"casa": "casa-terracota", "periodo": "Réveillon", "valor": null}
- ],
- "observacao": ""
+  "atualizado_em": "2026-12-07",
+  "como_preencher": "A disponibilidade e as diárias agora vêm sozinhas (calendário do Stays + dados/precos.csv). Aqui você só marca PROMOÇÕES: casa, período (Réveillon, Férias de janeiro, Carnaval ou Semana Santa) e, se quiser divulgar, o valor por noite (ou null para só dizer 'valor promocional'). Atualize a data acima; depois de 14 dias sem atualizar, as promoções deixam de valer. BLOQUEIOS: período já vendido que ainda não aparece no Stays (casa ou \"todas\", entrada e saída AAAA-MM-DD); a equipe trata como OCUPADO.",
+  "promocoes": [],
+  "observacao": "Réveillon 2026/2027: TODAS as casas reservadas (esgotado). Não ofereça Réveillon; pode comunicar que esgotou e convidar para outras datas.",
+  "bloqueios": [
+    {
+      "casa": "todas",
+      "entrada": "2026-12-27",
+      "saida": "2027-01-03",
+      "motivo": "Réveillon esgotado nas 3 casas (anfitrião, 07/12/2026)"
+    }
+  ]
 }

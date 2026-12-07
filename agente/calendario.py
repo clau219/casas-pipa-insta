@@ -6,7 +6,8 @@
 - Disponibilidade: lida do Stays a cada execução (o iCal de exportação não traz nomes de hóspedes).
 - Diárias: tabela do Stays (a mesma que vai para os canais; o Airbnb recebe +15% por cima).
   Reserva direta = valor da tabela, sem taxa de limpeza. Se mudar preços no Stays, atualize dados/precos.csv.
-- Promoções: dados/disponibilidade.json (o anfitrião marca).
+- Promoções e bloqueios: dados/disponibilidade.json (o anfitrião marca). Bloqueio = período vendido/fechado que
+  ainda não aparece no Stays: vale como OCUPADO para a equipe.
 """
 import csv
 import sys
@@ -74,15 +75,29 @@ def _promocoes():
     return (d.get("promocoes", []) if idade <= 14 else []), d.get("observacao", ""), idade
 
 
+def _bloqueios():
+    """Noites ocupadas marcadas à mão em dados/disponibilidade.json: {casa: set(datas)} ("todas" = as 3)."""
+    out = {c: set() for c in ICAL}
+    for b in (ler_json(DADOS / "disponibilidade.json") or {}).get("bloqueios", []):
+        ini, fim = date.fromisoformat(b["entrada"]), date.fromisoformat(b["saida"])
+        for c in (ICAL if b.get("casa", "todas") == "todas" else [b["casa"]]):
+            d = ini
+            while d < fim:
+                out[c].add(d)
+                d += timedelta(days=1)
+    return out
+
+
 def montar():
     """Devolve {'casas': {casa: {'janelas': [...], 'periodos': [...]}}, 'erro': str|None}."""
     hoje = agora().date()
     fim = hoje + timedelta(days=HORIZONTE)
     precos = _precos()
+    bloq = _bloqueios()
     out = {"hoje": hoje.isoformat(), "casas": {}, "erro": None}
     for casa, url in ICAL.items():
         try:
-            ocup = _noites_ocupadas(url)
+            ocup = _noites_ocupadas(url) | bloq[casa]
         except Exception as e:  # sem calendário a equipe não fala de datas
             out["erro"] = f"{NOMES[casa]}: {e}"
             return out
