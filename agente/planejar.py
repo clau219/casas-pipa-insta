@@ -66,6 +66,8 @@ def catalogo_midia():
     from .config import FOTOS, VIDEOS
     itens = []
     for f in fotos:
+        if f.get("usar") is False:  # o anfitrião tirou esta foto (python -m agente.fotos)
+            continue
         item = {"arquivo": f["arquivo"], "tipo": "foto", "casa": f["casa"], "descricao": f["descricao"]}
         try:
             w, h = Image.open(FOTOS / f["arquivo"]).size

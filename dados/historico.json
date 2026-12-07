@@ -55,7 +55,9 @@
   "metricas": {
    "curtidas": 3,
    "comentarios": 0
-  }
+  },
+  "excluido": true,
+  "excluido_motivo": "arquivado pelo anfitrião em 07/12/2026 (feed sem texto / Reels desconexo)"
  },
  {
   "data": "2026-12-05T11:31:06.519303-03:00",
@@ -90,7 +92,9 @@
   "metricas": {
    "curtidas": 10,
    "comentarios": 0
-  }
+  },
+  "excluido": true,
+  "excluido_motivo": "arquivado pelo anfitrião em 07/12/2026 (feed sem texto / Reels desconexo)"
  },
  {
   "data": "2026-12-05T11:38:16.601698-03:00",
@@ -119,7 +123,9 @@
   "metricas": {
    "curtidas": 5,
    "comentarios": 0
-  }
+  },
+  "excluido": true,
+  "excluido_motivo": "arquivado pelo anfitrião em 07/12/2026 (feed sem texto / Reels desconexo)"
  },
  {
   "data": "2026-12-05T11:42:38.210111-03:00",
@@ -188,7 +194,9 @@
   "metricas": {
    "curtidas": 3,
    "comentarios": 0
-  }
+  },
+  "excluido": true,
+  "excluido_motivo": "arquivado pelo anfitrião em 07/12/2026 (feed sem texto / Reels desconexo)"
  },
  {
   "data": "2026-12-05T23:16:04.885166-03:00",
@@ -256,7 +264,9 @@
   "metricas": {
    "curtidas": 5,
    "comentarios": 0
-  }
+  },
+  "excluido": true,
+  "excluido_motivo": "arquivado pelo anfitrião em 07/12/2026 (feed sem texto / Reels desconexo)"
  },
  {
   "data": "2026-12-06T12:34:37.130126-03:00",
@@ -307,7 +317,9 @@
   "media_id": "18052076444825500",
   "permalink": "https://www.instagram.com/reel/Dgnxm4IJPDG/",
   "do_plano": "2026-12-06 18:00",
-  "metricas": {}
+  "metricas": {},
+  "excluido": true,
+  "excluido_motivo": "arquivado pelo anfitrião em 07/12/2026 (feed sem texto / Reels desconexo)"
  },
  {
   "data": "2026-12-06T18:04:11.444103-03:00",
@@ -406,7 +418,9 @@
   ],
   "media_id": "18136907053794320",
   "permalink": "https://www.instagram.com/reel/Dgpjardh7Rn/",
-  "do_plano": "2026-12-07 12:30"
+  "do_plano": "2026-12-07 12:30",
+  "excluido": true,
+  "excluido_motivo": "arquivado pelo anfitrião em 07/12/2026 (feed sem texto / Reels desconexo)"
  },
  {
   "data": "2026-12-07T10:38:35.942682-03:00",

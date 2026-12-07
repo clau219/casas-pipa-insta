@@ -122,7 +122,9 @@
  {
   "arquivo": "frida-suite-king.jpg",
   "casa": "casa-frida",
-  "descricao": "Suíte com cama king e ar-condicionado"
+  "descricao": "Suíte com cama king e ar-condicionado",
+  "usar": false,
+  "fora_desde": "2026-12-07"
  },
  {
   "arquivo": "frida-quarto.jpg",
