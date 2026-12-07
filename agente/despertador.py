@@ -28,7 +28,7 @@ AGENDA = [
     ("stories.yml", "11:00", "12:15", {"slot": True}),
     ("instagram-diario.yml", "12:30", "15:00", {"slot": True}),   # post 1 + story
     ("stories.yml", "15:30", "17:45", {"slot": True}),
-    ("instagram-diario.yml", "18:00", "19:45", {"slot": True}),   # post 2 + story
+    # ("instagram-diario.yml", "18:00", "19:45", {"slot": True}),   # post 2 + story  (PAUSADO 07/12: novo modelo de feed em aprovação)
     ("stories.yml", "20:00", "21:45", {"slot": True}),
 ]
 ANTECEDENCIA = timedelta(minutes=10)  # o relógio pode chegar um pouco antes: espera a hora
