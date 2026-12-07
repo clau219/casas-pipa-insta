@@ -7,7 +7,12 @@ Como funciona:
 3. Registre em dados/terceiros.json: arquivo, autor (@), descricao, autorizado_em (AAAA-MM-DD), como.
 4. A agência passa a usar; o crédito "Vídeo: @autor" entra na tela e "🎥 @autor" na legenda, sozinho.
 
-Sem registro com data de autorização, o arquivo é ignorado. Perfis de hospedagem (concorrentes) nunca entram.
+Bancos públicos (Pexels, Wikimedia Commons): baixados por agente/bancos.py, entram com "fonte" e "licenca"
+em vez de autorização; o crédito vira "Autor / Pexels" e a legenda cita a licença.
+
+Sem registro com data de autorização (ou licença livre), o arquivo é ignorado.
+SELEÇÃO MANUAL: tudo entra como status "pendente" e só vai para a agência depois de aprovado na triagem
+(python -m agente.triagem). Perfis de hospedagem (concorrentes) nunca entram.
 """
 from .config import DADOS, MIDIA, ler_json
 
@@ -27,8 +32,16 @@ def autorizados():
     bloqueados = _concorrentes()
     out = {}
     for item in reg.get("midias", []):
+        if not (PASTA / item.get("arquivo", "")).is_file():
+            continue
+        if item.get("status", "aprovado") != "aprovado":       # seleção manual: só o que você aprovou na triagem
+            continue
+        if item.get("fonte") and item.get("licenca"):          # banco público com licença livre
+            if item.get("autor"):
+                out[item["arquivo"]] = {**item, "autor": f'{item["autor"]} / {item["fonte"]}'}
+            continue
         autor = (item.get("autor") or "").strip().lstrip("@")
-        if not (autor and item.get("autorizado_em") and (PASTA / item.get("arquivo", "")).is_file()):
+        if not (autor and item.get("autorizado_em")):
             continue
         if autor.lower() in bloqueados or item.get("hospedagem"):
             continue
@@ -42,9 +55,22 @@ def credito(nome):
 
 
 def creditos_da_legenda(nomes):
-    autores = []
+    todos = autorizados()
+    criadores, bancos = [], []
     for n in nomes:
-        a = credito(n)
-        if a and a not in autores:
-            autores.append(a)
-    return ("🎥 Imagens: " + ", ".join(autores) + " (com autorização)") if autores else ""
+        t = todos.get(n)
+        if not t:
+            continue
+        if t.get("fonte"):
+            txt = f'{t["autor"].rsplit(" / ", 1)[0]} ({t["fonte"]}' + (
+                f', {t["licenca"]})' if t["licenca"].upper().startswith("CC") else ")")
+            if txt not in bancos:
+                bancos.append(txt)
+        elif t["autor"] not in criadores:
+            criadores.append(t["autor"])
+    linhas = []
+    if criadores:
+        linhas.append("🎥 Imagens: " + ", ".join(criadores) + " (com autorização)")
+    if bancos:
+        linhas.append("📷 Imagens de Pipa: " + "; ".join(bancos))
+    return "\n".join(linhas)
