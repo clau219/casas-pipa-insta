@@ -431,10 +431,7 @@
   ],
   "media_id": "18121630957800662",
   "slot": "2026-12-07 15:30",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-07T18:10:29.406461-03:00",
@@ -557,7 +554,11 @@
   ],
   "media_id": "18030531644864232",
   "permalink": "https://www.instagram.com/reel/DgsWMjJM_Th/",
-  "do_plano": "2026-12-08 12:30"
+  "do_plano": "2026-12-08 12:30",
+  "metricas": {
+   "curtidas": 1,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-08T12:40:47.933689-03:00",
@@ -568,7 +569,11 @@
   "midias": [
    "fim-de-tarde-coqueiros-vertical-commons.jpg"
   ],
-  "media_id": "18121605592819940"
+  "media_id": "18121605592819940",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-08T15:33:18.992636-03:00",
@@ -580,6 +585,41 @@
    "azul-varanda.jpg"
   ],
   "media_id": "17928568659448439",
-  "slot": "2026-12-08 15:30"
+  "slot": "2026-12-08 15:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
+ },
+ {
+  "data": "2026-12-08T18:05:21.472220-03:00",
+  "tipo": "post",
+  "formato": "reels",
+  "pilar": "Tour de uma casa",
+  "gancho": "Casa livre em Pipa antes do *Natal*",
+  "legenda": "Antes da correria das festas, uma pausa em Pipa 🌿\n\nNa Casa Terracota, a sala, a cozinha e a varanda gourmet formam um só ambiente, aberto para a piscina privativa, com pé-direito alto e muita luz natural. Dá para cozinhar, conversar e ficar de olho em quem está na água ao mesmo tempo. E no fim da ta",
+  "midias": [
+   "terracota-varanda-gourmet.jpg",
+   "terracota-sala.jpg",
+   "terracota-sala-cozinha.jpg",
+   "terracota-entrada.jpg",
+   "terracota-cobogo.jpg",
+   "terracota-banheiro.jpg",
+   "terracota-jardim.jpg"
+  ],
+  "media_id": "18138799507834241",
+  "permalink": "https://www.instagram.com/reel/Dgs7Y1QgBzC/",
+  "do_plano": "2026-12-08 18:00"
+ },
+ {
+  "data": "2026-12-08T18:05:30.983294-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story",
+  "gancho": "Post novo no *feed*: vem ver",
+  "midias": [
+   "terracota-varanda-gourmet.jpg"
+  ],
+  "media_id": "18126195997962708"
  }
 ]
