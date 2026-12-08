@@ -77,7 +77,9 @@
  {
   "arquivo": "terracota-caminho.jpg",
   "casa": "casa-terracota",
-  "descricao": "Caminho do jardim até o portão"
+  "descricao": "Caminho do jardim até o portão",
+  "usar": false,
+  "fora_desde": "2026-12-08"
  },
  {
   "arquivo": "frida-piscina.jpg",
