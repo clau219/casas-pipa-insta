@@ -345,10 +345,7 @@
   ],
   "media_id": "18422535169080262",
   "slot": "2026-12-07 07:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-07T09:02:37.602400-03:00",
@@ -361,10 +358,7 @@
   ],
   "media_id": "17938214787421964",
   "slot": "2026-12-07 09:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-07T09:53:08.146238-03:00",
@@ -377,10 +371,7 @@
   ],
   "media_id": "18045618827638858",
   "slot": "2026-12-07 09:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-07T10:38:19.103101-03:00",
@@ -414,10 +405,7 @@
    "azul-fachada.jpg"
   ],
   "media_id": "18030451505868698",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-07T11:03:48.840536-03:00",
@@ -430,10 +418,7 @@
   ],
   "media_id": "18138789124678540",
   "slot": "2026-12-07 11:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-07T15:33:31.846229-03:00",
@@ -516,7 +501,11 @@
    "tabua-de-mares"
   ],
   "media_id": "17917917747286269",
-  "slot": "2026-12-08 07:00"
+  "slot": "2026-12-08 07:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-08T09:03:08.683748-03:00",
@@ -528,7 +517,11 @@
    "azul-piscina-jardim.jpg"
   ],
   "media_id": "18077122388788012",
-  "slot": "2026-12-08 09:00"
+  "slot": "2026-12-08 09:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-08T11:03:57.445544-03:00",
@@ -540,6 +533,41 @@
    "cartao"
   ],
   "media_id": "18101696453449769",
-  "slot": "2026-12-08 11:00"
+  "slot": "2026-12-08 11:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
+ },
+ {
+  "data": "2026-12-08T12:40:29.395803-03:00",
+  "tipo": "post",
+  "formato": "reels",
+  "pilar": "Viver Pipa",
+  "gancho": "Fim de tarde em *Pipa*",
+  "legenda": "Em Pipa, o dia termina devagar 🌅\n\nTrês lugares para ver o sol se pôr:\n\n1. Lagoa de Guaraíras: fica em Tibau do Sul, vizinho de Pipa, onde a lagoa encontra o mar. É um dos pores do sol mais bonitos da região.\n2. Chapadão: o mirante no alto das falésias, com vista para a Praia do Amor e o mar aberto. ",
+  "midias": [
+   "fim-de-tarde-coqueiros-vertical-commons.jpg",
+   "golfinhos-entardecer-falesia-commons.jpg",
+   "por-do-sol-silhuetas-commons.jpg",
+   "barcos-guarairas-entardecer-commons.jpg",
+   "por-do-sol-praia-do-centro-commons.jpg",
+   "por-do-sol-lagoa-guarairas-commons.jpg",
+   "por-do-sol-tibau-vertical-commons.jpg"
+  ],
+  "media_id": "18030531644864232",
+  "permalink": "https://www.instagram.com/reel/DgsWMjJM_Th/",
+  "do_plano": "2026-12-08 12:30"
+ },
+ {
+  "data": "2026-12-08T12:40:47.933689-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story",
+  "gancho": "Post novo no *feed*: vem ver",
+  "midias": [
+   "fim-de-tarde-coqueiros-vertical-commons.jpg"
+  ],
+  "media_id": "18121605592819940"
  }
 ]
