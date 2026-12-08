@@ -505,5 +505,17 @@
    "curtidas": 0,
    "comentarios": 0
   }
+ },
+ {
+  "data": "2026-12-08T07:03:16.600843-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: mares",
+  "gancho": "Marés de hoje: alta 03h46 (2,08 m) · baixa 09h34 (0,43 m) · alta 15h55 (2,21 m) · baixa 22h02 (0,35 m)",
+  "midias": [
+   "tabua-de-mares"
+  ],
+  "media_id": "17917917747286269",
+  "slot": "2026-12-08 07:00"
  }
 ]
