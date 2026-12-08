@@ -529,5 +529,17 @@
   ],
   "media_id": "18077122388788012",
   "slot": "2026-12-08 09:00"
+ },
+ {
+  "data": "2026-12-08T11:03:57.445544-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: dica-de-pipa",
+  "gancho": "Em Pipa, a *maré* manda no roteiro: algumas passagens entre as praias só ficam livres na maré baixa.",
+  "midias": [
+   "cartao"
+  ],
+  "media_id": "18101696453449769",
+  "slot": "2026-12-08 11:00"
  }
 ]
