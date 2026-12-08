@@ -332,10 +332,7 @@
   ],
   "media_id": "18113479913243649",
   "slot": "2026-12-06 20:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-07T07:02:31.918039-03:00",
@@ -472,7 +469,11 @@
   ],
   "media_id": "18136226806749463",
   "permalink": "https://www.instagram.com/reel/DgqXKYqMEff/",
-  "do_plano": "2026-12-07 18:00"
+  "do_plano": "2026-12-07 18:00",
+  "metricas": {
+   "curtidas": 2,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-07T18:10:46.506347-03:00",
@@ -483,7 +484,11 @@
   "midias": [
    "terracota-jardim.jpg"
   ],
-  "media_id": "18108329471367735"
+  "media_id": "18108329471367735",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-07T20:04:42.753628-03:00",
@@ -495,6 +500,10 @@
    "cartao"
   ],
   "media_id": "18022307753973396",
-  "slot": "2026-12-07 20:00"
+  "slot": "2026-12-07 20:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  }
 ]

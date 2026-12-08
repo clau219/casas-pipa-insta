@@ -1,64 +1,57 @@
-# Relatório semanal — 05/12/2026
+# Relatório semanal — 07/12/2026
 
-# Relatório semanal: @casafridapipa (05/12/2026)
+# Relatório semanal: @casafridapipa (07/12/2026)
 
 ## Resumo em 3 linhas
-1. Saíram 3 posts hoje: um Reels, o primeiro carrossel do perfil e uma foto. Juntos somam 5 curtidas e nenhum comentário.
-2. Os posts têm poucas horas no ar e a Meta ainda não libera alcance, salvamentos e compartilhamentos. Por isso ainda não dá para dizer o que funcionou.
-3. Os 3 posts saíram de manhã, com 11 minutos de diferença entre eles. O combinado era 1 por dia, à noite. Na próxima semana vamos espaçar as publicações.
+- **Boa notícia:** o Réveillon está esgotado nas 3 casas. Paramos de anunciar o Réveillon.
+- Saiu 1 post nesta semana: um Reels sobre o Carnaval, publicado hoje às 18h10. Tem poucas horas no ar (2 curtidas, 0 comentários), então ainda é cedo para julgar.
+- Os posts das semanas anteriores não aparecem mais nos nossos dados, e a Meta ainda não libera alcance nem salvamentos. Estamos resolvendo as duas coisas.
 
 ## Números da semana
-*Alcance, salvamentos e compartilhamentos não aparecem porque falta a permissão de dados da Meta.*
 
 | | Esta semana | Semana anterior |
 |---|---|---|
-| Posts | 3 | 0 |
+| Posts | 1 | 0 (nos dados de hoje)* |
 | Alcance | não disponível | não disponível |
 | Salvamentos | não disponível | não disponível |
 | Compartilhamentos | não disponível | não disponível |
 | Comentários | 0 | não disponível |
-| Curtidas | 5 | não disponível |
+| Curtidas | 2 | não disponível |
 
-Por post:
-- Reels "Virada em Pipa com piscina *só sua*": 2 curtidas e 0 comentários.
-- Carrossel "Janeiro em Pipa: datas *ainda livres*": 2 curtidas e 0 comentários.
-- Foto "Semana Santa em Pipa, entre *jardim* e piscina": 1 curtida e 0 comentários.
+Alcance, salvamentos e compartilhamentos ainda estão bloqueados por permissão da Meta.
+
+*No relatório passado registramos 3 posts no dia 05/12, mas eles não aparecem mais. Pode ter sido falha na coleta ou os posts podem ter sido apagados ou arquivados.
 
 ## O que funcionou
-- **Estreamos o carrossel**, o formato de várias fotos que a pessoa passa para o lado. É o post ["Janeiro em Pipa: datas ainda livres"](https://www.instagram.com/p/DgkgsE-j8_1/). Queríamos testar esse formato porque ele costuma ser salvo. O resultado só vai aparecer quando tivermos os dados de salvamento.
-- **O Réveillon entrou na hora certa.** O Reels ["Virada em Pipa com piscina só sua"](https://www.instagram.com/reel/Dgkf1uZh2ni/) saiu a cerca de 4 semanas da virada, que é quando as pessoas fecham hospedagem.
-- A diferença de curtidas entre os posts (2, 2 e 1) é pequena demais para significar alguma coisa.
+- **Horário e ritmo certos.** O Reels "Seu Carnaval em Pipa começa aqui" (https://www.instagram.com/reel/DgqXKYqMEff/) saiu às 18h10, dentro da faixa de 18h a 21h que queríamos testar. Foi um post só, sem amontoar vários no mesmo dia.
+- **Tema no momento certo.** O Carnaval de 2027 (6 a 9 de fevereiro) está a cerca de 9 semanas. É uma boa hora para começar a lembrar as pessoas dele, agora que o Réveillon está vendido.
+- O resultado do post só poderá ser avaliado em 2 ou 3 dias.
 
 ## O que não funcionou
-- **Três posts quase juntos, de manhã.** Os três saíram entre 11h31 e 11h42. Assim eles disputam a atenção das mesmas pessoas, e também não conseguimos testar o horário da noite, entre 18h e 21h.
-- **Os posts não foram os da pauta.** Para hoje estava prevista uma única foto, "Fim de tarde entre cobogós", à noite.
-- **A foto ["Semana Santa em Pipa"](https://www.instagram.com/p/DgkhMlzlqln/) saiu cedo demais.** A Semana Santa de 2027 é no fim de março, daqui a uns 4 meses. Neste momento as pessoas estão decidindo o Réveillon e janeiro.
-- **Nenhum comentário ainda.** É normal com poucas horas no ar, mas vamos acompanhar.
-- **Falta um post no histórico.** O Reels publicado hoje às 2h46 não aparece nos dados. Ele foi apagado ou arquivado?
+- **Sumiço dos posts anteriores.** Sem eles, não conseguimos comparar nada. É o ponto mais urgente.
+- **O post publicado não era o planejado.** A pauta previa divulgar a Casa Azul, livre até 14/12, e não temos registro de que isso saiu, nem como story. Essa janela está acabando.
+- **Ainda sem os números importantes.** Sem alcance e salvamentos, só vemos curtidas, e curtidas dizem pouco.
 
 ## O que vamos fazer na próxima semana
-1. **Liberar os dados da Meta.** Precisamos da sua ajuda para aprovar o acesso aos dados do perfil, como alcance e salvamentos. Sem isso, seguimos medindo só por curtidas, que dizem pouco.
-2. **Publicar 1 post por dia, entre 18h e 21h, seguindo a pauta.** Os próximos são:
-   - um Reels da virada na Casa Frida, com chamada para o WhatsApp;
-   - um carrossel com tudo o que conferir antes de fechar o Réveillon;
-   - um Reels que pergunta "Sua turma tem quantas pessoas?" e pede para a pessoa comentar 6, 7 ou 8.
-3. **Confirmar as datas livres com você.** O carrossel diz que janeiro tem "datas ainda livres" e vamos seguir falando do Réveillon. Pode nos mandar quais datas estão realmente disponíveis em cada casa? Assim não prometemos o que não existe.
+1. **Resolver os dados:** liberar as permissões da Meta e descobrir o que aconteceu com os posts de 05/12. *Pergunta para você: algum post foi apagado ou arquivado?*
+2. **Vender as datas livres de dezembro e janeiro**, 1 post por dia entre 18h e 21h, sempre com o WhatsApp para fechar e sem citar o Réveillon. *Pedido: confirme quais datas ainda estão livres, inclusive se a Casa Azul segue livre até 14/12.*
+3. **Continuar o Carnaval:** reavaliar o Reels de hoje daqui a 2 ou 3 dias e preparar a próxima peça com convite claro para o WhatsApp. *Pedido: confirme quais casas estão livres no Carnaval.*
 
 
 ---
 
 ## Pauta dos próximos 7 dias
 
-**Foco da semana:** Fechar o Réveillon na Casa Terracota, a única livre, com valor promocional e CTA claro para o WhatsApp, e empurrar as janelas de janeiro de Frida e Azul. Ao mesmo tempo, publicar 2 posts sobre Pipa feitos para salvar e testar comentários. Regra da semana: 1 post por dia, sempre entre 18h e 21h, para finalmente ter métricas comparáveis.
+**Foco da semana:** Vender o que está livre e perto: a Casa Azul nesta semana (08 a 14/12), a Terracota antes do Natal (10 a 19/12) e as janelas de janeiro, que estão a 4 semanas. Também começamos a aquecer o Carnaval, em que só a Terracota está livre. São 7 Reels, um por dia na faixa das 18h às 21h, sem nada de Réveillon (esgotado). Isso forma uma base limpa para o analista medir salvamentos e compartilhamentos.
 
 | Data | Formato | Casa | Tema | Gancho |
 |---|---|---|---|---|
-| 05/12 | foto | casa-azul | A Casa Azul está livre de 05/12 a 14/12 para uma escapada de dezembro, para até 6 pessoas, com diárias a partir de R$ 500. | Dezembro em Pipa com a piscina *livre* |
-| 06/12 | reels | casa-terracota | A manhã de 1º de janeiro na Casa Terracota: quarto com ar, café na cozinha integrada e o jardim com cobogó. É a virada vista do dia seguinte, e não dos fogos. | POV: o primeiro café de *2027* |
-| 07/12 | carrossel | casa-terracota | Checklist para a virada em Pipa: check-in às 14h e checkout às 11h, mínimo de 2 noites, sinal de 50% e o restante até 7 dias antes. Também entram: casa sem festas nem eventos, sem berço (leve o seu), pet com taxa única de R$ 150, roupa de cama e banho inclusa e tábua das marés conferida antes da praia. | Virada em Pipa: o checklist *antes da mala* |
-| 08/12 | reels | casa-frida | Onde ver o pôr do sol em Pipa: Chapadão, Lagoa de Guaraíras, Praia do Centro e Mirante Sunset Bar, em cartões. Na volta, o deck e a piscina da Casa Frida. | Pipa tem pôr do sol para *cada humor* |
-| 09/12 | carrossel | casa-frida | Quem dorme onde na Casa Frida para 8 pessoas: suíte com cama king, suíte com queen + solteiro e suíte com 3 de solteiro, cada uma com banheiro e ar. A mesa da varanda é para 6. | Oito pessoas, três suítes: *quem dorme onde* |
-| 10/12 | reels | casa-azul | Do fim da rua do bosque, no condomínio, uma trilha de cerca de 20 minutos leva à Praia do Madeiro: mar calmo, bom para aprender surf e com golfinhos frequentes. A senha do portão fica com o anfitrião. | Do portão ao *Madeiro*, 20 minutos de trilha |
-| 11/12 | reels | todas | Qual casa cabe a sua turma: Azul para 6 (3 suítes, ideal para casais), Terracota para 7 (varanda gourmet com mesa para 8) e Frida para 8 (churrasqueira e duas piscinas). Fecha pedindo 'Comenta 6, 7 ou 8'. | Sua turma tem 6, 7 ou *8*? |
+| 07/12 | reels | casa-azul | Escapada de última hora: a Casa Azul está livre de 08 a 14/12 para até 6 pessoas, com diárias a partir de R$ 500 nessa janela. | POV: Pipa ainda *esta semana* |
+| 08/12 | reels | casa-terracota | Tour pela Casa Terracota: sala, cozinha e varanda num só ambiente aberto para a piscina. Está livre de 10 a 19/12, antes das festas. | Pipa antes do *Natal* |
+| 09/12 | reels | pipa | Onde ver o pôr do sol em Pipa: do alto do Chapadão (mirante nas falésias sobre a Praia do Amor), na Lagoa de Guaraíras (em Tibau do Sul, onde a lagoa encontra o mar) e na Praia do Centro. | Onde o sol se *despede* em Pipa |
+| 10/12 | reels | casa-frida | A Casa Frida recebe até 8 pessoas em 3 suítes (cama king, queen + solteiro e 3 de solteiro). Está livre de 03 a 07/01, a partir de R$ 1.000. | Janeiro em Pipa para *oito* |
+| 11/12 | reels | casa-azul | Na Casa Azul, as 3 suítes têm banheiro privativo e ar-condicionado, o que dá privacidade para cada casal. Está livre de 04 a 14/01, a partir de R$ 1.000. | Cada quarto com seu *banheiro* |
+| 12/12 | reels | casa-terracota | Carnaval 2027 na Casa Terracota, a única casa livre de 05 a 10/02: quem dorme onde nas 3 suítes, para até 7 pessoas, e a mesa para 8 na varanda gourmet. | Seu Carnaval ainda tem *casa* |
+| 13/12 | reels | casa-frida | Os detalhes da Casa Frida para um domingo em casa: sala de jantar integrada à cozinha, sala com vista para a piscina e área externa com pergolado. Está livre de 20 a 22/01. | Duas noites livres em *janeiro* |
 
 _Quer mudar algo? Edite `dados/pauta-semana.json` ou use o campo "pedido" ao rodar o Instagram diário. Esta pauta entra no ar sozinha._
