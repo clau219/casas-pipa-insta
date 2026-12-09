@@ -645,5 +645,17 @@
   ],
   "media_id": "18121316071817271",
   "slot": "2026-12-09 07:00"
+ },
+ {
+  "data": "2026-12-09T09:03:36.562515-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: pergunta",
+  "gancho": "Praia de manhã ou piscina com *calma*? Responde aqui e conta com quem você viria a Pipa.",
+  "midias": [
+   "cartao"
+  ],
+  "media_id": "17932983960182286",
+  "slot": "2026-12-09 09:00"
  }
 ]
