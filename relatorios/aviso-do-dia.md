@@ -1,58 +1,63 @@
-## Programação de hoje — terça, 08/12/2026
+## Programação de hoje — quarta, 09/12/2026
 
 | Horário | O quê |
 |---|---|
-| 07h00 | Story · Tábua de marés: alta 03h46 (2,08 m) · baixa 09h34 (0,43 m) · alta 15h55 (2,21 m) · baixa 22h02 (0,35 m) |
-| 09h00 | Story · Bom dia: "Bom dia de Pipa: piscina, jardim e silêncio antes do café" |
-| 11h00 | Story · Dica de pipa: "Em Pipa, a maré manda no roteiro: algumas passagens entre as praias só ficam livres na maré baixa." |
+| 07h00 | Story · Tábua de marés: alta 04h21 (2,07 m) · baixa 10h08 (0,43 m) · alta 16h31 (2,21 m) · baixa 22h40 (0,34 m) |
+| 09h00 | Story · Pergunta: "Praia de manhã ou piscina com calma? Responde aqui e conta com quem você viria a Pipa." |
+| 11h00 | Story · Detalhe da casa: "Cozinha completa, adega e cafeteira para o seu almoço de férias" |
 | **12h30** | **Post** (montado na hora pela equipe) + story do post |
-| 15h30 | Story · Disponibilidade: "Livre até 14/12: diárias a partir de R$ 500. Chama no WhatsApp" |
-| **18h00** | **Reels** — "Casa livre em Pipa antes do Natal" + story do post (pronto e aprovado, prévia abaixo) |
-| 20h00 | Story · Contagem: "Casa Terracota, em Pipa, livre de 10 a 19/12: diárias a partir de R$ 619. Chama no WhatsApp." |
+| 15h30 | Story · Disponibilidade: "Casa Azul livre até 14/12, diárias a partir de R$ 500. WhatsApp" |
+| **18h00** | **Reels** — "Onde o sol se despede em Pipa" + story do post (pronto e aprovado, prévia abaixo) |
+| 20h00 | Story: o revisor barrou o planejado; a equipe tenta de novo na hora |
 
 ### Prévia dos stories
 
-| 07h00 | 09h00 | 11h00 | 15h30 | 20h00 |
-|---|---|---|---|---|
-| <img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-08/mares.jpg" width="200"> | <img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-08/story-0900.jpg" width="200"> | <img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-08/story-1100.jpg" width="200"> | <img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-08/story-1530.jpg" width="200"> | <img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-08/story-2000.jpg" width="200"> |
+| 07h00 | 09h00 | 11h00 | 15h30 |
+|---|---|---|---|
+| <img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-09/mares.jpg" width="200"> | <img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-09/story-0900.jpg" width="200"> | <img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-09/story-1100.jpg" width="200"> | <img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-09/story-1530.jpg" width="200"> |
 
 ### Post das 18h00
 
 **Capa e cenas do Reels (a última imagem é o story):**
 
-<img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-08/post-1800-01.jpg" width="150"> <img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-08/post-1800-02.jpg" width="150"> <img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-08/post-1800-03.jpg" width="150"> <img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-08/post-1800-04.jpg" width="150"> <img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-08/post-1800-05.jpg" width="150"> <img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-08/post-1800-06.jpg" width="150"> <img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-08/post-1800-07.jpg" width="150"> <img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-08/post-1800-08.jpg" width="150">
+<img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-09/post-1800-01.jpg" width="150"> <img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-09/post-1800-02.jpg" width="150"> <img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-09/post-1800-03.jpg" width="150"> <img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-09/post-1800-04.jpg" width="150"> <img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-09/post-1800-05.jpg" width="150"> <img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-09/post-1800-06.jpg" width="150"> <img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-09/post-1800-07.jpg" width="150">
 
 **Legenda:**
 
-> Antes da correria das festas, uma pausa em Pipa 🌿
+> Em Pipa, o fim de tarde vira programa. Três lugares para ver o sol ir embora 🌅
 > 
-> Na Casa Terracota, a sala, a cozinha e a varanda gourmet formam um só ambiente, aberto para a piscina privativa, com pé-direito alto e muita luz natural. Dá para cozinhar, conversar e ficar de olho em quem está na água ao mesmo tempo. E no fim da tarde, o cobogó terracota acende o jardim.
+> 1. Lagoa de Guaraíras: fica em Tibau do Sul, vizinha de Pipa, onde a lagoa encontra o mar. Tem um dos pores do sol mais bonitos da região.
 > 
-> São 3 suítes com ar-condicionado, cada uma com seu banheiro, para até 7 pessoas. Fica no Condomínio Pipa Natureza, no meio da mata atlântica, com uma trilha de cerca de 20 minutos até a Praia do Madeiro, de mar calmo e famosa pelos golfinhos.
+> 2. Chapadão: um mirante no alto das falésias, com vista para a Praia do Amor e para o mar aberto. É um dos pontos clássicos do fim de tarde.
 > 
-> O Réveillon já esgotou, mas de 10 a 19/12 a casa ainda está livre, com diárias a partir de R$ 619 (mínimo de 2 noites e sem taxa de limpeza na reserva direta).
+> 3. Praia do Centro: a praia da vila, com os barcos de pescadores. Fica junto do centro e não tem escadarias.
 > 
-> Chama no WhatsApp (84) 99111-8864 e conta quantas pessoas vêm com você ☀️
+> E repara nas falésias com a luz baixa: em Pipa elas vão do branco ao vermelho e ao laranja.
+> 
+> Depois do pôr do sol, a volta é para uma das nossas três casas com piscina no Condomínio Pipa Natureza, a poucos minutos de carro da vila.
+> 
+> Qual dos três você veria primeiro? Conta aqui nos comentários.
+> 
+> Salva para a sua próxima viagem. Para reservar direto, sem taxa de plataforma, chama no WhatsApp (84) 99111-8864 💛
 
-> #pipa #praiadapipa #casadetemporada #casacompiscina #feriasemfamilia #riograndedonorte #tibaudosul
+> #pipa #praiadapipa #pipabrasil #pipabeach #tibaudosul #riograndedonorte #nordeste
 
 **Story junto com o post:** "Post novo no feed: vem ver"
 
-**Por quê:** A Casa Terracota tem 9 noites livres de 10 a 19/12, com diárias a partir de R$ 619. É a melhor janela do mês para quem quer Pipa antes do Natal, já que o Réveillon esgotou.
+**Por quê:** É o post de Pipa da semana, um tema que as pessoas salvam e enviam: uma sequência limpa só de fins de tarde, do laranja ao rosa, que fecha com o pôr do sol na Lagoa de Guaraíras e é diferente da maré (06/12) e da trilha (07/12).
 
 <details><summary>Ata da agência</summary>
 
-- Estrategista: pauta do dia — Tour pela Casa Terracota: sala, cozinha e varanda num só ambiente aberto para a piscina. Está livre de 10 a 19/12, antes das festas.
-- Redator: reels · "Pipa antes do *Natal*"
-- Revisor (rodada 1): REPROVOU — Legenda × imagens: a legenda fala da piscina duas vezes ('aberto para a piscina privativa' e 'ficar de olho na piscina ao mesmo tempo'), mas nenhuma das 6 cenas mostra piscina. As cenas são entrada, sala integrada, sala-cozinha, cozinha, sala e quarto. Há duas formas de corrigir. (a) Trocar uma cena, de preferência terracota-sala.jpg, que é a mais fraca, por uma foto da piscina da Casa Terracota que exista no catálogo, mantendo todas as cenas da Terracota. (b) Reescrever o 2º parágrafo sem a piscina, por exemplo: 'Na Casa Terracota, a sala, a cozinha e a varanda gourmet formam um só ambiente, com pé-direito alto e muita luz natural. Dá para cozinhar e conversar com todo mundo ao mesmo tempo.'
-- Redator reescreveu: "Pipa antes do *Natal*"
-- Revisor (rodada 2): REPROVOU — Gancho 'Pipa antes do *Natal*': não diz o tema do vídeo e não combina com as imagens. O Reels é um tour da Casa Terracota, com seis fotos da casa e nenhuma de Pipa. Quem vê a capa por 3 segundos, sem legenda, não entende que existe uma casa livre para reservar. Correção: deixar claro que é a casa e a janela livre, mantendo de 3 a 7 palavras e uma só ênfase. Exemplos: 'Casa livre em Pipa antes do *Natal*' ou 'Sua pausa em Pipa antes do *Natal*'.
-- Redator reescreveu: "Casa livre em Pipa antes do *Natal*"
-- Revisor (rodada 3): aprovou — obs.: Story: 'Post novo no *feed*: vem ver' é genérico e não aproveita a urgência da janela. Sugestão: 'Ainda livre de 10 a 19/12 em *Pipa*' (8 palavras), sobre a mesma foto da entrada. | Gancho: como a disponibilidade muda rápido, 'Ainda livre em Pipa antes do *Natal*' protege melhor do que 'Casa livre' e reforça a urgência. | Cena 6 (terracota-piscina.jpg): a foto é horizontal e de baixa resolução, então pode sair pixelada no Reels vertical. Ela é a única imagem de piscina e precisa ficar, porque a legenda cita a piscina. Vale aproximá-la do início (cena 2 ou 3), já que a piscina é o principal atrativo e hoje só aparece aos 12 s. | Legenda: a frase 'ficar de olho em quem está na água' é uma dedução razoável do ambiente aberto para a piscina, mas pode ser simplificada para não parecer promessa de layout.
-- Diretor de arte (rodada 3): pediu ajustes, nota 4/10 — cena 5 (terracota-cozinha.jpg): imagem com dupla exposição, duas fotos sobrepostas e fantasmas; parece erro e não passa. Trocar por terracota-varanda-gourmet.jpg (vertical, nítida). | cena 6 (terracota-piscina.jpg): também com dupla exposição (cozinha sobreposta à piscina) e é horizontal de baixa resolução, esticada e borrada. Trocar por terracota-jardim.jpg (vertical, cobogó e jardim no pôr do sol). | cena 7 (terracota-quarto-casal.jpg): a imagem mostra a fachada com piscina e não um quarto; está pixelada e esticada, com assunto cortado. Trocar por terracota-quarto-casal.jpg correto ou, se o arquivo estiver errado, por terracota-cobogo.jpg. | cenas 3 e 4 (terracota-sala-integrada.jpg e terracota-sala-cozinha.jpg): quase o mesmo enquadramento, parecem repetidas. Manter só uma, a sala-cozinha, e usar no lugar terracota-banheiro.jpg ou terracota-cobogo.jpg para dar ritmo. | capa/cena 1: o gancho 'Casa livre em Pipa antes do Natal' está legível, mas a foto da entrada é cinza, sem graça e levemente torta; não é a imagem mais forte. Trocar por terracota-varanda-gourmet.jpg (vertical, com piscina) ou terracota-jardim.jpg, e mover a entrada para o meio da sequência. | story: o texto está legível e o cartão fica bem, mas a foto da entrada é fraca e o cobogó e a árvore ficam cortados à direita. Usar terracota-jardim.jpg ou terracota-varanda-gourmet.jpg.
-- Redator reescreveu: "Casa livre em Pipa antes do *Natal*"
-- Revisor (rodada 4): aprovou — obs.: Gancho: em 'antes do *Natal*', quem é do RN pode ler 'Natal' como a cidade, a 85 km de Pipa. Para deixar claro que é a data e reforçar a janela, troque por algo como 'Pipa livre até 19 de *dezembro*' ou 'Uma pausa em Pipa antes das *festas*'. | Story: 'Post novo no *feed*: vem ver' é genérico e repete a foto da capa do Reels. A janela é curta (10 a 19/12), então vale usar o story para vender a data, ex.: 'Casa ainda livre de 10 a *19/12*' (6 palavras). Se possível, use outra foto, como terracota-jardim.jpg. | Ordem das cenas: a do banheiro (terracota-banheiro.jpg) é a mais fraca e quebra o ritmo entre o cobogó e o jardim ao pôr do sol. Considere tirá-la e terminar com a sequência entrada → cobogó → jardim. O Reels fica com 13 s, ainda dentro da faixa. | Legenda: como a janela é curta, dá para fechar com mais urgência sem prometer, ex.: 'disponibilidade muda rápido, chama no WhatsApp (84) 99111-8864 e conta quantas pessoas vêm com você'.
-- Diretor de arte (rodada 4): NÃO aprovou, mas é a última rodada: segue com aviso, nota 6/10 — cena 5 (terracota-cobogo.jpg): a imagem continua com dupla exposição, com fantasmas de duas fotos sobrepostas, e parece erro. Trocar por terracota-quarto-casal.jpg (vertical, nítida) ou terracota-cozinha.jpg. O catálogo descreve este arquivo como corredor de entrada com cobogós, então o arquivo provavelmente está errado ou corrompido. | cena 3 (terracota-sala-cozinha.jpg): é quase o mesmo enquadramento da sala da cena 2, com sofá, teto de vigas e luminária idêntica, e parece repetida. Trocar por terracota-cozinha.jpg para variar o ritmo. | cena 7 (terracota-jardim.jpg): a imagem exibida é o banheiro terracota, não o jardim ao pôr do sol, e repete a cena 6. Corrigir o arquivo para o jardim real. Se não resolver, trocar por terracota-quarto-solteiro.jpg. | cena 6 (terracota-banheiro.jpg): a imagem exibida é o corredor de cobogó com cozinha ao fundo, não o banheiro. Os arquivos parecem trocados ou mal associados entre as cenas 5, 6 e 7. Conferir e reordenar para que cada arquivo mostre o que o nome diz. | capa: a cena 1 e a capa repetem a mesma foto, o que é correto. Mas o story usa terracota-varanda-gourmet.jpg e mostra uma foto diferente da capa, com teto escuro e vigas, que fica pesada. Usar o mesmo recorte da capa ou terracota-jardim.jpg no story, já que o jardim é a foto mais forte.
+- Estrategista: pauta do dia — Onde ver o pôr do sol em Pipa: do alto do Chapadão (mirante nas falésias sobre a Praia do Amor), na Lagoa de Guaraíras (em Tibau do Sul, onde a lagoa encontra o mar) e na Praia do Centro.
+- Redator: reels · "Onde o sol se *despede* em Pipa"
+- Revisor (rodada 1): aprovou — obs.: Legenda, item 3 (Praia do Centro): o Guia diz 'com barcos de pescadores', mas não diz 'na areia'. Troque por 'a praia da vila, com barcos de pescadores e o ponto de partida dos passeios de barco' para ficar fiel ao Guia. | Legenda, item 2 (Lagoa de Guaraíras): 'vizinha de Pipa' é uma leitura livre, porque Pipa é um distrito de Tibau do Sul. Fica mais exato assim: 'fica em Tibau do Sul, o município de que Pipa faz parte'. | Legenda, ponte para as casas: 'nossas três casas com piscina' está correto, mas nenhuma cena mostra piscina. Para não sugerir que alguma paisagem é a casa, deixe a ponte explícita, como já está, ou corte 'com piscina' e diga só 'uma das nossas três casas no Condomínio Pipa Natureza'. | Story: 'Post novo no *feed*: vem ver' é genérico e não aproveita o tema. Sugestão, dentro do limite de palavras: 'Três lugares para ver o *pôr do sol* em Pipa'. | Oportunidade apontada pelo analista: a Casa Azul está livre de 09/12 a 14/12 (a partir de R$ 500), uma janela curta que pede story imediato. Vale encaixar num dos stories avulsos de hoje, já que este Reels não fala de disponibilidade. | Cena 6 (por-do-sol-praia-2): a descrição é genérica ('Praia da Pipa') e repete a ideia da cena 5. Se quiser fechar com mais força, encerre na cena 5 (Praia do Centro), que bate com o item 3 da legenda; o Reels continua dentro de 7 a 15 s.
+- Diretor de arte (rodada 1): pediu ajustes, nota 5/10 — cena 2: o Chapadão de dia (céu azul, mar turquesa, gente no alto) quebra o tema 'pôr do sol' e a luz do fim de tarde; trocar por golfinhos-entardecer-falesia-commons.jpg, que mantém a falésia com luz dourada | cenas 5 e 6: por-do-sol-praia-do-centro-commons.jpg e por-do-sol-praia-2-commons.jpg são praticamente o mesmo enquadramento, parece foto repetida; manter só a cena 5 e trocar a cena 6 por por-do-sol-tibau-vertical-commons.jpg ou fim-de-tarde-coqueiros-vertical-commons.jpg | cena 6 e 5: ambas cinzentas, foscas e de baixa nitidez, sem graça; trocar a cena 5 por fim-de-tarde-coqueiros-vertical-commons.jpg (coqueiros em silhueta, céu rosa) para dar vida à sequência | capa/cena 1: o vídeo de contraluz tem a falésia totalmente preta e a imagem é escura e de baixa resolução; a foto mais forte do tema é o pôr do sol laranja, então trocar a capa por por-do-sol-guarairas-laranja-commons.jpg ou por-do-sol-tibau-vertical-commons.jpg, que casam melhor com 'Onde o sol se despede' | story: usa o mesmo vídeo escuro da capa, texto 'Post novo no feed: vem ver' fica fraco; trocar a mídia por por-do-sol-guarairas-laranja-commons.jpg (mais impactante) ou usar o 'cartao' | ritmo: sequência sem progressão clara (contraluz, falésia de dia, laranja, barcos, duas cinzas); reordenar: capa laranja, golfinhos-entardecer-falesia, barcos-guarairas-entardecer, fim-de-tarde-coqueiros, praia-do-centro, fechando com o contraluz
+- Redator reescreveu: "Onde o sol se *despede* em Pipa"
+- Revisor (rodada 2): aprovou — obs.: Legenda × imagens: o Chapadão (item 2) não aparece em nenhuma cena, e a foto da Baía dos Golfinhos (cena 2) não é citada na legenda. Sugestão: no parágrafo das falésias, citar a cena, por exemplo: 'E repara nas falésias com a luz baixa, como as da Baía dos Golfinhos, uma enseada famosa pelos golfinhos: em Pipa elas vão do branco ao vermelho e ao laranja.' Outra saída é avisar que o Chapadão fica de fora das imagens. | Legenda, item 1: 'Tibau do Sul, vizinha de Pipa' é impreciso, porque Pipa é um distrito de Tibau do Sul (GUIA). Prefira 'fica em Tibau do Sul, o município de Pipa, onde a lagoa encontra o mar' ou 'na sede de Tibau do Sul, pertinho de Pipa'. | Story: 'Post novo no *feed*: vem ver' não conversa com a foto do pôr do sol e não diz o tema. Também lembra o 'venha conferir', que o tom proíbe. Sugestão: 'Três lugares para ver o *pôr do sol* em Pipa' (9 palavras). | Story: ele repete a mídia da capa do Reels (por-do-sol-guarairas-laranja). Para dar variedade no dia, considere usar a por-do-sol-praia-do-centro ou a fim-de-tarde-coqueiros-vertical, que são verticais e combinam com o texto.
+- Diretor de arte (rodada 2): pediu ajustes, nota 6/10 — cena 5 (por-do-sol-praia-do-centro-commons.jpg): a foto está sobreposta a uma segunda imagem, com fantasmas no céu e a legenda de crédito duplicada e ilegível ('Eduarda Traja.../Wikimedia Commons' em cima do texto). Trocar por por-do-sol-tibau-vertical-commons.jpg, que é vertical e limpa. | cena 6 (video-de-drone-sol-em-contraluz...t1110.mp4): o frame é uma dupla exposição cinza e fosca, sem nitidez, com a legenda de crédito sobreposta e ilegível ('Lessa danilo'). É um final fraco. Trocar por golfinhos-reflexo-falesias-commons.jpg ou por-do-sol-lagoa-guarairas-commons.jpg para fechar com um pôr do sol limpo. | capa e cena 1: a capa é a foto mais forte e o gancho está legível. Mas a cena 1 repete o painel de texto do gancho, como planejado. Sem problema, só confirmar que a cena 1 é idêntica à capa.
+- Redator reescreveu: "Onde o sol se *despede* em Pipa"
+- Revisor (rodada 3): aprovou — obs.: Legenda x imagens: a legenda lista Lagoa de Guaraíras, Chapadão e Praia do Centro. Só a Guaraíras aparece no vídeo (cenas 1, 3 e 6). As outras cenas mostram a Praia dos Golfinhos e praias de Tibau do Sul, que a legenda não cita. Para alinhar, há dois caminhos: (a) trocar Chapadão e Praia do Centro por algo que apareça nas imagens; ou (b) acrescentar uma linha como 'No vídeo: Lagoa de Guaraíras, Baía dos Golfinhos e praias de Tibau do Sul', para ninguém achar que a falésia da cena 2 é o Chapadão. | Precisão geográfica: 'fica em Tibau do Sul, vizinha de Pipa' é impreciso, porque Pipa é um distrito de Tibau do Sul (GUIA). Sugestão: 'em Tibau do Sul, município de Pipa, onde a lagoa encontra o mar'. | A ponte 'a volta é para uma das nossas três casas com piscina' está correta e segue a estratégia. Como o vídeo não mostra nenhuma casa, vale deixar claro que é um convite, por exemplo: 'e, na volta, a piscina te espera numa das nossas três casas'. Assim ninguém confunde paisagem com casa. | Story: 'Post novo no *feed*: vem ver' é genérico e não conversa com a foto do pôr do sol. Sugestão, com até 12 palavras e uma ênfase: 'Três lugares para ver o *pôr do sol* em Pipa'. | Oportunidade de venda (opcional): a Casa Azul está livre de 09/12 a 14/12, a partir de R$ 500. Esse convite pode entrar no fim da legenda ('quer ver esse pôr do sol ainda este mês? A Casa Azul está livre de 10 a 14/12, diárias a partir de R$ 500') ou num story avulso de disponibilidade. Use só um 'a partir de' por post e mantenha o WhatsApp. | Conferir, antes de publicar, que os asteriscos de '*despede*' não aparecem literais na capa (aprendizado 10 do analista).
+- Diretor de arte (rodada 3): aprovou, nota 8/10 — Sugestão (não reprova): cena 6 tem a legenda de crédito com leve duplicação/fantasma na parte inferior ('Eduarda Trajano / Wikimedia Commons' sobreposto); se der, trocar por golfinhos-reflexo-falesias-commons.jpg para um final mais limpo. | Sugestão (não reprova): a cena 6 corta o disco do sol na borda direita; se possível reenquadrar ou trocar por por-do-sol-praia-2-commons.jpg. | Sugestão (não reprova): a cena 2 (falésia) tem um céu vazio grande e o crédito está perto do assunto; considere golfinhos-reflexo-falesias-commons.jpg no lugar, mantendo o ritmo de cores quentes. | Story: texto legível no cartão areia, sem problemas; o crédito no topo está ok.
 
 </details>
 
@@ -62,15 +67,15 @@ Post das 12h30 ainda vai ser montado pela equipe na hora (sem prévia).
 
 Não gostou de algo? Me avise antes do horário, ou apague a entrada em `dados/post-hoje.json` / `dados/stories-hoje.json` para a equipe refazer na hora.
 
-### O que saiu ontem (07/12)
-- 07:02 · Story (mares): "Marés de hoje: alta 03h04 (2,07 m) · baixa 08h59 (0,45 m) · alta 15h17 (2,19 m) · baixa 21h27 (0,38 m)"
-- 09:02 · Story (detalhe-da-casa): "Cozinha completa: bancada amarela, adega e cafeteira"
-- 09:53 · Story (disponibilidade): "Réveillon esgotado: obrigado pela confiança! Janeiro ainda tem datas, chama no WhatsApp"
-- 10:38 · Story (story): "Post novo no feed: vem ver"
-- 11:03 · Story (dica-de-pipa): "Uma trilha de cerca de 20 minutos leva do nosso condomínio à Praia do Madeiro, de mar calmo."
-- 15:33 · Story (disponibilidade): "4–14/01 livre: diárias a partir de R$ 1.000. Chama no WhatsApp"
-- 18:10 · Reels: "Seu Carnaval em Pipa começa aqui" — [ver](https://www.instagram.com/reel/DgqXKYqMEff/)
-- 18:10 · Story (story): "Post novo no feed: vem ver"
-- 20:04 · Story (pergunta): "Na sua viagem a Pipa: praia o dia todo ou piscina na volta? Conta pra gente."
+### O que saiu ontem (08/12)
+- 07:03 · Story (mares): "Marés de hoje: alta 03h46 (2,08 m) · baixa 09h34 (0,43 m) · alta 15h55 (2,21 m) · baixa 22h02 (0,35 m)"
+- 09:03 · Story (bom-dia): "Bom dia de Pipa: piscina, jardim e silêncio antes do café"
+- 11:03 · Story (dica-de-pipa): "Em Pipa, a maré manda no roteiro: algumas passagens entre as praias só ficam livres na maré baixa."
+- 12:40 · Reels: "Fim de tarde em Pipa" — [ver](https://www.instagram.com/reel/DgsWMjJM_Th/)
+- 12:40 · Story (story): "Post novo no feed: vem ver"
+- 15:33 · Story (disponibilidade): "Livre até 14/12: diárias a partir de R$ 500. Chama no WhatsApp"
+- 18:05 · Reels: "Casa livre em Pipa antes do Natal" — [ver](https://www.instagram.com/reel/Dgs7Y1QgBzC/)
+- 18:05 · Story (story): "Post novo no feed: vem ver"
+- 20:03 · Story (contagem): "Casa Terracota, em Pipa, livre de 10 a 19/12: diárias a partir de R$ 619. Chama no WhatsApp."
 
 Para pedir um post específico hoje: Actions → Instagram diário → Run workflow → campo "pedido".

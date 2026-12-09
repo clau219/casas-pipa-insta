@@ -1,63 +1,55 @@
 {
- "data": "2026-12-08",
+ "data": "2026-12-09",
  "stories": [
   {
-   "tipo": "bom-dia",
-   "porque": "Story da manhã: ainda não houve bom-dia hoje, e uma foto vertical da piscina da Casa Azul, livre até 14/12, abre o dia sem repetir a Terracota do post das 18h.",
-   "midia": "azul-piscina-jardim.jpg",
-   "rotulo": "",
-   "texto": "Bom dia de *Pipa*: piscina, jardim e silêncio antes do café",
+   "tipo": "pergunta",
+   "porque": "Story das 9h ainda sem pergunta ao seguidor hoje nem ontem; gera conversa por mensagem e prepara o post de pôr do sol das 18h sem repeti-lo.",
+   "midia": "cartao",
+   "rotulo": "Pergunta de Pipa",
+   "texto": "Praia de manhã ou piscina com *calma*? Responde aqui e conta com quem você viria a Pipa.",
    "horario": "09:00",
    "ata": [
-    "Redator de stories: bom-dia · \"Bom dia de *Pipa*: piscina, jardim e silêncio antes do café\"",
-    "Revisor (rodada 1): aprovou — obs.: Na publicação, confira se os asteriscos de *Pipa* viraram itálico e não aparecem literais na tela (aprendizado 10 do analista). | Opcional: troque 'Bom dia de Pipa' por 'Bom dia em Pipa', que soa mais natural. Exemplo: 'Bom dia em *Pipa*: piscina, jardim e silêncio antes do café'."
+    "Redator de stories: pergunta · \"Praia de manhã ou piscina com *calma*? Responde aqui e conta com quem você viria a Pipa.\"",
+    "Revisor (rodada 1): aprovou — obs.: O cartão traz duas perguntas (praia ou piscina + com quem você viria). A estratégia pede uma ideia por cartão. Sugestão: ficar só com a escolha, por exemplo \"Em Pipa, praia cedinho ou *piscina* sem pressa?\", e deixar o \"com quem você viria\" para outro dia. | A ênfase em *calma* puxa o olho para a palavra menos importante, e \"piscina com calma\" soa um pouco solto. Melhor enfatizar o contraste: \"Praia de manhã ou *piscina* o dia todo?\" | \"Responde aqui\" funciona melhor se o story sair com a figurinha de enquete (Praia / Piscina) ou de caixa de perguntas. Com a figurinha, a frase pode até sair do cartão e ele fica mais limpo."
    ],
-   "previa": "relatorios/previas/2026-12-08/story-0900.jpg"
+   "previa": "relatorios/previas/2026-12-09/story-0900.jpg"
   },
   {
-   "tipo": "dica-de-pipa",
-   "porque": "Hoje a maré baixa é às 09h34 e a alta às 15h55, e explicar por que a maré manda no roteiro é útil e salvável; é um cartão sem repetir o tipo do bom-dia das 9h.",
-   "midia": "cartao",
-   "rotulo": "Maré em Pipa",
-   "texto": "Em Pipa, a *maré* manda no roteiro: algumas passagens entre as praias só ficam livres na maré baixa.",
+   "tipo": "detalhe-da-casa",
+   "porque": "Ainda não saiu detalhe da casa hoje nem ontem, e a hora do almoço combina com a cozinha da Casa Frida, que dá vontade de salvar e visitar.",
+   "midia": "frida-cozinha.jpg",
+   "rotulo": "",
+   "texto": "Cozinha completa, adega e *cafeteira* para o seu almoço de férias",
    "horario": "11:00",
    "ata": [
-    "Redator de stories: dica-de-pipa · \"Em Pipa, a *maré* manda no roteiro: algumas passagens entre as praias só ficam livres na maré baixa.\"",
-    "Revisor (rodada 1): aprovou — obs.: O cartão está no limite de 18 palavras. Para ler mais rápido, dá para enxugar: \"Em Pipa, a *maré* manda: algumas passagens entre praias só abrem na maré baixa.\" | O tema repete o story automático das 7h, que traz a tábua de marés. Se este cartão sair perto desse horário, vale trocar o tipo do dia (pergunta ao seguidor, contagem ou disponibilidade) para não ter dois stories de maré seguidos. Outra opção é usar este cartão para remeter à tábua das 7h."
+    "Redator de stories: detalhe-da-casa · \"Cozinha completa, adega e *cafeteira* para o seu almoço de férias\"",
+    "Revisor (rodada 1): aprovou — obs.: A ênfase em *cafeteira* combinada com 'almoço de férias' soa incoerente, porque cafeteira lembra café da manhã. Sugestões: 'Cozinha completa, adega e cafeteira para *férias sem pressa*' ou 'Cozinha completa e adega para o *almoço* de férias'. | A descrição da foto só mostra a cozinha com bancada amarela. Se a adega e a cafeteira não aparecem na imagem, vale centrar o texto no que se vê, por exemplo: 'Uma cozinha completa com bancada *amarela* para a turma'."
    ],
-   "previa": "relatorios/previas/2026-12-08/story-1100.jpg"
+   "previa": "relatorios/previas/2026-12-09/story-1100.jpg"
   },
   {
    "tipo": "disponibilidade",
-   "porque": "A Casa Azul está livre só até 14/12, uma janela curta que pede story imediato, e hoje ainda não saiu nenhum story de disponibilidade.",
-   "midia": "azul-varanda.jpg",
+   "porque": "A Casa Azul está livre só até 14/12, janela curta que pede divulgação agora; hoje ainda não saiu story de disponibilidade e a foto é diferente da de ontem.",
+   "midia": "azul-suite-2.jpg",
    "rotulo": "",
-   "texto": "*Livre* até 14/12: diárias a partir de R$ 500. Chama no WhatsApp",
+   "texto": "Casa Azul *livre* até 14/12, diárias a partir de R$ 500. WhatsApp",
    "horario": "15:30",
    "ata": [
-    "Redator de stories: disponibilidade · \"Casa Azul *livre* de 08 a 14/12: diárias a partir de R$ 500. Chama no WhatsApp\"",
-    "Revisor (rodada 1): REPROVOU — Story (forma): o texto tem 16 palavras e o limite para story com foto é 12. Ele também repete 'Casa Azul', que o selo já mostra pelo nome do arquivo. Sugestão de 12 palavras, com os mesmos dados do calendário (Casa Azul livre de 08/12 a 14/12, a partir de R$ 500): '*Livre* até 14/12: diárias a partir de R$ 500. Chama no WhatsApp'.",
-    "Redator reescreveu: \"*Livre* até 14/12: diárias a partir de R$ 500. Chama no WhatsApp\"",
-    "Revisor (rodada 2): aprovou — obs.: Troque '*Livre*' por 'Ainda *livre*', como a estratégia recomenda ('prefira ainda livre'), porque a janela de 08/12 a 14/12 é curta e pode fechar a qualquer momento. Sugestão: 'Ainda *livre* até 14/12: diárias a partir de R$ 500. Chama no WhatsApp'. Confira se o texto continua com no máximo 12 palavras. | O texto está no limite de 12 palavras. Para ganhar leitura em 3 segundos, dá para enxugar, por exemplo: 'Ainda *livre* até 14/12, a partir de R$ 500'. O CTA do WhatsApp fica num sticker de link ou no número (84) 99111-8864. | Coloque o número (84) 99111-8864 ou um sticker de link para o WhatsApp no story. Quem vê só 'Chama no WhatsApp' não tem como chamar direto. | O nome 'Casa Azul' não aparece no texto, só no selo automático. Confirme que o selo sai legível sobre a foto da varanda, senão a pessoa não sabe qual casa está livre."
+    "Redator de stories: disponibilidade · \"Casa Azul *livre* até 14/12: diárias a partir de R$ 500. Chama no WhatsApp\"",
+    "Revisor (rodada 1): REPROVOU — Story, texto longo demais: a regra para story com foto é de até 12 palavras. 'Casa Azul *livre* até 14/12: diárias a partir de R$ 500. Chama no WhatsApp' tem 14. Corte para até 12 sem mexer no preço nem na data. Sugestão (11 palavras): 'Casa Azul *livre* até 14/12: diárias a partir de R$ 500'. Coloque o WhatsApp (84) 99111-8864 num sticker de link, não no texto. Outra opção (12 palavras): 'Casa Azul *livre* até 14/12, a partir de R$ 500. Chama no WhatsApp'.",
+    "Redator reescreveu: \"Casa Azul *livre* até 14/12, a partir de R$ 500. Chama no WhatsApp\"",
+    "Revisor (rodada 2): REPROVOU — Story, texto acima do limite de forma: 'Casa Azul *livre* até 14/12, a partir de R$ 500. Chama no WhatsApp' tem 13 palavras, e o máximo para story é 12. Sugestão já corrigida, com 10 palavras: 'Casa Azul *livre* até 14/12: diárias a partir de R$ 500'. O WhatsApp (84) 99111-8864 pode ir num sticker de link ou de texto à parte. Outra opção é encurtar mantendo a chamada: 'Casa Azul *livre* até 14/12, diárias a partir de R$ 500. WhatsApp', com 12 palavras.",
+    "Redator reescreveu: \"Casa Azul *livre* até 14/12, diárias a partir de R$ 500. WhatsApp\"",
+    "Revisor (rodada 3): aprovou — obs.: O \"WhatsApp\" solto no fim parece texto cortado e não chega a ser uma chamada para ação. Como o selo da foto já mostra o nome da casa, tire \"Casa Azul\" e use o espaço para a chamada completa: \"*Livre* até 14/12, diárias a partir de R$ 500. Chama no WhatsApp\" (11 palavras, dentro do limite de 12). | Para não parecer promessa de vaga, troque \"livre\" por \"ainda livre\", porque a janela de 09/12 a 14/12 pode ser reservada a qualquer momento. Exemplo: \"*Ainda livre* até 14/12, diárias a partir de R$ 500. Chama no WhatsApp\" (12 palavras). | Se o formato do story permitir, coloque o número (84) 99111-8864 ou um link/figurinha de WhatsApp, para quem vê fechar sem precisar procurar a bio."
    ],
-   "previa": "relatorios/previas/2026-12-08/story-1530.jpg"
+   "previa": "relatorios/previas/2026-12-09/story-1530.jpg"
   },
   {
-   "tipo": "contagem",
-   "porque": "A 20h, com o Réveillon esgotado, a contagem até o Natal reforça as noites livres da Casa Terracota de 10 a 19/12, que o post das 18h acabou de mostrar.",
-   "midia": "cartao",
-   "rotulo": "Contagem para o Natal",
-   "texto": "Casa Terracota, em *Pipa*, livre de 10 a 19/12: diárias a partir de R$ 619. Chama no WhatsApp.",
    "horario": "20:00",
-   "ata": [
-    "Redator de stories: contagem · \"Faltam 17 dias para o *Natal*. Casa Terracota livre de 10 a 19/12, diárias a partir de R$ 619. Chama no WhatsApp.\"",
-    "Revisor (rodada 1): REPROVOU — Story (cartão): o texto tem 22 palavras e passa do limite de 6 a 18 palavras para cartão só de texto. Ele também junta duas ideias, a contagem para o Natal e a oferta da casa, e a estratégia pede uma ideia por cartão. Corrija enxugando para até 18 palavras, por exemplo: \"Antes do *Natal*: Casa Terracota livre de 10 a 19/12, diárias a partir de R$ 619.\" São 15 palavras. Se quiser manter a chamada, use \"Terracota livre de 10 a 19/12 antes do *Natal*, diárias a partir de R$ 619. Chama no WhatsApp.\" São 18 palavras.",
-    "Redator reescreveu: \"Terracota livre de 10 a 19/12 antes do *Natal*, diárias a partir de R$ 619. Chama no WhatsApp.\"",
-    "Revisor (rodada 2): REPROVOU — Story (cartão), clareza: o texto começa com 'Terracota livre'. O cartão não tem foto nem selo da casa, então quem não conhece a marca não entende que Terracota é uma casa, nem onde ela fica. Escreva 'Casa Terracota' e situe em Pipa, respeitando o limite de 18 palavras (o texto atual já tem 18). Sugestão: 'Casa Terracota, em *Pipa*, ainda livre de 10 a 19/12: diárias a partir de R$ 619. Chama no WhatsApp.' Se passar de 18 palavras, corte 'ainda' ou 'em Pipa' e mantenha 'Casa'.",
-    "Redator reescreveu: \"Casa Terracota, em *Pipa*, livre de 10 a 19/12: diárias a partir de R$ 619. Chama no WhatsApp.\"",
-    "Revisor (rodada 3): aprovou — obs.: Troque \"livre\" por \"ainda livre\". A estratégia recomenda essa forma porque a disponibilidade muda rápido. Sugestão: \"Casa Terracota, em *Pipa*, ainda livre de 10 a 19/12: diárias a partir de R$ 619.\" Se o texto passar de 18 palavras, corte o \"Chama no WhatsApp\" e use o adesivo de link. | O cartão manda chamar no WhatsApp, mas não mostra o número. Se puder, inclua (84) 99111-8864 ou um adesivo de link do WhatsApp no story, para quem vê não precisar procurar. | O pilar está marcado como \"story: contagem\", mas a peça é de disponibilidade. Corrija o rótulo para \"story: disponibilidade\". Assim o rodízio do dia não repete o tipo sem querer. | Para vender uma janela tão próxima (começa em 2 dias), uma foto da Casa Terracota tende a funcionar melhor que um cartão só de texto. Considere usar uma foto da piscina ou da varanda num próximo story de disponibilidade."
-   ],
-   "previa": "relatorios/previas/2026-12-08/story-2000.jpg"
+   "tipo": "-",
+   "midia": "",
+   "texto": "",
+   "erro": "O revisor barrou o story: Story (cartão), preço: 'a partir de R$ 1.000' ao lado de 'livre de 04 a 14/01' pode ser lido como o valor da estadia inteira de 10 noites. Isso induz a erro sobre o preço. A regra do calendário manda escrever 'diárias a partir de R$ X'. Correção dentro do limite de 18 palav"
   }
  ]
 }
