@@ -467,10 +467,7 @@
    "terracota-jardim.jpg"
   ],
   "media_id": "18108329471367735",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-07T20:04:42.753628-03:00",
@@ -483,10 +480,7 @@
   ],
   "media_id": "18022307753973396",
   "slot": "2026-12-07 20:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-08T07:03:16.600843-03:00",
@@ -499,10 +493,7 @@
   ],
   "media_id": "17917917747286269",
   "slot": "2026-12-08 07:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-08T09:03:08.683748-03:00",
@@ -515,10 +506,7 @@
   ],
   "media_id": "18077122388788012",
   "slot": "2026-12-08 09:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-08T11:03:57.445544-03:00",
@@ -531,10 +519,7 @@
   ],
   "media_id": "18101696453449769",
   "slot": "2026-12-08 11:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-08T12:40:29.395803-03:00",
@@ -570,10 +555,7 @@
    "fim-de-tarde-coqueiros-vertical-commons.jpg"
   ],
   "media_id": "18121605592819940",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-08T15:33:18.992636-03:00",
@@ -586,10 +568,7 @@
   ],
   "media_id": "17928568659448439",
   "slot": "2026-12-08 15:30",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-08T18:05:21.472220-03:00",
@@ -609,7 +588,11 @@
   ],
   "media_id": "18138799507834241",
   "permalink": "https://www.instagram.com/reel/Dgs7Y1QgBzC/",
-  "do_plano": "2026-12-08 18:00"
+  "do_plano": "2026-12-08 18:00",
+  "metricas": {
+   "curtidas": 1,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-08T18:05:30.983294-03:00",
@@ -620,7 +603,11 @@
   "midias": [
    "terracota-varanda-gourmet.jpg"
   ],
-  "media_id": "18126195997962708"
+  "media_id": "18126195997962708",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-08T20:03:25.009166-03:00",
@@ -632,7 +619,11 @@
    "cartao"
   ],
   "media_id": "18115647725218417",
-  "slot": "2026-12-08 20:00"
+  "slot": "2026-12-08 20:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-09T07:03:32.175749-03:00",
@@ -644,7 +635,11 @@
    "tabua-de-mares"
   ],
   "media_id": "18121316071817271",
-  "slot": "2026-12-09 07:00"
+  "slot": "2026-12-09 07:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-09T09:03:36.562515-03:00",
@@ -656,7 +651,11 @@
    "cartao"
   ],
   "media_id": "17932983960182286",
-  "slot": "2026-12-09 09:00"
+  "slot": "2026-12-09 09:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-09T11:03:29.304142-03:00",
@@ -668,7 +667,11 @@
    "frida-cozinha.jpg"
   ],
   "media_id": "18145780762719082",
-  "slot": "2026-12-09 11:00"
+  "slot": "2026-12-09 11:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-09T15:33:38.613471-03:00",
@@ -680,6 +683,40 @@
    "azul-suite-2.jpg"
   ],
   "media_id": "17910290943600574",
-  "slot": "2026-12-09 15:30"
+  "slot": "2026-12-09 15:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
+ },
+ {
+  "data": "2026-12-09T18:05:20.372775-03:00",
+  "tipo": "post",
+  "formato": "reels",
+  "pilar": "Viver Pipa",
+  "gancho": "Onde o sol se *despede* em Pipa",
+  "legenda": "Em Pipa, o fim de tarde vira programa. Três lugares para ver o sol ir embora 🌅\n\n1. Lagoa de Guaraíras: fica em Tibau do Sul, vizinha de Pipa, onde a lagoa encontra o mar. Tem um dos pores do sol mais bonitos da região.\n\n2. Chapadão: um mirante no alto das falésias, com vista para a Praia do Amor e p",
+  "midias": [
+   "por-do-sol-guarairas-laranja-commons.jpg",
+   "golfinhos-entardecer-falesia-commons.jpg",
+   "barcos-guarairas-entardecer-commons.jpg",
+   "fim-de-tarde-coqueiros-vertical-commons.jpg",
+   "por-do-sol-tibau-vertical-commons.jpg",
+   "por-do-sol-lagoa-guarairas-commons.jpg"
+  ],
+  "media_id": "18118936088150607",
+  "permalink": "https://www.instagram.com/reel/DgvgLt_xSC8/",
+  "do_plano": "2026-12-09 18:00"
+ },
+ {
+  "data": "2026-12-09T18:05:38.844300-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story",
+  "gancho": "Post novo no *feed*: vem ver",
+  "midias": [
+   "por-do-sol-guarairas-laranja-commons.jpg"
+  ],
+  "media_id": "17902663920679053"
  }
 ]
