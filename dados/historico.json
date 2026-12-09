@@ -657,5 +657,17 @@
   ],
   "media_id": "17932983960182286",
   "slot": "2026-12-09 09:00"
+ },
+ {
+  "data": "2026-12-09T11:03:29.304142-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: detalhe-da-casa",
+  "gancho": "Cozinha completa, adega e *cafeteira* para o seu almoço de férias",
+  "midias": [
+   "frida-cozinha.jpg"
+  ],
+  "media_id": "18145780762719082",
+  "slot": "2026-12-09 11:00"
  }
 ]
