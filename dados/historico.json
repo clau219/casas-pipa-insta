@@ -633,5 +633,17 @@
   ],
   "media_id": "18115647725218417",
   "slot": "2026-12-08 20:00"
+ },
+ {
+  "data": "2026-12-09T07:03:32.175749-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: mares",
+  "gancho": "Marés de hoje: alta 04h21 (2,07 m) · baixa 10h08 (0,43 m) · alta 16h31 (2,21 m) · baixa 22h40 (0,34 m)",
+  "midias": [
+   "tabua-de-mares"
+  ],
+  "media_id": "18121316071817271",
+  "slot": "2026-12-09 07:00"
  }
 ]
