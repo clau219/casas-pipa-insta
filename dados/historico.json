@@ -754,5 +754,17 @@
   ],
   "media_id": "18021450134986270",
   "slot": "2026-12-10 09:00"
+ },
+ {
+  "data": "2026-12-10T11:03:36.136387-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: dica-de-pipa",
+  "gancho": "Em Pipa, a *maré* manda no roteiro. Confira a tábua das marés antes de sair.",
+  "midias": [
+   "cartao"
+  ],
+  "media_id": "18140112049734882",
+  "slot": "2026-12-10 11:00"
  }
 ]
