@@ -669,10 +669,7 @@
   ],
   "media_id": "17910290943600574",
   "slot": "2026-12-09 15:30",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-09T18:05:20.372775-03:00",
@@ -792,7 +789,11 @@
   ],
   "media_id": "18153663217563671",
   "permalink": "https://www.instagram.com/reel/DgxfoobwQcY/",
-  "do_plano": "2026-12-10 12:30"
+  "do_plano": "2026-12-10 12:30",
+  "metricas": {
+   "curtidas": 1,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-10T12:39:50.436743-03:00",
@@ -803,7 +804,11 @@
   "midias": [
    "video-de-drone-praia-de-pipa-em-curva-co-pexels-20613564.mp4"
   ],
-  "media_id": "18036282620683562"
+  "media_id": "18036282620683562",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-10T15:33:31.826160-03:00",
@@ -815,6 +820,40 @@
    "azul-varanda.jpg"
   ],
   "media_id": "18078530234784931",
-  "slot": "2026-12-10 15:30"
+  "slot": "2026-12-10 15:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
+ },
+ {
+  "data": "2026-12-10T18:05:07.047100-03:00",
+  "tipo": "post",
+  "formato": "reels",
+  "pilar": "Cabe a sua turma",
+  "gancho": "Janeiro em Pipa, casa para *oito*",
+  "legenda": "Cabem 8 pessoas na Casa Frida, e cada um tem o seu canto 🌞\n\nSão 3 suítes, todas com banheiro próprio e ar-condicionado:\n• uma com cama king\n• uma com cama queen e mais uma de solteiro\n• uma com 3 camas de solteiro\n\nLá fora tem piscina, deck com espreguiçadeiras e churrasqueira de inox na varanda, co",
+  "midias": [
+   "frida-piscina.jpg",
+   "frida-fachada.jpg",
+   "frida-area-externa.jpg",
+   "frida-cozinha.jpg",
+   "frida-sala.jpg",
+   "frida-quarto.jpg"
+  ],
+  "media_id": "18143391452500580",
+  "permalink": "https://www.instagram.com/reel/DgyE7-xOEEx/",
+  "do_plano": "2026-12-10 18:00"
+ },
+ {
+  "data": "2026-12-10T18:05:13.864435-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story",
+  "gancho": "Post novo no *feed*: vem ver",
+  "midias": [
+   "frida-piscina.jpg"
+  ],
+  "media_id": "18135620887882200"
  }
 ]
