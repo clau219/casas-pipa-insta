@@ -742,5 +742,17 @@
   ],
   "media_id": "18455159350122454",
   "slot": "2026-12-10 07:00"
+ },
+ {
+  "data": "2026-12-10T09:03:27.365550-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: bom-dia",
+  "gancho": "Bom dia de Pipa: café, jardim e uma piscina só *sua*",
+  "midias": [
+   "azul-piscina-jardim.jpg"
+  ],
+  "media_id": "18021450134986270",
+  "slot": "2026-12-10 09:00"
  }
 ]
