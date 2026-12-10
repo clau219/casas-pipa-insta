@@ -604,10 +604,7 @@
    "terracota-varanda-gourmet.jpg"
   ],
   "media_id": "18126195997962708",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-08T20:03:25.009166-03:00",
@@ -620,10 +617,7 @@
   ],
   "media_id": "18115647725218417",
   "slot": "2026-12-08 20:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-09T07:03:32.175749-03:00",
@@ -636,10 +630,7 @@
   ],
   "media_id": "18121316071817271",
   "slot": "2026-12-09 07:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-09T09:03:36.562515-03:00",
@@ -652,10 +643,7 @@
   ],
   "media_id": "17932983960182286",
   "slot": "2026-12-09 09:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-09T11:03:29.304142-03:00",
@@ -668,10 +656,7 @@
   ],
   "media_id": "18145780762719082",
   "slot": "2026-12-09 11:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-09T15:33:38.613471-03:00",
@@ -706,7 +691,11 @@
   ],
   "media_id": "18118936088150607",
   "permalink": "https://www.instagram.com/reel/DgvgLt_xSC8/",
-  "do_plano": "2026-12-09 18:00"
+  "do_plano": "2026-12-09 18:00",
+  "metricas": {
+   "curtidas": 1,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-09T18:05:38.844300-03:00",
@@ -717,7 +706,11 @@
   "midias": [
    "por-do-sol-guarairas-laranja-commons.jpg"
   ],
-  "media_id": "17902663920679053"
+  "media_id": "17902663920679053",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-09T20:04:15.656707-03:00",
@@ -729,7 +722,11 @@
    "cartao"
   ],
   "media_id": "18118246364026635",
-  "slot": "2026-12-09 20:00"
+  "slot": "2026-12-09 20:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-10T07:03:28.957714-03:00",
@@ -741,7 +738,11 @@
    "tabua-de-mares"
   ],
   "media_id": "18455159350122454",
-  "slot": "2026-12-10 07:00"
+  "slot": "2026-12-10 07:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-10T09:03:27.365550-03:00",
@@ -753,7 +754,11 @@
    "azul-piscina-jardim.jpg"
   ],
   "media_id": "18021450134986270",
-  "slot": "2026-12-10 09:00"
+  "slot": "2026-12-10 09:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-10T11:03:36.136387-03:00",
@@ -765,6 +770,39 @@
    "cartao"
   ],
   "media_id": "18140112049734882",
-  "slot": "2026-12-10 11:00"
+  "slot": "2026-12-10 11:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
+ },
+ {
+  "data": "2026-12-10T12:39:10.688248-03:00",
+  "tipo": "post",
+  "formato": "reels",
+  "pilar": "Viver Pipa",
+  "gancho": "Qual praia de Pipa é a *sua*?",
+  "legenda": "Cada praia de Pipa tem um jeito. Qual combina com você? 🌊\n\n1. Praia do Amor: falésias altas e ondas boas para surf. Vista do alto, o contorno da praia lembra um coração.\n2. Chapadão: mirante no alto das falésias, com vista para a Praia do Amor e para o mar aberto. É um clássico do fim de tarde.\n3. P",
+  "midias": [
+   "video-de-drone-praia-de-pipa-em-curva-co-pexels-20613564.mp4",
+   "chapadao-visitantes-no-alto-commons.jpg",
+   "praia-do-amor-do-alto-2-commons.jpg",
+   "madeiro-coqueiro-falesia-commons.jpg",
+   "golfinhos-entardecer-falesia-commons.jpg"
+  ],
+  "media_id": "18153663217563671",
+  "permalink": "https://www.instagram.com/reel/DgxfoobwQcY/",
+  "do_plano": "2026-12-10 12:30"
+ },
+ {
+  "data": "2026-12-10T12:39:50.436743-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story",
+  "gancho": "Post novo no *feed*: vem ver",
+  "midias": [
+   "video-de-drone-praia-de-pipa-em-curva-co-pexels-20613564.mp4"
+  ],
+  "media_id": "18036282620683562"
  }
 ]
