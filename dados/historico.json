@@ -790,10 +790,7 @@
    "video-de-drone-praia-de-pipa-em-curva-co-pexels-20613564.mp4"
   ],
   "media_id": "18036282620683562",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-10T15:33:31.826160-03:00",
@@ -806,10 +803,7 @@
   ],
   "media_id": "18078530234784931",
   "slot": "2026-12-10 15:30",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-10T18:05:07.047100-03:00",
@@ -929,7 +923,11 @@
   ],
   "media_id": "18105468473448485",
   "permalink": "https://www.instagram.com/reel/Dg0EGoIuurC/",
-  "do_plano": "2026-12-11 12:30"
+  "do_plano": "2026-12-11 12:30",
+  "metricas": {
+   "curtidas": 1,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-11T12:36:37.331670-03:00",
@@ -940,7 +938,11 @@
   "midias": [
    "madeiro-coqueiro-falesia-commons.jpg"
   ],
-  "media_id": "18139026049789134"
+  "media_id": "18139026049789134",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-11T15:33:02.553636-03:00",
@@ -952,6 +954,41 @@
    "terracota-varanda-gourmet.jpg"
   ],
   "media_id": "18075056801503691",
-  "slot": "2026-12-11 15:30"
+  "slot": "2026-12-11 15:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
+ },
+ {
+  "data": "2026-12-11T18:05:55.471144-03:00",
+  "tipo": "post",
+  "formato": "reels",
+  "pilar": "Prova prática",
+  "gancho": "Na Casa Azul, cada quarto é *suíte*",
+  "legenda": "Viajar com outros casais é ótimo, até a hora da fila no banheiro. 😅\n\nNa Casa Azul isso não acontece: são 3 suítes, cada uma com banheiro privativo e ar-condicionado. Cabem até 6 pessoas (2 camas de casal e 2 de solteiro), e cada um tem o seu canto.\n\nNa hora de juntar todo mundo, tem piscina privativ",
+  "midias": [
+   "azul-fachada.jpg",
+   "azul-varanda.jpg",
+   "azul-suite-1.jpg",
+   "azul-piscina-jardim.jpg",
+   "azul-sala-jantar.jpg",
+   "azul-jardim.jpg",
+   "azul-suite-2.jpg"
+  ],
+  "media_id": "17999322630104135",
+  "permalink": "https://www.instagram.com/reel/Dg0p1s7h-yS/",
+  "do_plano": "2026-12-11 18:00"
+ },
+ {
+  "data": "2026-12-11T18:06:13.255271-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story",
+  "gancho": "Post novo no *feed*: vem ver",
+  "midias": [
+   "azul-fachada.jpg"
+  ],
+  "media_id": "17918237208286747"
  }
 ]
