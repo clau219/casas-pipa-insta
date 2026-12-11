@@ -704,10 +704,7 @@
    "por-do-sol-guarairas-laranja-commons.jpg"
   ],
   "media_id": "17902663920679053",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-09T20:04:15.656707-03:00",
@@ -720,10 +717,7 @@
   ],
   "media_id": "18118246364026635",
   "slot": "2026-12-09 20:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-10T07:03:28.957714-03:00",
@@ -736,10 +730,7 @@
   ],
   "media_id": "18455159350122454",
   "slot": "2026-12-10 07:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-10T09:03:27.365550-03:00",
@@ -752,10 +743,7 @@
   ],
   "media_id": "18021450134986270",
   "slot": "2026-12-10 09:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-10T11:03:36.136387-03:00",
@@ -768,10 +756,7 @@
   ],
   "media_id": "18140112049734882",
   "slot": "2026-12-10 11:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-10T12:39:10.688248-03:00",
@@ -843,7 +828,11 @@
   ],
   "media_id": "18143391452500580",
   "permalink": "https://www.instagram.com/reel/DgyE7-xOEEx/",
-  "do_plano": "2026-12-10 18:00"
+  "do_plano": "2026-12-10 18:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-10T18:05:13.864435-03:00",
@@ -854,7 +843,11 @@
   "midias": [
    "frida-piscina.jpg"
   ],
-  "media_id": "18135620887882200"
+  "media_id": "18135620887882200",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-10T20:03:31.427530-03:00",
@@ -866,7 +859,11 @@
    "cartao"
   ],
   "media_id": "18224366200344879",
-  "slot": "2026-12-10 20:00"
+  "slot": "2026-12-10 20:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-11T07:03:22.774310-03:00",
@@ -878,7 +875,11 @@
    "tabua-de-mares"
   ],
   "media_id": "18103228529432615",
-  "slot": "2026-12-11 07:00"
+  "slot": "2026-12-11 07:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-11T09:03:20.533645-03:00",
@@ -890,7 +891,11 @@
    "frida-deck.jpg"
   ],
   "media_id": "18403008451165012",
-  "slot": "2026-12-11 09:00"
+  "slot": "2026-12-11 09:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-11T11:03:39.394578-03:00",
@@ -902,6 +907,39 @@
    "cartao"
   ],
   "media_id": "18130161347313213",
-  "slot": "2026-12-11 11:00"
+  "slot": "2026-12-11 11:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
+ },
+ {
+  "data": "2026-12-11T12:36:17.339329-03:00",
+  "tipo": "post",
+  "formato": "reels",
+  "pilar": "Segredo local",
+  "gancho": "A pé até a Praia do *Madeiro*",
+  "legenda": "Pouca gente sabe disso: dá para chegar à Praia do Madeiro a pé 🌿\n\nO Madeiro é uma das praias mais queridas de Pipa. O mar é mais calmo, bom para banho e para quem quer aprender a surfar, e é comum ver golfinhos por lá.\n\nNossas três casas (Terracota, Frida e Azul) ficam no Condomínio Pipa Natureza. D",
+  "midias": [
+   "madeiro-coqueiro-falesia-commons.jpg",
+   "trilha-praia-do-madeiro-commons.jpg",
+   "madeiro-visto-do-santuario-commons.jpg",
+   "ponta-do-madeiro-mar-verde-commons.jpg",
+   "golfinhos-entardecer-falesia-commons.jpg"
+  ],
+  "media_id": "18105468473448485",
+  "permalink": "https://www.instagram.com/reel/Dg0EGoIuurC/",
+  "do_plano": "2026-12-11 12:30"
+ },
+ {
+  "data": "2026-12-11T12:36:37.331670-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story",
+  "gancho": "Post novo no *feed*: vem ver",
+  "midias": [
+   "madeiro-coqueiro-falesia-commons.jpg"
+  ],
+  "media_id": "18139026049789134"
  }
 ]
