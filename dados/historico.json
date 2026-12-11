@@ -990,5 +990,17 @@
    "azul-fachada.jpg"
   ],
   "media_id": "17918237208286747"
+ },
+ {
+  "data": "2026-12-11T20:03:33.029498-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: pergunta",
+  "gancho": "Sexta em Pipa: *praia* o dia todo ou piscina até o pôr do sol?",
+  "midias": [
+   "cartao"
+  ],
+  "media_id": "18097574378278229",
+  "slot": "2026-12-11 20:00"
  }
 ]
