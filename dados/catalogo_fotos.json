@@ -222,5 +222,47 @@
   "arquivo": "azul-jardim.jpg",
   "casa": "casa-azul",
   "descricao": "Jardim gramado da Casa Azul"
+ },
+ {
+  "arquivo": "terracota-sala-sofas.jpg",
+  "casa": "casa-terracota",
+  "descricao": "Sala de estar com sofás terracota, tapete de fibra natural, mesa de centro e Smart TV"
+ },
+ {
+  "arquivo": "terracota-suite-banheiro.jpg",
+  "casa": "casa-terracota",
+  "descricao": "Suíte com 2 camas de solteiro e porta aberta para o banheiro privativo (reflexo do fotógrafo no espelho)",
+  "usar": false,
+  "fora_desde": "2026-12-11"
+ },
+ {
+  "arquivo": "terracota-suite-armario.jpg",
+  "casa": "casa-terracota",
+  "descricao": "Suíte com 2 camas de solteiro, armário aberto, ar-condicionado e TV"
+ },
+ {
+  "arquivo": "terracota-suite-deck.jpg",
+  "casa": "casa-terracota",
+  "descricao": "Suíte com 2 camas de solteiro e porta de vidro que abre para o deck de madeira e a mata"
+ },
+ {
+  "arquivo": "terracota-deck-pergolado.jpg",
+  "casa": "casa-terracota",
+  "descricao": "Deck de madeira novo com pergolado e cadeiras, de frente para a mata (vertical)"
+ },
+ {
+  "arquivo": "terracota-deck-mata.jpg",
+  "casa": "casa-terracota",
+  "descricao": "Deck de madeira novo com pergolado, cadeiras e vista para a mata atlântica (vertical)"
+ },
+ {
+  "arquivo": "terracota-cozinha-piscina.jpg",
+  "casa": "casa-terracota",
+  "descricao": "Cozinha com bancada vermelha integrada à sala, com portas de vidro para a varanda gourmet e a piscina"
+ },
+ {
+  "arquivo": "terracota-suite-deck-2.jpg",
+  "casa": "casa-terracota",
+  "descricao": "Outra suíte com 2 camas de solteiro e saída direta para o deck de madeira"
  }
 ]
