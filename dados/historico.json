@@ -838,10 +838,7 @@
    "frida-piscina.jpg"
   ],
   "media_id": "18135620887882200",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-10T20:03:31.427530-03:00",
@@ -854,10 +851,7 @@
   ],
   "media_id": "18224366200344879",
   "slot": "2026-12-10 20:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-11T07:03:22.774310-03:00",
@@ -870,10 +864,7 @@
   ],
   "media_id": "18103228529432615",
   "slot": "2026-12-11 07:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-11T09:03:20.533645-03:00",
@@ -886,10 +877,7 @@
   ],
   "media_id": "18403008451165012",
   "slot": "2026-12-11 09:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-11T11:03:39.394578-03:00",
@@ -902,10 +890,7 @@
   ],
   "media_id": "18130161347313213",
   "slot": "2026-12-11 11:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-11T12:36:17.339329-03:00",
@@ -925,7 +910,7 @@
   "permalink": "https://www.instagram.com/reel/Dg0EGoIuurC/",
   "do_plano": "2026-12-11 12:30",
   "metricas": {
-   "curtidas": 1,
+   "curtidas": 2,
    "comentarios": 0
   }
  },
@@ -978,7 +963,11 @@
   ],
   "media_id": "17999322630104135",
   "permalink": "https://www.instagram.com/reel/Dg0p1s7h-yS/",
-  "do_plano": "2026-12-11 18:00"
+  "do_plano": "2026-12-11 18:00",
+  "metricas": {
+   "curtidas": 1,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-11T18:06:13.255271-03:00",
@@ -989,7 +978,11 @@
   "midias": [
    "azul-fachada.jpg"
   ],
-  "media_id": "17918237208286747"
+  "media_id": "17918237208286747",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-11T20:03:33.029498-03:00",
@@ -1001,7 +994,11 @@
    "cartao"
   ],
   "media_id": "18097574378278229",
-  "slot": "2026-12-11 20:00"
+  "slot": "2026-12-11 20:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-12T07:03:19.899761-03:00",
@@ -1013,7 +1010,11 @@
    "tabua-de-mares"
   ],
   "media_id": "17893444536477126",
-  "slot": "2026-12-12 07:00"
+  "slot": "2026-12-12 07:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-12T09:03:09.321855-03:00",
@@ -1025,7 +1026,11 @@
    "azul-piscina-jardim.jpg"
   ],
   "media_id": "17954513316358385",
-  "slot": "2026-12-12 09:00"
+  "slot": "2026-12-12 09:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-12T11:03:08.476581-03:00",
@@ -1037,6 +1042,41 @@
    "terracota-deck-mata.jpg"
   ],
   "media_id": "18138966989505892",
-  "slot": "2026-12-12 11:00"
+  "slot": "2026-12-12 11:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
+ },
+ {
+  "data": "2026-12-12T12:34:40.619295-03:00",
+  "tipo": "post",
+  "formato": "reels",
+  "pilar": "Viver Pipa",
+  "gancho": "As falésias *coloridas* de Pipa",
+  "legenda": "Em Pipa, a terra muda de cor 🧡\n\nAs falésias são os paredões de terra que encontram o mar. Aqui elas têm tons que vão do branco ao vermelho e ao laranja.\n\nPara ver de cima, suba o Chapadão, um mirante no alto das falésias com vista para a Praia do Amor e para o mar aberto. Lá do alto, o contorno da p",
+  "midias": [
+   "vista-de-drone-falesia-vermelha-com-mata-pexels-37641648.jpg",
+   "video-de-drone-mar-azul-com-ondas-batend-pexels-20613565.mp4",
+   "praia-falesias-coloridas-commons.jpg",
+   "video-de-drone-falesias-vermelhas-em-cur-pexels-28892004-t17.mp4",
+   "piscinas-naturais-praia-do-amor-commons.jpg",
+   "falesia-verde-praia-em-curva-e-mar-azul-pexels-30911921.jpg",
+   "por-do-sol-praia-do-centro-commons.jpg"
+  ],
+  "media_id": "17980399514939223",
+  "permalink": "https://www.instagram.com/reel/Dg2otQ0hocW/",
+  "do_plano": "2026-12-12 12:30"
+ },
+ {
+  "data": "2026-12-12T12:34:58.836976-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story",
+  "gancho": "Post novo no *feed*: vem ver",
+  "midias": [
+   "vista-de-drone-falesia-vermelha-com-mata-pexels-37641648.jpg"
+  ],
+  "media_id": "18065034497802173"
  }
 ]
