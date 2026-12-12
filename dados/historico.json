@@ -1014,5 +1014,17 @@
   ],
   "media_id": "17893444536477126",
   "slot": "2026-12-12 07:00"
+ },
+ {
+  "data": "2026-12-12T09:03:09.321855-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: bom-dia",
+  "gancho": "Bom dia de Pipa: sábado começa com *jardim* e piscina",
+  "midias": [
+   "azul-piscina-jardim.jpg"
+  ],
+  "media_id": "17954513316358385",
+  "slot": "2026-12-12 09:00"
  }
 ]
