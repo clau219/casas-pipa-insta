@@ -1026,5 +1026,17 @@
   ],
   "media_id": "17954513316358385",
   "slot": "2026-12-12 09:00"
+ },
+ {
+  "data": "2026-12-12T11:03:08.476581-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: detalhe-da-casa",
+  "gancho": "Algumas suítes abrem direto para este *deck* de frente para a mata",
+  "midias": [
+   "terracota-deck-mata.jpg"
+  ],
+  "media_id": "18138966989505892",
+  "slot": "2026-12-12 11:00"
  }
 ]
