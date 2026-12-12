@@ -42,17 +42,23 @@
  {
   "arquivo": "terracota-quarto-casal.jpg",
   "casa": "casa-terracota",
-  "descricao": "Quarto de casal com ar-condicionado"
+  "descricao": "Quarto de casal com ar-condicionado",
+  "usar": false,
+  "fora_desde": "2026-12-11"
  },
  {
   "arquivo": "terracota-quarto-solteiro.jpg",
   "casa": "casa-terracota",
-  "descricao": "Quarto com camas de solteiro e ar-condicionado"
+  "descricao": "Quarto com camas de solteiro e ar-condicionado",
+  "usar": false,
+  "fora_desde": "2026-12-11"
  },
  {
   "arquivo": "terracota-quarto-solteiro-2.jpg",
   "casa": "casa-terracota",
-  "descricao": "Outro quarto com camas de solteiro"
+  "descricao": "Outro quarto com camas de solteiro",
+  "usar": false,
+  "fora_desde": "2026-12-11"
  },
  {
   "arquivo": "terracota-banheiro.jpg",
