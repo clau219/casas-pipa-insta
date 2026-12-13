@@ -973,10 +973,7 @@
    "azul-fachada.jpg"
   ],
   "media_id": "17918237208286747",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-11T20:03:33.029498-03:00",
@@ -989,10 +986,7 @@
   ],
   "media_id": "18097574378278229",
   "slot": "2026-12-11 20:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-12T07:03:19.899761-03:00",
@@ -1005,10 +999,7 @@
   ],
   "media_id": "17893444536477126",
   "slot": "2026-12-12 07:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-12T09:03:09.321855-03:00",
@@ -1021,10 +1012,7 @@
   ],
   "media_id": "17954513316358385",
   "slot": "2026-12-12 09:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-12T11:03:08.476581-03:00",
@@ -1037,10 +1025,7 @@
   ],
   "media_id": "18138966989505892",
   "slot": "2026-12-12 11:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-12T12:34:40.619295-03:00",
@@ -1062,7 +1047,7 @@
   "permalink": "https://www.instagram.com/reel/Dg2otQ0hocW/",
   "do_plano": "2026-12-12 12:30",
   "metricas": {
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 0
   }
  },
@@ -1114,7 +1099,11 @@
   ],
   "media_id": "18150982756608301",
   "permalink": "https://www.instagram.com/reel/Dg3OZWVAw3J/",
-  "do_plano": "2026-12-12 18:00"
+  "do_plano": "2026-12-12 18:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-12T18:04:10.160486-03:00",
@@ -1125,7 +1114,11 @@
   "midias": [
    "terracota-jardim.jpg"
   ],
-  "media_id": "18200787865393514"
+  "media_id": "18200787865393514",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-12T20:02:12.403676-03:00",
@@ -1137,7 +1130,11 @@
    "cartao"
   ],
   "media_id": "17979618150174747",
-  "slot": "2026-12-12 20:00"
+  "slot": "2026-12-12 20:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-13T07:02:21.155446-03:00",
@@ -1149,7 +1146,11 @@
    "tabua-de-mares"
   ],
   "media_id": "17874469269696453",
-  "slot": "2026-12-13 07:00"
+  "slot": "2026-12-13 07:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-13T09:02:40.533873-03:00",
@@ -1161,7 +1162,11 @@
    "frida-deck.jpg"
   ],
   "media_id": "17998094229026989",
-  "slot": "2026-12-13 09:00"
+  "slot": "2026-12-13 09:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-13T11:02:17.513412-03:00",
@@ -1173,6 +1178,41 @@
    "cartao"
   ],
   "media_id": "18097451576680042",
-  "slot": "2026-12-13 11:00"
+  "slot": "2026-12-13 11:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
+ },
+ {
+  "data": "2026-12-13T12:34:13.096766-03:00",
+  "tipo": "post",
+  "formato": "reels",
+  "pilar": "Viver Pipa",
+  "gancho": "Em Pipa, quem manda é a *maré*",
+  "legenda": "Em Pipa, a maré manda no roteiro 🌊\n\nVárias praias, e as passagens entre elas, só ficam livres na maré baixa. O exemplo clássico é a Baía dos Golfinhos, uma enseada cercada de falésias onde os golfinhos costumam aparecer perto da areia. Saindo pela areia da Praia do Centro (a praia da vila), só dá pa",
+  "midias": [
+   "video-de-drone-praia-de-pipa-em-curva-co-pexels-20613564.mp4",
+   "video-de-drone-ondas-quebrando-sobre-ped-pexels-28892002.mp4",
+   "video-de-drone-falesia-alta-com-mata-no-pexels-28851645.mp4",
+   "video-de-drone-piscinas-entre-pedras-esc-pexels-28891998-t24.mp4",
+   "video-de-drone-litoral-de-pipa-com-morro-pexels-20613557.mp4",
+   "video-de-drone-ondas-sobre-o-recife-e-ma-pexels-28892005-t15.mp4",
+   "video-de-drone-mar-azul-com-ondas-batend-pexels-20613565.mp4"
+  ],
+  "media_id": "18199171678397523",
+  "permalink": "https://www.instagram.com/reel/Dg5Nc17P7Tt/",
+  "do_plano": "2026-12-13 12:30"
+ },
+ {
+  "data": "2026-12-13T12:35:03.078323-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story",
+  "gancho": "Post novo no *feed*: vem ver",
+  "midias": [
+   "video-de-drone-praia-de-pipa-em-curva-co-pexels-20613564.mp4"
+  ],
+  "media_id": "18137671465682945"
  }
 ]
