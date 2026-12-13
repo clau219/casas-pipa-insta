@@ -1150,5 +1150,17 @@
   ],
   "media_id": "17874469269696453",
   "slot": "2026-12-13 07:00"
+ },
+ {
+  "data": "2026-12-13T09:02:40.533873-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: bom-dia",
+  "gancho": "Bom dia de Pipa: domingo pede *espreguiçadeira* e piscina",
+  "midias": [
+   "frida-deck.jpg"
+  ],
+  "media_id": "17998094229026989",
+  "slot": "2026-12-13 09:00"
  }
 ]
