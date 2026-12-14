@@ -1397,5 +1397,17 @@
    "terracota-cobogo.jpg"
   ],
   "media_id": "18118934053841364"
+ },
+ {
+  "data": "2026-12-14T20:02:16.374186-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: pergunta",
+  "gancho": "Se você acordasse em Pipa amanhã, o primeiro mergulho seria no *mar* ou na piscina? Responde.",
+  "midias": [
+   "cartao"
+  ],
+  "media_id": "18138539974679952",
+  "slot": "2026-12-14 20:00"
  }
 ]
