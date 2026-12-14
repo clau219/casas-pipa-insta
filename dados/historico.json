@@ -1286,5 +1286,17 @@
   ],
   "media_id": "18106900397383770",
   "slot": "2026-12-14 07:00"
+ },
+ {
+  "data": "2026-12-14T09:02:34.349811-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: bom-dia",
+  "gancho": "Bom dia de Pipa: segunda começa com café no *deck*",
+  "midias": [
+   "terracota-deck-mata.jpg"
+  ],
+  "media_id": "18364003069175463",
+  "slot": "2026-12-14 09:00"
  }
 ]
