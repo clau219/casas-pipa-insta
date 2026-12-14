@@ -1095,7 +1095,7 @@
   "permalink": "https://www.instagram.com/reel/Dg3OZWVAw3J/",
   "do_plano": "2026-12-12 18:00",
   "metricas": {
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 0
   }
  },
@@ -1109,10 +1109,7 @@
    "terracota-jardim.jpg"
   ],
   "media_id": "18200787865393514",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-12T20:02:12.403676-03:00",
@@ -1125,10 +1122,7 @@
   ],
   "media_id": "17979618150174747",
   "slot": "2026-12-12 20:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-13T07:02:21.155446-03:00",
@@ -1141,10 +1135,7 @@
   ],
   "media_id": "17874469269696453",
   "slot": "2026-12-13 07:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-13T09:02:40.533873-03:00",
@@ -1157,10 +1148,7 @@
   ],
   "media_id": "17998094229026989",
   "slot": "2026-12-13 09:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-13T11:02:17.513412-03:00",
@@ -1173,10 +1161,7 @@
   ],
   "media_id": "18097451576680042",
   "slot": "2026-12-13 11:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-13T12:34:13.096766-03:00",
@@ -1198,7 +1183,7 @@
   "permalink": "https://www.instagram.com/reel/Dg5Nc17P7Tt/",
   "do_plano": "2026-12-13 12:30",
   "metricas": {
-   "curtidas": 1,
+   "curtidas": 2,
    "comentarios": 0
   }
  },
@@ -1250,7 +1235,11 @@
   ],
   "media_id": "18205924264380678",
   "permalink": "https://www.instagram.com/reel/Dg5zZK6KMaQ/",
-  "do_plano": "2026-12-13 18:00"
+  "do_plano": "2026-12-13 18:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-13T18:05:56.428689-03:00",
@@ -1261,7 +1250,11 @@
   "midias": [
    "frida-piscina-casa.jpg"
   ],
-  "media_id": "17919448983558937"
+  "media_id": "17919448983558937",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-13T20:02:24.685041-03:00",
@@ -1273,7 +1266,11 @@
    "azul-suite-2.jpg"
   ],
   "media_id": "18149178196721056",
-  "slot": "2026-12-13 20:00"
+  "slot": "2026-12-13 20:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-14T07:02:18.944331-03:00",
@@ -1285,7 +1282,11 @@
    "tabua-de-mares"
   ],
   "media_id": "18106900397383770",
-  "slot": "2026-12-14 07:00"
+  "slot": "2026-12-14 07:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-14T09:02:34.349811-03:00",
@@ -1297,7 +1298,11 @@
    "terracota-deck-mata.jpg"
   ],
   "media_id": "18364003069175463",
-  "slot": "2026-12-14 09:00"
+  "slot": "2026-12-14 09:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-14T11:02:46.739872-03:00",
@@ -1309,6 +1314,40 @@
    "terracota-varanda-gourmet.jpg"
   ],
   "media_id": "18122802244799809",
-  "slot": "2026-12-14 11:00"
+  "slot": "2026-12-14 11:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
+ },
+ {
+  "data": "2026-12-14T12:35:05.889461-03:00",
+  "tipo": "post",
+  "formato": "reels",
+  "pilar": "Viver Pipa",
+  "gancho": "Qual praia de *Pipa* é a sua?",
+  "legenda": "Pipa não é uma praia só: cada uma tem o seu jeito. Qual é a sua? 🌊\n\n1. Praia do Amor: falésias altas e ondas boas para surf. Vista do alto do Chapadão, o contorno da praia lembra um coração.\n2. Pontinha do Madeiro: a ponta entre a Praia do Madeiro e Cacimbinhas. O Madeiro tem mar mais calmo, bom par",
+  "midias": [
+   "vista-de-drone-falesia-vermelha-com-mata-pexels-37641648.jpg",
+   "video-de-drone-praia-de-pipa-em-curva-co-pexels-20613564.mp4",
+   "pontinha-do-madeiro-commons.jpg",
+   "golfinhos-reflexo-falesias-commons.jpg",
+   "chapadao-degraus-mar-turquesa-commons.jpg",
+   "por-do-sol-praia-do-centro-commons.jpg"
+  ],
+  "media_id": "18121309256177655",
+  "permalink": "https://www.instagram.com/reel/Dg7yXM2R_r-/",
+  "do_plano": "2026-12-14 12:30"
+ },
+ {
+  "data": "2026-12-14T12:35:16.450303-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story",
+  "gancho": "Post novo no *feed*: vem ver",
+  "midias": [
+   "vista-de-drone-falesia-vermelha-com-mata-pexels-37641648.jpg"
+  ],
+  "media_id": "18156982213471972"
  }
 ]
