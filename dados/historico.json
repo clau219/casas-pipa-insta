@@ -1439,5 +1439,17 @@
   ],
   "media_id": "18020303423994444",
   "slot": "2026-12-15 09:00"
+ },
+ {
+  "data": "2026-12-15T11:02:30.160713-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: dica-de-pipa",
+  "gancho": "Uma trilha de cerca de 20 minutos liga nossas casas à *Praia do Madeiro*, de mar calmo.",
+  "midias": [
+   "cartao"
+  ],
+  "media_id": "17882911455568232",
+  "slot": "2026-12-15 11:00"
  }
 ]
