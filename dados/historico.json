@@ -1245,10 +1245,7 @@
    "frida-piscina-casa.jpg"
   ],
   "media_id": "17919448983558937",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-13T20:02:24.685041-03:00",
@@ -1261,10 +1258,7 @@
   ],
   "media_id": "18149178196721056",
   "slot": "2026-12-13 20:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-14T07:02:18.944331-03:00",
@@ -1333,7 +1327,7 @@
   "permalink": "https://www.instagram.com/reel/Dg7yXM2R_r-/",
   "do_plano": "2026-12-14 12:30",
   "metricas": {
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 0
   }
  },
@@ -1385,7 +1379,11 @@
   ],
   "media_id": "18153344293490812",
   "permalink": "https://www.instagram.com/reel/Dg8YLDFBhj2/",
-  "do_plano": "2026-12-14 18:00"
+  "do_plano": "2026-12-14 18:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-14T18:05:42.937885-03:00",
@@ -1396,7 +1394,11 @@
   "midias": [
    "terracota-cobogo.jpg"
   ],
-  "media_id": "18118934053841364"
+  "media_id": "18118934053841364",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-14T20:02:16.374186-03:00",
@@ -1408,6 +1410,10 @@
    "cartao"
   ],
   "media_id": "18138539974679952",
-  "slot": "2026-12-14 20:00"
+  "slot": "2026-12-14 20:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  }
 ]
