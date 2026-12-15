@@ -1271,10 +1271,7 @@
   ],
   "media_id": "18106900397383770",
   "slot": "2026-12-14 07:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-14T09:02:34.349811-03:00",
@@ -1287,10 +1284,7 @@
   ],
   "media_id": "18364003069175463",
   "slot": "2026-12-14 09:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-14T11:02:46.739872-03:00",
@@ -1303,10 +1297,7 @@
   ],
   "media_id": "18122802244799809",
   "slot": "2026-12-14 11:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-14T12:35:05.889461-03:00",
@@ -1426,7 +1417,11 @@
    "tabua-de-mares"
   ],
   "media_id": "18131411737903182",
-  "slot": "2026-12-15 07:00"
+  "slot": "2026-12-15 07:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-15T09:02:20.610902-03:00",
@@ -1438,7 +1433,11 @@
    "frida-deck.jpg"
   ],
   "media_id": "18020303423994444",
-  "slot": "2026-12-15 09:00"
+  "slot": "2026-12-15 09:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-15T11:02:30.160713-03:00",
@@ -1450,6 +1449,40 @@
    "cartao"
   ],
   "media_id": "17882911455568232",
-  "slot": "2026-12-15 11:00"
+  "slot": "2026-12-15 11:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
+ },
+ {
+  "data": "2026-12-15T12:34:59.494769-03:00",
+  "tipo": "post",
+  "formato": "reels",
+  "pilar": "Viver Pipa",
+  "gancho": "Os vizinhos *selvagens* de Pipa",
+  "legenda": "Em Pipa, a natureza mora do lado 🐒\n\nTem iguana escondida entre as folhas, sagui pulando nos galhos da mata e garça pescando nas pedras da praia. Na areia, corre o caranguejo maria-farinha. E tem tartaruga marinha também: a Praia das Minas, mais deserta e cercada de falésias, é conhecida pela desova ",
+  "midias": [
+   "iguana-pipa-commons.jpg",
+   "saguis-mata-estrela-commons.jpg",
+   "garca-praia-da-pipa-commons.jpg",
+   "maria-farinha-baia-golfinhos-commons.jpg",
+   "tartaruga-praia-do-madeiro-commons.jpg",
+   "golfinhos-entardecer-falesia-commons.jpg"
+  ],
+  "media_id": "18019396535972495",
+  "permalink": "https://www.instagram.com/reel/Dg-XINGBcdW/",
+  "do_plano": "2026-12-15 12:30"
+ },
+ {
+  "data": "2026-12-15T12:35:18.487985-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story",
+  "gancho": "Post novo no *feed*: vem ver",
+  "midias": [
+   "iguana-pipa-commons.jpg"
+  ],
+  "media_id": "18586601536072017"
  }
 ]
