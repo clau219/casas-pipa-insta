@@ -1517,5 +1517,17 @@
    "azul-fachada.jpg"
   ],
   "media_id": "17898343050685563"
+ },
+ {
+  "data": "2026-12-15T20:02:47.036459-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: detalhe-da-casa",
+  "gancho": "Da suíte direto para o *deck*, de frente para a mata",
+  "midias": [
+   "terracota-suite-deck.jpg"
+  ],
+  "media_id": "18055048022818864",
+  "slot": "2026-12-15 20:00"
  }
 ]
