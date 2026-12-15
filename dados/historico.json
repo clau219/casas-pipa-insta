@@ -1332,10 +1332,7 @@
    "vista-de-drone-falesia-vermelha-com-mata-pexels-37641648.jpg"
   ],
   "media_id": "18156982213471972",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-14T15:33:12.592512-03:00",
@@ -1348,10 +1345,7 @@
   ],
   "media_id": "17936158878426231",
   "slot": "2026-12-14 15:30",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-14T18:05:35.015053-03:00",
@@ -1472,7 +1466,11 @@
   ],
   "media_id": "18019396535972495",
   "permalink": "https://www.instagram.com/reel/Dg-XINGBcdW/",
-  "do_plano": "2026-12-15 12:30"
+  "do_plano": "2026-12-15 12:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-15T12:35:18.487985-03:00",
@@ -1483,6 +1481,41 @@
   "midias": [
    "iguana-pipa-commons.jpg"
   ],
-  "media_id": "18586601536072017"
+  "media_id": "18586601536072017",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
+ },
+ {
+  "data": "2026-12-15T18:04:11.417181-03:00",
+  "tipo": "post",
+  "formato": "reels",
+  "pilar": "Cabe a sua turma",
+  "gancho": "Seis amigos, três suítes, uma *piscina*",
+  "legenda": "Antes da correria do Natal, que tal três dias de pé descalço em Pipa? 🌿\n\nA Casa Azul ainda está livre de 18 a 21/12 (3 noites), com diárias a partir de R$ 900.\n\nCabem até 6 pessoas em 3 suítes, cada uma com banheiro privativo e ar-condicionado. É perfeita para casais viajando juntos ou para a famíli",
+  "midias": [
+   "azul-fachada.jpg",
+   "azul-entrada.jpg",
+   "azul-jardim.jpg",
+   "azul-sala-estar.jpg",
+   "azul-cozinha.jpg",
+   "azul-suite-2.jpg",
+   "azul-piscina-jardim.jpg"
+  ],
+  "media_id": "18154177804573875",
+  "permalink": "https://www.instagram.com/reel/Dg-8zTbhGw8/",
+  "do_plano": "2026-12-15 18:00"
+ },
+ {
+  "data": "2026-12-15T18:04:30.425497-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story",
+  "gancho": "Post novo no *feed*: vem ver",
+  "midias": [
+   "azul-fachada.jpg"
+  ],
+  "media_id": "17898343050685563"
  }
 ]
