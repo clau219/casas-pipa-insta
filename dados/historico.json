@@ -1380,10 +1380,7 @@
    "terracota-cobogo.jpg"
   ],
   "media_id": "18118934053841364",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-14T20:02:16.374186-03:00",
@@ -1396,10 +1393,7 @@
   ],
   "media_id": "18138539974679952",
   "slot": "2026-12-14 20:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-15T07:02:52.144946-03:00",
@@ -1412,10 +1406,7 @@
   ],
   "media_id": "18131411737903182",
   "slot": "2026-12-15 07:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-15T09:02:20.610902-03:00",
@@ -1428,10 +1419,7 @@
   ],
   "media_id": "18020303423994444",
   "slot": "2026-12-15 09:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-15T11:02:30.160713-03:00",
@@ -1444,10 +1432,7 @@
   ],
   "media_id": "17882911455568232",
   "slot": "2026-12-15 11:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-15T12:34:59.494769-03:00",
@@ -1505,7 +1490,11 @@
   ],
   "media_id": "18154177804573875",
   "permalink": "https://www.instagram.com/reel/Dg-8zTbhGw8/",
-  "do_plano": "2026-12-15 18:00"
+  "do_plano": "2026-12-15 18:00",
+  "metricas": {
+   "curtidas": 2,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-15T18:04:30.425497-03:00",
@@ -1516,7 +1505,11 @@
   "midias": [
    "azul-fachada.jpg"
   ],
-  "media_id": "17898343050685563"
+  "media_id": "17898343050685563",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-15T20:02:47.036459-03:00",
@@ -1528,7 +1521,11 @@
    "terracota-suite-deck.jpg"
   ],
   "media_id": "18055048022818864",
-  "slot": "2026-12-15 20:00"
+  "slot": "2026-12-15 20:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-16T07:03:14.393855-03:00",
@@ -1540,7 +1537,11 @@
    "tabua-de-mares"
   ],
   "media_id": "18082944086754138",
-  "slot": "2026-12-16 07:00"
+  "slot": "2026-12-16 07:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-16T09:02:16.424114-03:00",
@@ -1552,7 +1553,11 @@
    "azul-varanda.jpg"
   ],
   "media_id": "18235831864331271",
-  "slot": "2026-12-16 09:00"
+  "slot": "2026-12-16 09:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-16T11:03:05.102098-03:00",
@@ -1564,6 +1569,40 @@
    "cartao"
   ],
   "media_id": "17967340074252111",
-  "slot": "2026-12-16 11:00"
+  "slot": "2026-12-16 11:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
+ },
+ {
+  "data": "2026-12-16T12:35:25.656649-03:00",
+  "tipo": "post",
+  "formato": "reels",
+  "pilar": "Viver Pipa",
+  "gancho": "As falésias *coloridas* de Pipa",
+  "legenda": "Branco, vermelho, laranja: as falésias de Pipa mudam de tom ao longo do litoral 🧡\n\nPipa é um distrito de Tibau do Sul, no litoral sul do Rio Grande do Norte, a cerca de 85 km de Natal. Boa parte da beleza daqui está nesses paredões de terra que descem até o mar.\n\nDica de anfitrião: suba o Chapadão, ",
+  "midias": [
+   "praia-falesias-coloridas-commons.jpg",
+   "chapadao-degraus-mar-turquesa-commons.jpg",
+   "video-de-drone-mar-azul-com-ondas-batend-pexels-20613565.mp4",
+   "chapadao-terra-laranja-commons.jpg",
+   "vista-de-drone-falesia-vermelha-com-mata-pexels-37641648.jpg",
+   "golfinhos-entardecer-falesia-commons.jpg"
+  ],
+  "media_id": "18076430984685430",
+  "permalink": "https://www.instagram.com/reel/DhA7-9sBCNz/",
+  "do_plano": "2026-12-16 12:30"
+ },
+ {
+  "data": "2026-12-16T12:35:32.843746-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story",
+  "gancho": "Post novo no *feed*: vem ver",
+  "midias": [
+   "praia-falesias-coloridas-commons.jpg"
+  ],
+  "media_id": "18033558623870507"
  }
 ]
