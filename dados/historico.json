@@ -1654,5 +1654,17 @@
    "terracota-deck-pergolado.jpg"
   ],
   "media_id": "17948836149380801"
+ },
+ {
+  "data": "2026-12-16T20:03:10.270864-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: detalhe-da-casa",
+  "gancho": "Cozinha completa e *bancada* amarela para o jantar da turma",
+  "midias": [
+   "frida-cozinha.jpg"
+  ],
+  "media_id": "18127552864938846",
+  "slot": "2026-12-16 20:00"
  }
 ]
