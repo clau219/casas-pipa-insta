@@ -1467,10 +1467,7 @@
    "iguana-pipa-commons.jpg"
   ],
   "media_id": "18586601536072017",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-15T18:04:11.417181-03:00",
@@ -1592,7 +1589,11 @@
   ],
   "media_id": "18076430984685430",
   "permalink": "https://www.instagram.com/reel/DhA7-9sBCNz/",
-  "do_plano": "2026-12-16 12:30"
+  "do_plano": "2026-12-16 12:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-16T12:35:32.843746-03:00",
@@ -1603,7 +1604,11 @@
   "midias": [
    "praia-falesias-coloridas-commons.jpg"
   ],
-  "media_id": "18033558623870507"
+  "media_id": "18033558623870507",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-16T15:32:37.732240-03:00",
@@ -1615,6 +1620,39 @@
    "cartao"
   ],
   "media_id": "18114399770225715",
-  "slot": "2026-12-16 15:30"
+  "slot": "2026-12-16 15:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
+ },
+ {
+  "data": "2026-12-16T18:04:41.412762-03:00",
+  "tipo": "post",
+  "formato": "reels",
+  "pilar": "Detalhe que encanta",
+  "gancho": "Acordar com a *mata* na porta",
+  "legenda": "Tem casa em Pipa que acorda com a mata na porta. 🌿\n\nNa Casa Terracota, algumas suítes abrem direto para um deck de madeira novo, com pergolado e cadeiras, de frente para a mata atlântica do Condomínio Pipa Natureza. É sair da suíte e o café já tem vista.\n\nDo deck, o dia segue para a varanda gourmet ",
+  "midias": [
+   "terracota-deck-pergolado.jpg",
+   "terracota-varanda-gourmet.jpg",
+   "terracota-sala-cozinha.jpg",
+   "terracota-suite-deck-2.jpg",
+   "terracota-jardim.jpg"
+  ],
+  "media_id": "18148683196615794",
+  "permalink": "https://www.instagram.com/reel/DhBhqPAqeyM/",
+  "do_plano": "2026-12-16 18:00"
+ },
+ {
+  "data": "2026-12-16T18:04:59.307847-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story",
+  "gancho": "Post novo no *feed*: vem ver",
+  "midias": [
+   "terracota-deck-pergolado.jpg"
+  ],
+  "media_id": "17948836149380801"
  }
 ]
