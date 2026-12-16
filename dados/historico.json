@@ -1541,5 +1541,17 @@
   ],
   "media_id": "18082944086754138",
   "slot": "2026-12-16 07:00"
+ },
+ {
+  "data": "2026-12-16T09:02:16.424114-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: disponibilidade",
+  "gancho": "Livre 04 a 14/01, a partir de R$ 1.000. Chama no *WhatsApp*",
+  "midias": [
+   "azul-varanda.jpg"
+  ],
+  "media_id": "18235831864331271",
+  "slot": "2026-12-16 09:00"
  }
 ]
