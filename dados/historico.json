@@ -1790,5 +1790,17 @@
    "praia-do-amor-do-alto-2-commons.jpg"
   ],
   "media_id": "18118266284333540"
+ },
+ {
+  "data": "2026-12-17T20:03:43.121028-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: pergunta",
+  "gancho": "Se você pudesse acordar em Pipa amanhã, quem viria com você? Responde aqui no *story*",
+  "midias": [
+   "cartao"
+  ],
+  "media_id": "18083993060466182",
+  "slot": "2026-12-17 20:00"
  }
 ]
