@@ -1678,5 +1678,17 @@
   ],
   "media_id": "17971194471234936",
   "slot": "2026-12-17 07:00"
+ },
+ {
+  "data": "2026-12-17T09:02:20.242655-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: bom-dia",
+  "gancho": "Bom dia de Pipa: café, *piscina* e jardim logo cedo",
+  "midias": [
+   "azul-piscina-jardim.jpg"
+  ],
+  "media_id": "18152280931501378",
+  "slot": "2026-12-17 09:00"
  }
 ]
