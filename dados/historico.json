@@ -1503,10 +1503,7 @@
    "azul-fachada.jpg"
   ],
   "media_id": "17898343050685563",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-15T20:02:47.036459-03:00",
@@ -1519,10 +1516,7 @@
   ],
   "media_id": "18055048022818864",
   "slot": "2026-12-15 20:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-16T07:03:14.393855-03:00",
@@ -1535,10 +1529,7 @@
   ],
   "media_id": "18082944086754138",
   "slot": "2026-12-16 07:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-16T09:02:16.424114-03:00",
@@ -1551,10 +1542,7 @@
   ],
   "media_id": "18235831864331271",
   "slot": "2026-12-16 09:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-16T11:03:05.102098-03:00",
@@ -1567,10 +1555,7 @@
   ],
   "media_id": "17967340074252111",
   "slot": "2026-12-16 11:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-16T12:35:25.656649-03:00",
@@ -1591,7 +1576,7 @@
   "permalink": "https://www.instagram.com/reel/DhA7-9sBCNz/",
   "do_plano": "2026-12-16 12:30",
   "metricas": {
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 0
   }
  },
@@ -1642,7 +1627,11 @@
   ],
   "media_id": "18148683196615794",
   "permalink": "https://www.instagram.com/reel/DhBhqPAqeyM/",
-  "do_plano": "2026-12-16 18:00"
+  "do_plano": "2026-12-16 18:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-16T18:04:59.307847-03:00",
@@ -1653,7 +1642,11 @@
   "midias": [
    "terracota-deck-pergolado.jpg"
   ],
-  "media_id": "17948836149380801"
+  "media_id": "17948836149380801",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-16T20:03:10.270864-03:00",
@@ -1665,7 +1658,11 @@
    "frida-cozinha.jpg"
   ],
   "media_id": "18127552864938846",
-  "slot": "2026-12-16 20:00"
+  "slot": "2026-12-16 20:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-17T07:02:30.831972-03:00",
@@ -1677,7 +1674,11 @@
    "tabua-de-mares"
   ],
   "media_id": "17971194471234936",
-  "slot": "2026-12-17 07:00"
+  "slot": "2026-12-17 07:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-17T09:02:20.242655-03:00",
@@ -1689,7 +1690,11 @@
    "azul-piscina-jardim.jpg"
   ],
   "media_id": "18152280931501378",
-  "slot": "2026-12-17 09:00"
+  "slot": "2026-12-17 09:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-17T11:03:38.689606-03:00",
@@ -1701,6 +1706,39 @@
    "terracota-varanda-gourmet.jpg"
   ],
   "media_id": "18132206618473549",
-  "slot": "2026-12-17 11:00"
+  "slot": "2026-12-17 11:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
+ },
+ {
+  "data": "2026-12-17T12:35:15.513503-03:00",
+  "tipo": "post",
+  "formato": "reels",
+  "pilar": "Viver Pipa",
+  "gancho": "Uma baía de *golfinhos* em Pipa",
+  "legenda": "A Baía dos Golfinhos é uma enseada de Pipa cercada de falésias, famosa pelos golfinhos que costumam aparecer perto da areia 🐬\n\nO segredo é a maré: pela areia, só dá para chegar na maré baixa. A passagem sai da Praia do Centro, a praia da vila de Pipa. Antes de ir, confira a tábua das marés (todo dia",
+  "midias": [
+   "baia-golfinhos-falesia-commons.jpg",
+   "golfinhos-reflexo-falesias-commons.jpg",
+   "falesias-ondas-e-praia-longa-no-litoral-pexels-30912166.jpg",
+   "baia-golfinhos-aerea-commons.jpg",
+   "golfinhos-entardecer-falesia-commons.jpg"
+  ],
+  "media_id": "18118596650173897",
+  "permalink": "https://www.instagram.com/reel/DhDgwFChCHE/",
+  "do_plano": "2026-12-17 12:30"
+ },
+ {
+  "data": "2026-12-17T12:35:22.878318-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story",
+  "gancho": "Post novo no *feed*: vem ver",
+  "midias": [
+   "baia-golfinhos-falesia-commons.jpg"
+  ],
+  "media_id": "17874138111659858"
  }
 ]
