@@ -1590,10 +1590,7 @@
    "praia-falesias-coloridas-commons.jpg"
   ],
   "media_id": "18033558623870507",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-16T15:32:37.732240-03:00",
@@ -1606,10 +1603,7 @@
   ],
   "media_id": "18114399770225715",
   "slot": "2026-12-16 15:30",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-16T18:04:41.412762-03:00",
@@ -1728,7 +1722,11 @@
   ],
   "media_id": "18118596650173897",
   "permalink": "https://www.instagram.com/reel/DhDgwFChCHE/",
-  "do_plano": "2026-12-17 12:30"
+  "do_plano": "2026-12-17 12:30",
+  "metricas": {
+   "curtidas": 3,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-17T12:35:22.878318-03:00",
@@ -1739,7 +1737,11 @@
   "midias": [
    "baia-golfinhos-falesia-commons.jpg"
   ],
-  "media_id": "17874138111659858"
+  "media_id": "17874138111659858",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-17T15:33:38.806896-03:00",
@@ -1751,6 +1753,42 @@
    "cartao"
   ],
   "media_id": "18120406688136697",
-  "slot": "2026-12-17 15:30"
+  "slot": "2026-12-17 15:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
+ },
+ {
+  "data": "2026-12-17T18:08:51.258988-03:00",
+  "tipo": "post",
+  "formato": "reels",
+  "pilar": "Viver Pipa",
+  "gancho": "A praia que vira *coração* do alto",
+  "legenda": "Lá de cima, a Praia do Amor desenha um coração. ❤️\n\nEla fica em Pipa, distrito de Tibau do Sul, no litoral sul do Rio Grande do Norte, a cerca de 85 km de Natal. É uma praia de falésias altas e ondas boas para surf.\n\nO melhor jeito de ver o coração é do Chapadão, o mirante no alto das falésias, com ",
+  "midias": [
+   "praia-do-amor-do-alto-2-commons.jpg",
+   "chapadao-praia-do-amor-aereo-commons.jpg",
+   "video-de-drone-praia-de-pipa-em-curva-co-pexels-20613564.mp4",
+   "praia-do-amor-do-alto-1-commons.jpg",
+   "video-de-drone-falesias-vermelhas-em-cur-pexels-28892004-t17.mp4",
+   "praia-de-pipa-vista-do-alto-da-falesia-m-pexels-27237395.jpg",
+   "chapadao-topo-commons.jpg",
+   "vista-de-drone-falesia-vermelha-com-mata-pexels-37641648.jpg"
+  ],
+  "media_id": "18175270648474123",
+  "permalink": "https://www.instagram.com/reel/DhEG7e8qQHU/",
+  "do_plano": "2026-12-17 18:00"
+ },
+ {
+  "data": "2026-12-17T18:08:59.560315-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story",
+  "gancho": "Post novo no *feed*: vem ver",
+  "midias": [
+   "praia-do-amor-do-alto-2-commons.jpg"
+  ],
+  "media_id": "18118266284333540"
  }
 ]
