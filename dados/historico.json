@@ -1814,5 +1814,17 @@
   ],
   "media_id": "18353195740255075",
   "slot": "2026-12-18 07:00"
+ },
+ {
+  "data": "2026-12-18T11:03:33.411322-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: detalhe-da-casa",
+  "gancho": "Deck novo, pergolado e a *mata* de frente para a suíte",
+  "midias": [
+   "terracota-deck-mata.jpg"
+  ],
+  "media_id": "18141711562640161",
+  "slot": "2026-12-18 11:00"
  }
 ]
