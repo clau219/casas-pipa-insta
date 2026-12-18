@@ -1637,10 +1637,7 @@
    "terracota-deck-pergolado.jpg"
   ],
   "media_id": "17948836149380801",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-16T20:03:10.270864-03:00",
@@ -1653,10 +1650,7 @@
   ],
   "media_id": "18127552864938846",
   "slot": "2026-12-16 20:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-17T07:02:30.831972-03:00",
@@ -1669,10 +1663,7 @@
   ],
   "media_id": "17971194471234936",
   "slot": "2026-12-17 07:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-17T09:02:20.242655-03:00",
@@ -1685,10 +1676,7 @@
   ],
   "media_id": "18152280931501378",
   "slot": "2026-12-17 09:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-17T11:03:38.689606-03:00",
@@ -1701,10 +1689,7 @@
   ],
   "media_id": "18132206618473549",
   "slot": "2026-12-17 11:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-17T12:35:15.513503-03:00",
@@ -1778,7 +1763,11 @@
   ],
   "media_id": "18175270648474123",
   "permalink": "https://www.instagram.com/reel/DhEG7e8qQHU/",
-  "do_plano": "2026-12-17 18:00"
+  "do_plano": "2026-12-17 18:00",
+  "metricas": {
+   "curtidas": 1,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-17T18:08:59.560315-03:00",
@@ -1789,7 +1778,11 @@
   "midias": [
    "praia-do-amor-do-alto-2-commons.jpg"
   ],
-  "media_id": "18118266284333540"
+  "media_id": "18118266284333540",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-17T20:03:43.121028-03:00",
@@ -1801,7 +1794,11 @@
    "cartao"
   ],
   "media_id": "18083993060466182",
-  "slot": "2026-12-17 20:00"
+  "slot": "2026-12-17 20:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-18T07:03:10.436654-03:00",
@@ -1813,7 +1810,11 @@
    "tabua-de-mares"
   ],
   "media_id": "18353195740255075",
-  "slot": "2026-12-18 07:00"
+  "slot": "2026-12-18 07:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-18T11:03:33.411322-03:00",
@@ -1825,6 +1826,39 @@
    "terracota-deck-mata.jpg"
   ],
   "media_id": "18141711562640161",
-  "slot": "2026-12-18 11:00"
+  "slot": "2026-12-18 11:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
+ },
+ {
+  "data": "2026-12-18T12:34:44.407045-03:00",
+  "tipo": "post",
+  "formato": "reels",
+  "pilar": "Viver Pipa",
+  "gancho": "Surf em Pipa, visto de *cima*",
+  "legenda": "Em Pipa tem mar para quem já surfa e para quem quer ficar de pé na prancha pela primeira vez 🏄\n\n— Praia do Amor: falésias altas e ondas boas para surf.\n— Praia do Madeiro: mar mais calmo, boa para aprender surf e para banho. Lá é comum ver golfinhos. Das nossas casas, no Condomínio Pipa Natureza, um",
+  "midias": [
+   "video-de-drone-surfistas-de-longboard-na-youtube-fLsmRKQZO04-t1515.mp4",
+   "video-de-drone-surfistas-pegando-onda-pe-youtube-fLsmRKQZO04-t895.mp4",
+   "video-de-drone-falesia-vermelha-e-surfis-youtube-fLsmRKQZO04-t1690.mp4",
+   "video-de-drone-ondas-e-surfistas-com-as-youtube-fLsmRKQZO04-t1800.mp4",
+   "video-de-drone-mar-azul-com-ondas-batend-pexels-20613565.mp4"
+  ],
+  "media_id": "18055062572818414",
+  "permalink": "https://www.instagram.com/reel/DhGFfJJB34m/",
+  "do_plano": "2026-12-18 12:30"
+ },
+ {
+  "data": "2026-12-18T12:35:24.583990-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story",
+  "gancho": "Post novo no *feed*: vem ver",
+  "midias": [
+   "video-de-drone-surfistas-de-longboard-na-youtube-fLsmRKQZO04-t1515.mp4"
+  ],
+  "media_id": "18114710480194086"
  }
 ]
