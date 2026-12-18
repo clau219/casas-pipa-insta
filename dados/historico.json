@@ -1723,10 +1723,7 @@
    "baia-golfinhos-falesia-commons.jpg"
   ],
   "media_id": "17874138111659858",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-17T15:33:38.806896-03:00",
@@ -1739,10 +1736,7 @@
   ],
   "media_id": "18120406688136697",
   "slot": "2026-12-17 15:30",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-17T18:08:51.258988-03:00",
@@ -1765,7 +1759,7 @@
   "permalink": "https://www.instagram.com/reel/DhEG7e8qQHU/",
   "do_plano": "2026-12-17 18:00",
   "metricas": {
-   "curtidas": 1,
+   "curtidas": 2,
    "comentarios": 0
   }
  },
@@ -1848,7 +1842,11 @@
   ],
   "media_id": "18055062572818414",
   "permalink": "https://www.instagram.com/reel/DhGFfJJB34m/",
-  "do_plano": "2026-12-18 12:30"
+  "do_plano": "2026-12-18 12:30",
+  "metricas": {
+   "curtidas": 2,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-18T12:35:24.583990-03:00",
@@ -1859,7 +1857,11 @@
   "midias": [
    "video-de-drone-surfistas-de-longboard-na-youtube-fLsmRKQZO04-t1515.mp4"
   ],
-  "media_id": "18114710480194086"
+  "media_id": "18114710480194086",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-18T15:32:33.891667-03:00",
@@ -1871,6 +1873,39 @@
    "cartao"
   ],
   "media_id": "18118553552150182",
-  "slot": "2026-12-18 15:30"
+  "slot": "2026-12-18 15:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
+ },
+ {
+  "data": "2026-12-18T18:09:32.956389-03:00",
+  "tipo": "post",
+  "formato": "reels",
+  "pilar": "Prova prática",
+  "gancho": "Uma casa para *8* em Pipa",
+  "legenda": "Uma casa para 8 em Pipa, e quem dorme onde 👇\n\nSuíte 1: cama king. Fica com quem organizou a viagem (justo, né?).\nSuíte 2: cama queen + 1 de solteiro. Boa para casal com filho ou para três amigos.\nSuíte 3: 3 camas de solteiro. A suíte da turma.\n\nAs três suítes têm banheiro privativo e ar-condicionado",
+  "midias": [
+   "frida-fachada.jpg",
+   "frida-sala.jpg",
+   "frida-quarto-solteiro.jpg",
+   "frida-sala-jantar.jpg",
+   "frida-area-externa.jpg"
+  ],
+  "media_id": "17885036844635664",
+  "permalink": "https://www.instagram.com/reel/DhGrzBFoj3v/",
+  "do_plano": "2026-12-18 18:00"
+ },
+ {
+  "data": "2026-12-18T18:09:51.177820-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story",
+  "gancho": "Post novo no *feed*: vem ver",
+  "midias": [
+   "frida-fachada.jpg"
+  ],
+  "media_id": "18083745155746190"
  }
 ]
