@@ -1,74 +1,161 @@
 {
- "data": "2026-12-18",
+ "data": "2026-12-19",
  "posts": {
-  "12:30": {
-   "pilar": "Viver Pipa",
-   "porque": "O surf não apareceu nos últimos 14 dias e rende vídeos inéditos que dão vontade de enviar. É um tema leve para o meio-dia e não se confunde com o tour de quartos da Frida às 18h.",
+  "18:00": {
+   "pilar": "POV / sonho",
+   "porque": "A Casa Azul tem a maior janela livre de janeiro (04 a 14/01), e um POV de sábado sem pressa faz quem planeja as férias se imaginar lá agora, a 3 semanas da data.",
    "post": {
     "formato": "reels",
-    "gancho": "Surf em Pipa, visto de *cima*",
+    "gancho": "POV: um sábado na *Casa Azul*",
     "cenas": [
      {
-      "midia": "video-de-drone-surfistas-de-longboard-na-youtube-fLsmRKQZO04-t1515.mp4",
-      "texto": "",
-      "segundos": 3.0
-     },
-     {
-      "midia": "video-de-drone-surfistas-pegando-onda-pe-youtube-fLsmRKQZO04-t895.mp4",
-      "texto": "",
-      "segundos": 2.0
-     },
-     {
-      "midia": "video-de-drone-falesia-vermelha-e-surfis-youtube-fLsmRKQZO04-t1690.mp4",
+      "midia": "azul-fachada.jpg",
       "texto": "",
       "segundos": 2.5
      },
      {
-      "midia": "video-de-drone-ondas-e-surfistas-com-as-youtube-fLsmRKQZO04-t1800.mp4",
+      "midia": "azul-piscina-jardim.jpg",
+      "texto": "",
+      "segundos": 2.5
+     },
+     {
+      "midia": "azul-varanda.jpg",
+      "texto": "",
+      "segundos": 2.5
+     },
+     {
+      "midia": "azul-sala-estar.jpg",
       "texto": "",
       "segundos": 2.0
      },
      {
-      "midia": "video-de-drone-mar-azul-com-ondas-batend-pexels-20613565.mp4",
+      "midia": "azul-suite-2.jpg",
       "texto": "",
-      "segundos": 2.5
+      "segundos": 2.0
+     },
+     {
+      "midia": "azul-jardim.jpg",
+      "texto": "",
+      "segundos": 2.0
      }
     ],
-    "legenda": "Em Pipa tem mar para quem já surfa e para quem quer ficar de pé na prancha pela primeira vez 🏄\n\n— Praia do Amor: falésias altas e ondas boas para surf.\n— Praia do Madeiro: mar mais calmo, boa para aprender surf e para banho. Lá é comum ver golfinhos. Das nossas casas, no Condomínio Pipa Natureza, uma trilha de cerca de 20 minutos leva até ela.\n\nDepois do mar, você volta para uma das nossas três casas com piscina. Janeiro ainda tem datas livres: chama no WhatsApp (84) 99111-8864.\n\nSalva para a sua próxima viagem e manda para aquele amigo que vive dizendo que vai aprender a surfar 🌊",
+    "legenda": "Sábado em Pipa sem pressa: chegar pelo jardim, cair na piscina privativa e esticar o almoço na mesa da varanda, com a churrasqueira do lado e cerveja gelada na cervejeira. ☀️\n\nDepois, a sala com vista para a piscina e a suíte com ar-condicionado para o cochilo da tarde. Quem quiser praia faz a trilha de cerca de 20 minutos até a Praia do Madeiro, a praia de mar calmo onde é comum ver golfinhos.\n\nA Casa Azul fica no Condomínio Pipa Natureza e recebe até 6 pessoas em 3 suítes, cada uma com seu banheiro. O Réveillon já esgotou, mas janeiro ainda tem espaço: livre de 04 a 14/01, com diárias a partir de R$ 1.000 (mínimo 2 noites, sem taxa de limpeza na reserva direta). Disponibilidade muda rápido, então chama no WhatsApp (84) 99111-8864 🌴\n\nCom quem você passaria esse sábado?",
+    "hashtags": [
+     "#pipa",
+     "#praiadapipa",
+     "#casadetemporada",
+     "#casacompiscina",
+     "#feriasemfamilia",
+     "#riograndedonorte",
+     "#tibaudosul"
+    ]
+   },
+   "story": {
+    "midia": "azul-fachada.jpg",
+    "texto": "Post novo no *feed*: vem ver"
+   },
+   "ata": [
+    "Estrategista: pauta do dia — POV de um sábado na Casa Azul: churrasqueira, cervejeira, mesa na varanda e piscina privativa cercada de jardim. Livre de 04 a 14/01, diárias a partir de R$ 1.000.",
+    "Redator: reels · \"POV: churrasco de sábado em *Pipa*\"",
+    "Revisor (rodada 1): REPROVOU — Gancho/cenas vs. imagens: o gancho 'POV: churrasco de sábado em *Pipa*' promete churrasco, mas nenhuma das 7 fotos mostra churrasqueira, carvão ou comida. O catálogo tem piscina, entrada, varanda com mesa, cozinha, sala de jantar, sala de estar e suíte. O tema do vídeo não combina com as imagens. Duas saídas: (a) trocar uma cena por uma foto da churrasqueira da Casa Azul, se existir no catálogo; ou (b) mudar o gancho para algo que as fotos mostram, ex.: 'POV: sábado inteiro na *piscina*' ou 'POV: almoço na varanda em *Pipa*'. Se mantiver a legenda focada em churrasco e cervejeira, precisa de imagem que sustente isso. | Legenda, 2º parágrafo: 'rede de sofá na sala' não existe nos DADOS. A Casa Azul não tem rede listada e a expressão é confusa (rede? sofá?). Troque por algo dos dados, ex.: 'mergulho, TV na sala ou a trilha de cerca de 20 minutos até a Praia do Madeiro'.",
+    "Redator reescreveu: \"POV: um sábado na *Casa Azul*\"",
+    "Revisor (rodada 2): aprovou — obs.: Story: 'Post novo no *feed*: vem ver' é genérico e não aproveita a foto da piscina. Sugestão: 'Um sábado inteiro nessa *piscina*' ou 'Janeiro ainda tem sábado livre aqui', ligando o texto à imagem e ao tema do Reels. | Legenda: trocar 'livre de 04 a 14/01' por 'ainda livre de 04 a 14/01', como pede o calendário, que prefere 'ainda livre' a prometer. | Legenda: está longa para um POV. Dá para cortar a frase 'Disponibilidade muda rápido, então' e manter só 'chama no WhatsApp (84) 99111-8864'. | Ordem das cenas: o POV conta 'acordar → café → almoço → tarde', mas a sequência vai de piscina a suíte, banheiro, cozinha, varanda, sala e sala de jantar. Para a narrativa fluir, coloque a sala de jantar logo depois da cozinha e feche na varanda ou na sala com vista para a piscina. | Pergunta final: os aprendizados mostram 0 comentários em perguntas abertas. Vale testar uma pergunta mais fácil de responder, como 'Piscina ou trilha até o Madeiro: qual vem primeiro?'.",
+    "Diretor de arte (rodada 2): pediu ajustes, nota 5/10 — cena 6 (azul-sala-estar.jpg): quase idêntica à cena 5 (azul-varanda.jpg), mesma varanda, mesmo ângulo, só um pouco deslocada. Trocar a cena 6 por azul-piscina-jardim.jpg ou azul-fachada.jpg para variar a sequência. | capa/cena 1 (azul-piscina.jpg): foto noturna, com a água esverdeada e fria e o primeiro plano escuro, não é a imagem mais forte do tema e não combina com 'um sábado' (ideia de dia de sol). Trocar a capa por azul-fachada.jpg e manter a piscina como cena 2, ou outra cena diurna. | story: foto repetida da capa do Reels (azul-piscina.jpg), e o cartão cobre a piscina, a parte mais bonita da foto. Trocar a foto do story por azul-fachada.jpg ou azul-piscina-jardim.jpg para o story não ser cópia da capa. | cena 3 (azul-banheiro.jpg): banheiro laranja forte quebra a paleta azul do tema e fica fraco como terceira cena. Mover para o final da sequência ou cortar; colocar azul-varanda.jpg depois da piscina para dar ritmo. | ritmo/lógica: sequência vai de piscina para quarto, banheiro e cozinha sem fio condutor. Sugestão de ordem: fachada, piscina, varanda, sala-estar ou sala-jantar, cozinha, suíte, banheiro (se mantiver).",
+    "Redator reescreveu: \"POV: um sábado na *Casa Azul*\"",
+    "Revisor (rodada 3): aprovou — obs.: Legenda: churrasqueira e cervejeira estão nos dados, mas não aparecem em nenhuma das 6 fotos. Também não há base para dizer que a churrasqueira fica 'do lado' da mesa. Sugestão: 'esticar o almoço na mesa da varanda, com cerveja gelada' e citar a churrasqueira só como comodidade, sem posição. Outra opção é incluir uma foto que mostre esses itens, se houver no catálogo. | Story: 'Post novo no *feed*: vem ver' é genérico e não aproveita a foto. A estratégia prioriza disponibilidade. Sugestões: 'Casa Azul ainda livre de *04 a 14/01*' ou, por ser hoje, a janela de 19 a 21/12 ('Última chance antes do *Natal*: Azul livre 19 a 21/12'). Confirme a data antes com o anfitrião. | Story: usa a mesma foto da capa do Reels (azul-fachada.jpg). Para variar o visual do dia, prefira azul-piscina-jardim.jpg ou azul-varanda.jpg. | Aprendizado 6 do analista: posts de venda engajaram menos que os de Pipa. Considere uma linha de legenda sobre Pipa antes da data, por exemplo os golfinhos do Madeiro mais cedo no texto, para reforçar o lado sonho do POV. | Aprendizado 4: confira se outro POV da Casa Azul ou o tema 'trilha ao Madeiro' saiu nos últimos 14 dias. O Madeiro saiu em 07/12, segundo a pauta.",
+    "Diretor de arte (rodada 3): pediu ajustes, nota 5/10 — cena 1 (azul-fachada.jpg) e story: a mesma foto da capa aparece três vezes (capa, cena 1 e story). Troque o story por azul-piscina-jardim.jpg, que é mais forte e não repete a capa; mantenha a fachada só na capa/cena 1. | cena 5 (azul-cozinha.jpg): foto com reflexo/dupla exposição de vidro, sobreposta e confusa, parece defeito. Trocar por azul-sala-estar.jpg (sala com vista para a piscina). | cena 6 (azul-suite-3.jpg): é uma foto da cozinha, não da suíte, e repete a cozinha da cena 4. Trocar por azul-suite-1.jpg ou azul-suite-2.jpg, ou encerrar em azul-jardim.jpg. | cena 4 (azul-sala-jantar.jpg): foto escura e noturna, destoa das cenas diurnas anteriores e do gancho 'um sábado'. Trocar por azul-sala-estar.jpg e mover a cozinha para depois, se mantida. | ritmo: sequência diurna e ensolarada (fachada, piscina, varanda) cai em interiores escuros e repetidos. Ordem sugerida: fachada, piscina-jardim, varanda, sala-estar, suite-2, jardim. | capa: gancho legível e bem posicionado, sem problema. Foto da fachada tem sombra forte no gramado, mas aceitável.",
+    "Redator reescreveu: \"POV: um sábado na *Casa Azul*\"",
+    "Revisor (rodada 4): aprovou — obs.: Story: 'Post novo no *feed*: vem ver' é genérico e não aproveita a foto da fachada. Coloque a ênfase numa palavra que venda. Sugestões: 'Um sábado sem pressa na Casa *Azul*' ou 'Janeiro ainda tem espaço na Casa *Azul*' (a janela de 04 a 14/01 está livre). | Gancho: 'Casa Azul' não diz nada a quem não conhece as casas, e o selo já mostra o nome. Para dar contexto e alcance, troque por algo como 'POV: um sábado sem pressa em *Pipa*' (6 palavras). | Legenda: 'com a churrasqueira do lado' cita um item que nenhuma cena mostra claramente. Confirme que a churrasqueira aparece em azul-varanda.jpg; se não aparecer, cite-a só na parte de comodidades da legenda, não como parte da cena descrita. | Capa: a 1ª cena é a fachada. Pela regra da capa (o melhor da casa na parte de baixo), azul-piscina-jardim.jpg tende a funcionar melhor como abertura, com a fachada logo depois. | A legenda está longa para um Reels de 13,5 s. Dá para enxugar o 2º parágrafo e deixar a data e o WhatsApp mais perto do início. | Conferir se a Casa Azul ou o formato POV não saíram nos últimos 14 dias, como pede o aprendizado nº 4 do analista.",
+    "Diretor de arte (rodada 4): NÃO aprovou, mas é a última rodada: segue com aviso, nota 5/10 — story: ainda usa a mesma foto da capa (azul-fachada.jpg), que já aparece na capa e na cena 1; a troca pedida na rodada anterior não foi feita. Trocar a mídia do story por azul-piscina-jardim.jpg. Essa foto é forte, vertical e deixa o painel de texto legível. | cena 1: a fachada repete a capa, e isso é aceitável porque a capa é o frame da cena 1. Não repetir a fachada em mais nenhum lugar. | cena 5 (azul-suite-2.jpg): mostra a mesma dupla exposição/reflexo de vidro que reprovei antes, e a imagem parece defeito. Trocar por azul-suite-1.jpg. Se a suíte-1 não funcionar, encerrar em azul-jardim.jpg e cortar a cena. | cena 4 (azul-sala-estar.jpg): foto escura e com sofá preto, mas é aceitável. Posicionar depois da varanda como está e manter. | cena 6 (azul-jardim.jpg): a descrição do catálogo diz jardim gramado, mas a imagem entregue mostra um quarto com cama e quadro. Conferir se o arquivo está correto. Se for quarto, trocar por azul-piscina.jpg para fechar com a piscina, e a suíte não fica repetida."
+   ],
+   "slot": "18:00",
+   "gerado_em": "2026-12-19T07:38:30.543453-03:00",
+   "previas": [
+    "relatorios/previas/2026-12-19/post-1800-01.jpg",
+    "relatorios/previas/2026-12-19/post-1800-02.jpg",
+    "relatorios/previas/2026-12-19/post-1800-03.jpg",
+    "relatorios/previas/2026-12-19/post-1800-04.jpg",
+    "relatorios/previas/2026-12-19/post-1800-05.jpg",
+    "relatorios/previas/2026-12-19/post-1800-06.jpg",
+    "relatorios/previas/2026-12-19/post-1800-07.jpg"
+   ]
+  },
+  "12:30": {
+   "pilar": "Viver Pipa",
+   "porque": "Sábado ao meio-dia pede um Pipa leve e de salvar, e o lado selvagem (bichos e mata atlântica) é tema novo nos últimos 14 dias, sem repetir falésias coloridas, golfinhos, surf, maré ou a Casa Azul das 18h.",
+   "post": {
+    "formato": "reels",
+    "gancho": "O lado *selvagem* de Pipa",
+    "cenas": [
+     {
+      "midia": "iguana-pipa-commons.jpg",
+      "texto": "",
+      "segundos": 2.0
+     },
+     {
+      "midia": "saguis-mata-estrela-commons.jpg",
+      "texto": "",
+      "segundos": 2.5
+     },
+     {
+      "midia": "trilha-praia-do-madeiro-commons.jpg",
+      "texto": "",
+      "segundos": 2.5
+     },
+     {
+      "midia": "madeiro-visto-do-santuario-commons.jpg",
+      "texto": "",
+      "segundos": 2.5
+     },
+     {
+      "midia": "mata-da-pipa-falesia-vertical-commons.jpg",
+      "texto": "",
+      "segundos": 2.5
+     },
+     {
+      "midia": "carcara-por-do-sol-mata-da-pipa-commons.jpg",
+      "texto": "",
+      "segundos": 3.0
+     }
+    ],
+    "legenda": "Pipa não é só praia. Entre a falésia e o mar tem muita mata atlântica, e quem mora ali chegou bem antes da gente. 🦎\n\nNo vídeo: uma iguana verde entre as folhas na Praia da Pipa e saguis nos galhos da Mata Estrela, uma reserva de mata atlântica perto de Pipa.\n\nDepois, uma trilha de madeira descendo entre as árvores para a Praia do Madeiro, e a mesma praia vista do alto, pelos galhos, no Santuário Ecológico de Pipa, uma área de mata preservada com trilhas e mirantes sobre o mar. Para fechar, a vista do alto da falésia no Parque Estadual Mata da Pipa e um carcará no pôr do sol.\n\nDica de anfitrião: as nossas casas ficam no Condomínio Pipa Natureza, no meio da mata. Do fim da rua do bosque, uma trilha de cerca de 20 minutos leva até a Praia do Madeiro, de mar calmo e onde é comum ver golfinhos.\n\nQual desses vizinhos você queria encontrar de perto? Conta aqui nos comentários.\n\nJaneiro ainda tem datas livres nas casas. Chama no WhatsApp (84) 99111-8864 ou salva para a sua próxima viagem 💛",
     "hashtags": [
      "#pipa",
      "#praiadapipa",
      "#pipabrasil",
-     "#pipabeach",
-     "#riograndedonorte",
      "#tibaudosul",
+     "#riograndedonorte",
      "#nordeste"
     ]
    },
    "story": {
-    "midia": "video-de-drone-surfistas-de-longboard-na-youtube-fLsmRKQZO04-t1515.mp4",
+    "midia": "iguana-pipa-commons.jpg",
     "texto": "Post novo no *feed*: vem ver"
    },
    "ata": [
     "Estrategista: post extra do dia; redator decidiu",
-    "Redator: reels · \"Surf em Pipa, visto de *cima*\"",
-    "Revisor (rodada 1): REPROVOU — Legenda, 3º parágrafo: 'Depois do mar, a piscina espera por você numa das nossas três casas' cita piscina, mas o Reels só tem vídeos de drone de Pipa, sem nenhuma imagem de piscina nem das casas. Pela regra 3, isso é grave. Correção: tire a piscina e faça a ponte sem citar o que não aparece. Exemplo: 'Depois do mar, você volta para uma das nossas três casas no Condomínio Pipa Natureza. Janeiro ainda tem datas livres: chama no WhatsApp (84) 99111-8864.'",
-    "Redator reescreveu: \"Surf em Pipa, visto de *cima*\"",
-    "Revisor (rodada 2): aprovou — obs.: Story: 'Post novo no *feed*: vem ver' é genérico e não aproveita a imagem. Sugestão, ainda com até 12 palavras e uma ênfase: 'Onde surfar em Pipa, do *alto*' ou 'Pipa tem onda para quem nunca *surfou*'. | Legenda: 'Condomínio Pipa Natureza' aparece duas vezes, no parágrafo do Madeiro e no seguinte. Tire uma delas, por exemplo: 'Depois do mar, você volta para uma das nossas três casas.' | Legenda: as cenas de drone não mostram necessariamente a Praia do Amor nem o Madeiro. Para ninguém achar que as imagens são dessas praias, abra a lista com algo como 'Onde surfar em Pipa:'. Assim fica claro que é uma dica, não a legenda das cenas. | Legenda: 'Janeiro ainda tem datas livres' está correto, mas o analista pede, para posts de venda, mostrar a casa e a janela. Aqui a Casa Azul tem a janela mais longa (04/01 a 14/01). Citá-la deixa o convite mais concreto. Se colocar preço, use só 'a partir de R$ 1.000' com essa janela. | Antes de publicar, confira que os asteriscos de '*cima*' e '*feed*' não aparecem literais no vídeo nem no story.",
-    "Diretor de arte (rodada 2): pediu ajustes, nota 5/10 — capa e cena 1: a imagem é só água verde opaca com surfistas pequenos; é a cena menos atraente do tema e o gancho 'visto de cima' fica sem impacto. Trocar a capa por video-de-drone-surfistas-de-longboard-na-youtube-fLsmRKQZO04-t1515.mp4 (surfista grande, onda branca, bem legível) ou, se quiser a falésia, video-de-drone-falesia-vermelha-e-surfis-youtube-fLsmRKQZO04-t1690.mp4 em outro enquadramento; o nome do arquivo promete falésia vermelha, mas ela não aparece no quadro | cena 1 repete a capa: é o mesmo plano, com os mesmos 3 surfistas amarelos, então a imagem se repete no começo. Colocar a cena 1 como o plano mais forte e tirar a duplicata (usar t1515 como cena 1 e remover a t1690 ou deixá-la mais para o meio) | cena 1 e capa: o texto do gancho ocupa o painel areia e a foto abaixo é monótona e escura; a legenda 'Imagens: Contemplation4 / YouTube' está sobre área vazia e tudo bem, mas a foto não sustenta a capa | cena 2 (t895): a foto traz barracas coloridas e surfista de costas; é boa, mas o enquadramento é de baixa resolução com borrão. Aceitável, mas avaliar trocar por video-de-drone-ondas-e-surfistas-com-as-youtube-fLsmRKQZO04-t1800.mp4 se quiser mais nitidez | cena 5 (t1840): a imagem tem uma sobreposição/fusão estranha no topo (falésia semitransparente sobre o mar, transição de vídeo congelada). Trocar por video-de-drone-falesia-vermelha-e-surfis-youtube-fLsmRKQZO04-t1690.mp4 ou cortar o frame | cenas 4 e 6 (t1800 e t1840/t1110): cenas muito parecidas (surfistas sentados nas pranchas amarelas, mesmo mar esverdeado, mesma falésia); sequência sem variação de ritmo. Reduzir para 4 ou 5 cenas ou trocar a cena 6 por video-de-drone-mar-azul-com-ondas-batend-pexels-20613565.mp4 para dar contraste de cor | story: a imagem do story é a mesma capa fraca (água verde com surfistas pequenos) e o texto 'Post novo no *feed*: vem ver' é genérico. Usar como fundo a imagem de surfista do t1515 e manter o texto curto",
-    "Redator reescreveu: \"Surf em Pipa, visto de *cima*\"",
-    "Revisor (rodada 3): aprovou — obs.: Legenda: a frase 'você volta para uma das nossas três casas com piscina' é uma ponte permitida pela estratégia e é fato verdadeiro. Como o Reels não tem nenhuma imagem de piscina, mantenha-a curta e sem detalhar a piscina, para não parecer que o vídeo mostra a casa. | Story: 'Post novo no *feed*: vem ver' é genérico e não diz o tema. Sugestão: 'Surf em Pipa, visto de *cima*: post novo' (7 palavras, uma ênfase), que conversa com o drone de surfistas. | Cena 1 tem 3,0 s, acima da faixa de 1,5 a 2,5 s por cena. Como é a capa com o gancho, dá para manter, mas 2,5 s deixaria o ritmo mais rápido. | Legenda: 'Janeiro ainda tem datas livres' está correto, mas pode ficar mais útil com uma janela concreta do calendário, como 'Casa Azul ainda livre de 04 a 14/01'. Se colocar preço, use exatamente 'diárias a partir de R$ 1.000' e só uma vez. | Hashtags: dá para trocar #nordeste por #casadetemporada ou #casacompiscina e ligar o post de Pipa às casas.",
-    "Diretor de arte (rodada 3): aprovou, nota 7/10 — capa: o gancho está legível no painel areia e a foto traz o surfista amarelo e a onda branca, mas o recorte deixa o surfista colado e meio cortado no topo, junto ao cobogó. Sugestão: reenquadrar para descer um pouco o surfista, sem trocar o arquivo. | capa: o fundo verde-oliva é escuro e pouco vibrante, mas a prancha amarela dá o contraponto. Aceitável como abertura, não reprova. | cena 1: o frame é quase o mesmo plano da capa, mas é o mesmo vídeo t1515 em outro instante, então não é duplicata. Sugestão: começar a cena 1 num frame com mais onda e o surfista inteiro, para diferenciar da capa. | cena 2 (t895): o quadro é nítido o bastante e traz o surfista inteiro e as barracas coloridas, o que dá ótima variação. Sem ajuste. | cena 3 (t1690): os surfistas ficam pequenos na água verde-musgo e a falésia vermelha prometida não aparece, então é a cena mais fraca. Sugestão: trocar por video-de-drone-falesia-colorida-com-mata-youtube-fLsmRKQZO04-t1840.mp4 ou encurtar para 1,5s. | cena 5 (pexels-20613565): final forte, com contraste de cor azul e turquesa e falésia vermelha. Sem ajuste. | ritmo: a sequência alterna bem de cima para ângulo baixo e termina na paisagem aberta. A cena 4 se parece um pouco com a 3 (surfistas sentados nas pranchas), mas não reprova. | story: o story usa t1515 e o texto 'Post novo no feed: vem ver' é curto. Não conferi o render do story, só as peças do Reels."
+    "Redator: reels · \"Os moradores mais antigos de *Pipa*\"",
+    "Revisor (rodada 1): REPROVOU — Legenda, parágrafo dos golfinhos: o texto diz que 'na Praia do Madeiro e na Baía dos Golfinhos, é comum vê-los perto da areia'. O GUIA só diz 'perto da areia' sobre a Baía dos Golfinhos. Sobre o Madeiro, diz apenas que 'é comum ver golfinhos'. Além disso, o Reels não tem nenhuma imagem de golfinho, então a legenda destaca um bicho que não aparece no vídeo (regra 3). Correção: troque esse parágrafo por um sobre os bichos que aparecem nas cenas (carcará, iguana, garça, caranguejo maria-farinha, saguis), sem inventar fatos sobre eles. Os golfinhos podem ficar só na dica da trilha ('a Praia do Madeiro, famosa pelos golfinhos e pelo mar calmo'), que está nos dados.",
+    "Redator reescreveu: \"Os moradores mais antigos de *Pipa*\"",
+    "Revisor (rodada 2): aprovou — obs.: Story: 'Post novo no *feed*: vem ver' é genérico e não aproveita a tartaruga da foto. Algo como 'Quem chegou antes de nós em *Pipa*' combina mais com a imagem e desperta curiosidade sozinho. | Story: usa a mesma foto da capa do Reels (tartaruga). A regra de não repetir mídia no dia não barra o story do próprio post, mas outra foto do vídeo (saguis ou garça) varia o dia. | Legenda: a tartaruga do vídeo está na Praia do Madeiro, e a dica da trilha leva justamente ao Madeiro. Vale fazer a ponte ('a mesma praia da tartaruga do vídeo fica a uma trilha das nossas casas'), sem afirmar que se veem tartarugas lá, porque isso não está nos dados. | Legenda: o parágrafo que descreve o vídeo ('No vídeo, depois da tartaruga, aparecem...') ficou mais inventário que conversa. Pode virar uma lista curta e mais leve, um bicho por linha. | Legenda: o CTA final ('Janeiro ainda tem datas livres') está solto. Se quiser vender, cite uma janela concreta do calendário, por exemplo a Casa Azul de 04 a 14/01, ou mantenha só o 'salva para a sua próxima viagem'. | Antes de publicar, confira o rodízio dos últimos 14 dias (aprendizado 4) e se os asteriscos do gancho não aparecem literais no vídeo.",
+    "Diretor de arte (rodada 2): pediu ajustes, nota 4/10 — cena 5 (maria-farinha-baia-golfinhos-commons.jpg): a imagem aparece como dupla exposição, com a garça da cena 4 sobreposta ao caranguejo, parecendo defeito. Refazer o render com a foto do caranguejo sozinha, sem transparência. Se não der, trocar por tartaruga-praia-do-madeiro-commons.jpg ou outra foto de fauna limpa. | cena 6 (saguis-mata-estrela-commons.jpg): também tem sobreposição (caranguejo e tartaruga fantasmas por cima dos saguis) e a legenda de crédito está borrada com texto duplicado. Renderizar a foto dos saguis limpa, sem camada extra. | cena 2 (carcara-por-do-sol-mata-da-pipa-commons.jpg): o carcará, que é o assunto, está quase todo fora do quadro (só uma ponta de asa no canto direito). Ficou só um pôr do sol escuro e borrado e a foto não mostra o que o tema promete. Reenquadrar para mostrar a ave ou trocar por outro animal. Sem outro animal no catálogo, cortar a cena. | cena 4 (garca-praia-da-pipa-commons.jpg): a garça está cortada no lado esquerdo (corpo e pata) e a pata encosta na legenda. Reenquadrar centralizando a ave. | capa e cena 1: a tartaruguinha está minúscula e cortada no canto inferior esquerdo, escondida atrás da legenda de crédito. A paisagem domina e o 'moradores antigos' não aparece. Reenquadrar com a tartaruga maior e legível, ou usar a iguana-pipa-commons.jpg (a foto mais forte e vertical) como capa. | capa: o gancho está legível, mas a foto de capa não combina com a promessa dos moradores (parece só paisagem). Trocar para a imagem mais forte do tema, a iguana. | story: o cartão de texto cobre a tartaruga, que fica invisível, e a foto vira só paisagem sem mostrar o que o gancho sugere. Trocar a foto por iguana-pipa-commons.jpg ou reenquadrar a tartaruga acima do cartão.",
+    "Redator reescreveu: \"Os moradores mais antigos de *Pipa*\"",
+    "Revisor (rodada 3): aprovou — obs.: Legenda, 3º parágrafo: a foto da tartaruga foi feita na Praia do Madeiro, mas o texto fala logo em seguida da desova na Praia das Minas. Pode parecer que a imagem é das Minas. Sugestão: 'Depois vem a tartaruga marinha, aqui na Praia do Madeiro. Em Pipa, a Praia das Minas, mais deserta e cercada de falésias, é conhecida pela desova delas.' | Legenda: a Mata Estrela não está no GUIA DE PIPA, só na descrição do catálogo. Está aceitável porque apenas descreve a foto, mas vale pedir ao anfitrião que inclua a reserva em dados/pipa.json para usos futuros. | Story: 'Post novo no *feed*: vem ver' é genérico e não conversa com a iguana. Sugestão, ainda dentro de 12 palavras: 'Conhece os *moradores* mais antigos de Pipa? Post novo no feed'. | Story: usa a mesma foto da capa do Reels. Se houver outra opção, prefira os saguis ou a tartaruga, para variar as mídias do dia. | Cenas de 3,0 s (iguana e saguis) passam um pouco do ritmo ideal de 1,5 a 2,5 s. Reduzir para 2,5 s deixa o Reels mais dinâmico (cerca de 12,5 s no total). | Conferir nos últimos 14 dias se a dica da trilha até o Madeiro já saiu (houve um post sobre o Madeiro em 07/12) para não repetir tema. | Conferir na renderização que os asteriscos de *Pipa* no gancho e de *feed* no story não aparecem literais.",
+    "Diretor de arte (rodada 3): pediu ajustes, nota 6/10 — capa e cena 1: são a mesma foto da iguana quase idêntica (só muda levemente o enquadramento), então a cena 1 repete a capa. Cortar a cena 1 ou usar outro animal logo após a capa, e deixar a iguana só na capa. | cena 2 (garça): a ave está cortada na esquerda (corpo e asa saem do quadro) e a pata encosta na legenda de crédito, problema que já foi pedido antes. Reenquadrar deslocando a garça para o centro, com cabeça, corpo e pata inteiros e longe da legenda. | cena 3 (caranguejo): assunto cortado na direita (corpo e olhos saem do quadro) e a pinça branca fica sobre a legenda. Reenquadrar com o caranguejo inteiro e centralizado, acima da legenda; se não der, cortar a cena. | cena 4 (tartaruga): a tartaruga continua minúscula no canto inferior esquerdo, colada na legenda de crédito, e a cena vira só paisagem. Reenquadrar com a tartaruga maior e centralizada, bem acima da legenda, ou cortar a cena. | story: o cartão de texto cobre a metade de baixo da iguana (patas e corpo), e a foto repete a capa. Se for manter a iguana, subir a ave no enquadramento para ficar inteira acima do cartão e deixar a legenda de crédito sem sobrepor a cena.",
+    "Redator reescreveu: \"O lado *selvagem* de Pipa\"",
+    "Revisor (rodada 4): aprovou — obs.: Legenda: 'Mata Estrela' e 'Parque Estadual Mata da Pipa' vêm só da descrição do catálogo e não estão no GUIA DE PIPA. Para descrever as fotos está aceitável, mas vale pedir ao anfitrião que inclua esses dois lugares em dados/pipa.json. Outra opção é simplificar para 'saguis na mata atlântica' e 'vista do alto da falésia'. | Legenda: a trilha de madeira do vídeo (banco de imagens) aparece logo antes da 'Dica de anfitrião' sobre a trilha do condomínio. Deixe claro que são coisas diferentes, por exemplo: 'E tem outra trilha, saindo das nossas casas: do fim da rua do bosque...'. Assim ninguém acha que a foto é a trilha do condomínio. | Legenda: 'Qual desses vizinhos você queria encontrar de perto?' só faz sentido para os bichos (iguana, saguis, carcará), não para a trilha e a praia. Considere citar os bichos na pergunta: 'Iguana, sagui ou carcará: qual você queria ver de perto?'. | Story: 'Post novo no *feed*: vem ver' funciona, mas é genérico e a ênfase em 'feed' não ajuda. Prefira um texto ligado à iguana e ao tema, sem sugerir que ela vive na casa. Exemplo: 'Conhece o lado *selvagem* de Pipa?' (6 palavras). | Legenda: a linha final 'Janeiro ainda tem datas livres nas casas' está correta pelo calendário, mas fica solta. Uma ponte curta e calorosa conecta melhor o tema e a venda: 'e na volta da trilha, a piscina te espera'.",
+    "Diretor de arte (rodada 4): NÃO aprovou, mas é a última rodada: segue com aviso, nota 4/10 — cena 1: repete a capa (mesma iguana, só muda o enquadramento). Cortar a cena 1 e deixar a iguana só na capa; abrir a sequência com saguis-mata-estrela-commons.jpg. | cena 3 (trilha-praia-do-madeiro-commons.jpg): foto escura, confusa e sem assunto claro, com o corrimão cortando o quadro e a legenda de crédito sobre a escada. Trocar por madeiro-coqueiro-falesia-commons.jpg. | cena 6 (carcara-por-do-sol-mata-da-pipa-commons.jpg): o carcará está cortado, só aparece um pedaço da asa no canto direito, e o resto é céu borrado e mata escura. Cortar a cena ou trocar por por-do-sol-tibau-vertical-commons.jpg para fechar a sequência. | cena 2 (saguis): o sagui de baixo está cortado e a legenda de crédito cobre parte dele. Se mantiver a cena, reenquadrar com os saguis mais acima, longe da legenda. | story: o cartão de texto cobre o corpo e as patas da iguana, e a foto repete a capa. Trocar por praia-de-pipa-vista-do-alto-da-falesia-m-pexels-27237395.jpg ou subir a iguana no enquadramento para ficar inteira acima do cartão. | sequência sem lógica: o tema 'lado selvagem' começa com animais (iguana, saguis) e vira paisagem de praia sem ligação. Manter animais e mata no começo (iguana, saguis, garca-praia-da-pipa-commons.jpg, tartaruga-praia-do-madeiro-commons.jpg) e deixar as paisagens para o fim."
    ],
    "slot": "12:30",
-   "gerado_em": "2026-12-18T07:41:12.524673-03:00",
+   "gerado_em": "2026-12-19T07:44:47.804828-03:00",
    "previas": [
-    "relatorios/previas/2026-12-18/post-1230-01.jpg",
-    "relatorios/previas/2026-12-18/post-1230-02.jpg",
-    "relatorios/previas/2026-12-18/post-1230-03.jpg",
-    "relatorios/previas/2026-12-18/post-1230-04.jpg",
-    "relatorios/previas/2026-12-18/post-1230-05.jpg",
-    "relatorios/previas/2026-12-18/post-1230-06.jpg"
+    "relatorios/previas/2026-12-19/post-1230-01.jpg",
+    "relatorios/previas/2026-12-19/post-1230-02.jpg",
+    "relatorios/previas/2026-12-19/post-1230-03.jpg",
+    "relatorios/previas/2026-12-19/post-1230-04.jpg",
+    "relatorios/previas/2026-12-19/post-1230-05.jpg",
+    "relatorios/previas/2026-12-19/post-1230-06.jpg",
+    "relatorios/previas/2026-12-19/post-1230-07.jpg"
    ]
   }
  }
