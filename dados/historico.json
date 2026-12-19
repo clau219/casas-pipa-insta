@@ -1846,10 +1846,7 @@
    "video-de-drone-surfistas-de-longboard-na-youtube-fLsmRKQZO04-t1515.mp4"
   ],
   "media_id": "18114710480194086",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-18T15:32:33.891667-03:00",
@@ -1862,10 +1859,7 @@
   ],
   "media_id": "18118553552150182",
   "slot": "2026-12-18 15:30",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-18T18:09:32.956389-03:00",
@@ -1885,7 +1879,7 @@
   "permalink": "https://www.instagram.com/reel/DhGrzBFoj3v/",
   "do_plano": "2026-12-18 18:00",
   "metricas": {
-   "curtidas": 2,
+   "curtidas": 3,
    "comentarios": 0
   }
  },
@@ -1985,7 +1979,11 @@
   ],
   "media_id": "18106719269193345",
   "permalink": "https://www.instagram.com/reel/DhIqUXQBZ94/",
-  "do_plano": "2026-12-19 12:30"
+  "do_plano": "2026-12-19 12:30",
+  "metricas": {
+   "curtidas": 1,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-19T12:35:08.069351-03:00",
@@ -1996,7 +1994,11 @@
   "midias": [
    "iguana-pipa-commons.jpg"
   ],
-  "media_id": "18110822477575375"
+  "media_id": "18110822477575375",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-19T15:34:15.528796-03:00",
@@ -2008,6 +2010,40 @@
    "azul-varanda.jpg"
   ],
   "media_id": "18041790497891159",
-  "slot": "2026-12-19 15:30"
+  "slot": "2026-12-19 15:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
+ },
+ {
+  "data": "2026-12-19T18:04:42.559923-03:00",
+  "tipo": "post",
+  "formato": "reels",
+  "pilar": "POV / sonho",
+  "gancho": "POV: um sábado na *Casa Azul*",
+  "legenda": "Sábado em Pipa sem pressa: chegar pelo jardim, cair na piscina privativa e esticar o almoço na mesa da varanda, com a churrasqueira do lado e cerveja gelada na cervejeira. ☀️\n\nDepois, a sala com vista para a piscina e a suíte com ar-condicionado para o cochilo da tarde. Quem quiser praia faz a trilh",
+  "midias": [
+   "azul-fachada.jpg",
+   "azul-piscina-jardim.jpg",
+   "azul-varanda.jpg",
+   "azul-sala-estar.jpg",
+   "azul-suite-2.jpg",
+   "azul-jardim.jpg"
+  ],
+  "media_id": "18185556739445704",
+  "permalink": "https://www.instagram.com/reel/DhJQC0xPuHz/",
+  "do_plano": "2026-12-19 18:00"
+ },
+ {
+  "data": "2026-12-19T18:05:01.019273-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story",
+  "gancho": "Post novo no *feed*: vem ver",
+  "midias": [
+   "azul-fachada.jpg"
+  ],
+  "media_id": "17970070581225262"
  }
 ]
