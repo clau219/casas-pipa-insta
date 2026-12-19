@@ -1773,10 +1773,7 @@
    "praia-do-amor-do-alto-2-commons.jpg"
   ],
   "media_id": "18118266284333540",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-17T20:03:43.121028-03:00",
@@ -1789,10 +1786,7 @@
   ],
   "media_id": "18083993060466182",
   "slot": "2026-12-17 20:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-18T07:03:10.436654-03:00",
@@ -1805,10 +1799,7 @@
   ],
   "media_id": "18353195740255075",
   "slot": "2026-12-18 07:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-18T11:03:33.411322-03:00",
@@ -1821,10 +1812,7 @@
   ],
   "media_id": "18141711562640161",
   "slot": "2026-12-18 11:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-18T12:34:44.407045-03:00",
@@ -1844,7 +1832,7 @@
   "permalink": "https://www.instagram.com/reel/DhGFfJJB34m/",
   "do_plano": "2026-12-18 12:30",
   "metricas": {
-   "curtidas": 2,
+   "curtidas": 3,
    "comentarios": 0
   }
  },
@@ -1895,7 +1883,11 @@
   ],
   "media_id": "17885036844635664",
   "permalink": "https://www.instagram.com/reel/DhGrzBFoj3v/",
-  "do_plano": "2026-12-18 18:00"
+  "do_plano": "2026-12-18 18:00",
+  "metricas": {
+   "curtidas": 2,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-18T18:09:51.177820-03:00",
@@ -1906,7 +1898,11 @@
   "midias": [
    "frida-fachada.jpg"
   ],
-  "media_id": "18083745155746190"
+  "media_id": "18083745155746190",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-18T20:03:17.543235-03:00",
@@ -1918,7 +1914,11 @@
    "cartao"
   ],
   "media_id": "17941449990410151",
-  "slot": "2026-12-18 20:00"
+  "slot": "2026-12-18 20:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-19T07:02:20.031444-03:00",
@@ -1930,7 +1930,11 @@
    "tabua-de-mares"
   ],
   "media_id": "18193833238416205",
-  "slot": "2026-12-19 07:00"
+  "slot": "2026-12-19 07:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-19T09:02:54.709627-03:00",
@@ -1942,7 +1946,11 @@
    "frida-piscina.jpg"
   ],
   "media_id": "18517785094100245",
-  "slot": "2026-12-19 09:00"
+  "slot": "2026-12-19 09:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-19T11:03:27.261087-03:00",
@@ -1954,6 +1962,40 @@
    "cartao"
   ],
   "media_id": "18582533167079080",
-  "slot": "2026-12-19 11:00"
+  "slot": "2026-12-19 11:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
+ },
+ {
+  "data": "2026-12-19T12:34:58.870151-03:00",
+  "tipo": "post",
+  "formato": "reels",
+  "pilar": "Viver Pipa",
+  "gancho": "O lado *selvagem* de Pipa",
+  "legenda": "Pipa não é só praia. Entre a falésia e o mar tem muita mata atlântica, e quem mora ali chegou bem antes da gente. 🦎\n\nNo vídeo: uma iguana verde entre as folhas na Praia da Pipa e saguis nos galhos da Mata Estrela, uma reserva de mata atlântica perto de Pipa.\n\nDepois, uma trilha de madeira descendo e",
+  "midias": [
+   "iguana-pipa-commons.jpg",
+   "saguis-mata-estrela-commons.jpg",
+   "trilha-praia-do-madeiro-commons.jpg",
+   "madeiro-visto-do-santuario-commons.jpg",
+   "mata-da-pipa-falesia-vertical-commons.jpg",
+   "carcara-por-do-sol-mata-da-pipa-commons.jpg"
+  ],
+  "media_id": "18106719269193345",
+  "permalink": "https://www.instagram.com/reel/DhIqUXQBZ94/",
+  "do_plano": "2026-12-19 12:30"
+ },
+ {
+  "data": "2026-12-19T12:35:08.069351-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story",
+  "gancho": "Post novo no *feed*: vem ver",
+  "midias": [
+   "iguana-pipa-commons.jpg"
+  ],
+  "media_id": "18110822477575375"
  }
 ]
