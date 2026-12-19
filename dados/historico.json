@@ -1943,5 +1943,17 @@
   ],
   "media_id": "18517785094100245",
   "slot": "2026-12-19 09:00"
+ },
+ {
+  "data": "2026-12-19T11:03:27.261087-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: pergunta",
+  "gancho": "Praia ou *piscina* no primeiro dia de férias em Pipa? Responde aqui no story.",
+  "midias": [
+   "cartao"
+  ],
+  "media_id": "18582533167079080",
+  "slot": "2026-12-19 11:00"
  }
 ]
