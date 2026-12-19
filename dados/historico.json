@@ -1931,5 +1931,17 @@
   ],
   "media_id": "18193833238416205",
   "slot": "2026-12-19 07:00"
+ },
+ {
+  "data": "2026-12-19T09:02:54.709627-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: bom-dia",
+  "gancho": "Bom dia, sábado. Piscina, silêncio e o *dia* inteiro pela frente",
+  "midias": [
+   "frida-piscina.jpg"
+  ],
+  "media_id": "18517785094100245",
+  "slot": "2026-12-19 09:00"
  }
 ]
