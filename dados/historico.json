@@ -1980,10 +1980,7 @@
    "iguana-pipa-commons.jpg"
   ],
   "media_id": "18110822477575375",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-19T15:34:15.528796-03:00",
@@ -1996,10 +1993,7 @@
   ],
   "media_id": "18041790497891159",
   "slot": "2026-12-19 15:30",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-19T18:04:42.559923-03:00",
@@ -2121,7 +2115,11 @@
   ],
   "media_id": "18139469929744234",
   "permalink": "https://www.instagram.com/reel/DhLPGbrgIXi/",
-  "do_plano": "2026-12-20 12:30"
+  "do_plano": "2026-12-20 12:30",
+  "metricas": {
+   "curtidas": 1,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-20T12:35:16.113218-03:00",
@@ -2132,7 +2130,11 @@
   "midias": [
    "vista-de-drone-falesia-vermelha-com-mata-pexels-37641648.jpg"
   ],
-  "media_id": "18138289228755977"
+  "media_id": "18138289228755977",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-20T15:45:15.609008-03:00",
@@ -2144,6 +2146,40 @@
    "cartao"
   ],
   "media_id": "18018487991761723",
-  "slot": "2026-12-20 15:30"
+  "slot": "2026-12-20 15:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
+ },
+ {
+  "data": "2026-12-20T18:04:34.024693-03:00",
+  "tipo": "post",
+  "formato": "reels",
+  "pilar": "Tour de uma casa",
+  "gancho": "Piscina, deck e cozinha *amarela*",
+  "legenda": "Na Casa Frida, o dia passa entre o deck e a piscina ☀️\n\nAs espreguiçadeiras ficam de frente para a água. Lá dentro, a cozinha amarela tem cafeteira, air fryer, forno elétrico e uma adega para o vinho do fim de tarde. Da sala, com TV de 50 polegadas, a vista continua sendo a piscina.\n\nSão 3 suítes, u",
+  "midias": [
+   "frida-deck.jpg",
+   "frida-piscina.jpg",
+   "frida-cozinha.jpg",
+   "frida-sala-integrada.jpg",
+   "frida-sala.jpg",
+   "frida-fachada.jpg"
+  ],
+  "media_id": "18462719863192327",
+  "permalink": "https://www.instagram.com/reel/DhL00HmCd1o/",
+  "do_plano": "2026-12-20 18:00"
+ },
+ {
+  "data": "2026-12-20T18:04:51.026904-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story",
+  "gancho": "Post novo no *feed*: vem ver",
+  "midias": [
+   "frida-deck.jpg"
+  ],
+  "media_id": "18355294828270525"
  }
 ]
