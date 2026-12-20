@@ -2081,5 +2081,17 @@
   ],
   "media_id": "18157398487551991",
   "slot": "2026-12-20 09:00"
+ },
+ {
+  "data": "2026-12-20T11:02:21.200458-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: dica-de-pipa",
+  "gancho": "Em Pipa, quem manda no passeio é a *maré*. Confira a tábua antes de sair para a praia.",
+  "midias": [
+   "cartao"
+  ],
+  "media_id": "18614226985070331",
+  "slot": "2026-12-20 11:00"
  }
 ]
