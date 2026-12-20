@@ -1893,10 +1893,7 @@
    "frida-fachada.jpg"
   ],
   "media_id": "18083745155746190",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-18T20:03:17.543235-03:00",
@@ -1909,10 +1906,7 @@
   ],
   "media_id": "17941449990410151",
   "slot": "2026-12-18 20:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-19T07:02:20.031444-03:00",
@@ -1925,10 +1919,7 @@
   ],
   "media_id": "18193833238416205",
   "slot": "2026-12-19 07:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-19T09:02:54.709627-03:00",
@@ -1941,10 +1932,7 @@
   ],
   "media_id": "18517785094100245",
   "slot": "2026-12-19 09:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-19T11:03:27.261087-03:00",
@@ -1957,10 +1945,7 @@
   ],
   "media_id": "18582533167079080",
   "slot": "2026-12-19 11:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-19T12:34:58.870151-03:00",
@@ -2033,7 +2018,11 @@
   ],
   "media_id": "18185556739445704",
   "permalink": "https://www.instagram.com/reel/DhJQC0xPuHz/",
-  "do_plano": "2026-12-19 18:00"
+  "do_plano": "2026-12-19 18:00",
+  "metricas": {
+   "curtidas": 2,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-19T18:05:01.019273-03:00",
@@ -2044,7 +2033,11 @@
   "midias": [
    "azul-fachada.jpg"
   ],
-  "media_id": "17970070581225262"
+  "media_id": "17970070581225262",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-19T20:02:55.542828-03:00",
@@ -2056,7 +2049,11 @@
    "azul-varanda.jpg"
   ],
   "media_id": "18120200288169925",
-  "slot": "2026-12-19 20:00"
+  "slot": "2026-12-19 20:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-20T07:02:35.090768-03:00",
@@ -2068,7 +2065,11 @@
    "tabua-de-mares"
   ],
   "media_id": "18102800393672772",
-  "slot": "2026-12-20 07:00"
+  "slot": "2026-12-20 07:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-20T09:03:08.589887-03:00",
@@ -2080,7 +2081,11 @@
    "terracota-deck-mata.jpg"
   ],
   "media_id": "18157398487551991",
-  "slot": "2026-12-20 09:00"
+  "slot": "2026-12-20 09:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-20T11:02:21.200458-03:00",
@@ -2092,6 +2097,41 @@
    "cartao"
   ],
   "media_id": "18614226985070331",
-  "slot": "2026-12-20 11:00"
+  "slot": "2026-12-20 11:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
+ },
+ {
+  "data": "2026-12-20T12:34:56.530556-03:00",
+  "tipo": "post",
+  "formato": "reels",
+  "pilar": "Viver Pipa",
+  "gancho": "As falésias *coloridas* de Pipa",
+  "legenda": "Branco, vermelho, laranja… Em Pipa, quem pinta a paisagem são as falésias 🧡\n\nNo alto delas fica o Chapadão, um mirante com vista para a Praia do Amor (falésias altas e ondas boas para surf) e para o mar aberto. Lá embaixo, a Baía dos Golfinhos é uma enseada cercada de falésias, onde os golfinhos cos",
+  "midias": [
+   "vista-de-drone-falesia-vermelha-com-mata-pexels-37641648.jpg",
+   "video-de-drone-falesias-vermelhas-em-cur-pexels-28892004-t17.mp4",
+   "chapadao-topo-commons.jpg",
+   "golfinhos-reflexo-falesias-commons.jpg",
+   "praia-do-amor-do-alto-2-commons.jpg",
+   "mirante-falesia-coqueiros-commons.jpg",
+   "video-de-drone-falesia-alta-de-pipa-com-pexels-28851644.mp4"
+  ],
+  "media_id": "18139469929744234",
+  "permalink": "https://www.instagram.com/reel/DhLPGbrgIXi/",
+  "do_plano": "2026-12-20 12:30"
+ },
+ {
+  "data": "2026-12-20T12:35:16.113218-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story",
+  "gancho": "Post novo no *feed*: vem ver",
+  "midias": [
+   "vista-de-drone-falesia-vermelha-com-mata-pexels-37641648.jpg"
+  ],
+  "media_id": "18138289228755977"
  }
 ]
