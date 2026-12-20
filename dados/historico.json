@@ -2181,5 +2181,17 @@
    "frida-deck.jpg"
   ],
   "media_id": "18355294828270525"
+ },
+ {
+  "data": "2026-12-20T20:02:33.921917-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: pergunta",
+  "gancho": "Com quem você dividiria esta *mesa* em Pipa? Responde aqui no story",
+  "midias": [
+   "terracota-varanda-gourmet.jpg"
+  ],
+  "media_id": "18131263250474832",
+  "slot": "2026-12-20 20:00"
  }
 ]
