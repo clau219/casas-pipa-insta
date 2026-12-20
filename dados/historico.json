@@ -2069,5 +2069,17 @@
   ],
   "media_id": "18102800393672772",
   "slot": "2026-12-20 07:00"
+ },
+ {
+  "data": "2026-12-20T09:03:08.589887-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: detalhe-da-casa",
+  "gancho": "Deck novo, pergolado e a *mata* de frente para o café",
+  "midias": [
+   "terracota-deck-mata.jpg"
+  ],
+  "media_id": "18157398487551991",
+  "slot": "2026-12-20 09:00"
  }
 ]
