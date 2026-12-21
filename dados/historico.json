@@ -2286,5 +2286,17 @@
    "curtidas": 0,
    "comentarios": 0
   }
+ },
+ {
+  "data": "2026-12-21T20:02:54.145597-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: pergunta",
+  "gancho": "Se você acordasse em Pipa amanhã, começava o dia na *piscina* ou na praia? Responde aqui no story",
+  "midias": [
+   "cartao"
+  ],
+  "media_id": "18085555079718746",
+  "slot": "2026-12-21 20:00"
  }
 ]
