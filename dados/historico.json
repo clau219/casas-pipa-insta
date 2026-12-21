@@ -2205,5 +2205,17 @@
   ],
   "media_id": "17877097329643611",
   "slot": "2026-12-21 07:00"
+ },
+ {
+  "data": "2026-12-21T09:02:39.986397-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: bom-dia",
+  "gancho": "Bom dia de Pipa: segunda começa melhor com *piscina* e jardim",
+  "midias": [
+   "azul-piscina-jardim.jpg"
+  ],
+  "media_id": "17974412975964538",
+  "slot": "2026-12-21 09:00"
  }
 ]
