@@ -1,119 +1,117 @@
 {
- "foco_da_semana": "Converter as janelas livres mais próximas (Casa Azul antes do Natal e as três casas em janeiro) com ganchos de experiência, não de data. O analista viu que anunciar só a data rende pouco. Mantemos 1 Reels por dia às 18h, 2 posts por casa e 1 de Pipa. Réveillon e Carnaval estão ocupados no calendário de hoje e não serão oferecidos.",
+ "foco_da_semana": "Vender as janelas livres de janeiro com ganchos de turma e de experiência, que renderam mais que ganchos de data. A Frida (03 a 07/01) e a Azul (04 a 14/01) são as mais urgentes, e a semana serve também para recuperar a Terracota com capas novas. O Réveillon esgotou e fica fora do feed; um único post de Pipa traz um tema concreto e inédito: a trilha do condomínio ao Madeiro.",
  "dias": [
   {
-   "data": "2026-12-15",
-   "formato": "reels",
-   "pilar": "Cabe a sua turma",
-   "casa": "casa-azul",
-   "tema": "Casa Azul para até 6 pessoas, ainda livre de 18 a 21/12, com diárias a partir de R$ 900: a última pausa em Pipa antes do Natal.",
-   "gancho_sugerido": "Um respiro antes do *Natal*",
-   "midias_sugeridas": [
-    "azul-piscina.jpg",
-    "azul-sala.jpg",
-    "azul-cozinha.jpg",
-    "azul-suite-3.jpg",
-    "azul-jardim.jpg"
-   ],
-   "porque": "A janela 18→21/12 é a mais próxima e a última pré-Natal. Postar hoje dá 3 dias para fechar. O gancho fala da experiência, e a data e o 'a partir de R$ 900' ficam na legenda, com o WhatsApp. Uso fotos da Azul ainda não usadas (sala, cozinha, suíte 3) e evito a varanda e a piscina-jardim, já muito usadas."
-  },
-  {
-   "data": "2026-12-16",
-   "formato": "reels",
-   "pilar": "Detalhe que encanta",
-   "casa": "casa-terracota",
-   "tema": "Na Casa Terracota, algumas suítes abrem direto para o deck de madeira com pergolado, de frente para a mata atlântica. Janela livre de 10 a 16/01, diárias a partir de R$ 1.056.",
-   "gancho_sugerido": "Acordar com a *mata* na porta",
-   "midias_sugeridas": [
-    "terracota-deck-mata.jpg",
-    "terracota-suite-deck.jpg",
-    "terracota-suite-deck-2.jpg",
-    "terracota-deck-pergolado.jpg",
-    "terracota-suite-armario.jpg"
-   ],
-   "porque": "Serve às férias de janeiro, a cerca de 3 semanas, ainda dentro da antecedência ideal. Mostra o deck novo com fotos de suíte nunca usadas, um detalhe diferente do tour genérico de 14/12, que teve 0 curtidas. A janela de 10/01 está LIVRE no calendário."
-  },
-  {
-   "data": "2026-12-17",
-   "formato": "reels",
-   "pilar": "Viver Pipa",
-   "casa": "pipa",
-   "tema": "A Praia do Amor, de falésias altas e ondas boas para surf: vista do alto do Chapadão (mirante no alto das falésias), o contorno dela lembra um coração.",
-   "gancho_sugerido": "A praia que vira *coração* do alto",
-   "midias_sugeridas": [
-    "chapadao-praia-do-amor-aereo-commons.jpg",
-    "praia-do-amor-do-alto-1-commons.jpg",
-    "praia-do-amor-falesia-ceu-commons.jpg",
-    "chapadao-topo-commons.jpg",
-    "chapadao-falesia-praia-mtur-commons.jpg"
-   ],
-   "porque": "Pipa foi o pilar que mais engajou (hipótese do analista). Escolhi uma curiosidade salvável que não repete maré, pôr do sol, falésias coloridas, 'qual praia' nem Madeiro, todos usados nos últimos 14 dias. As fotos de banco têm 0 ou 1 uso. Na legenda vale contextualizar: Pipa fica a cerca de 85 km de Natal, e as casas são 'o lugar para ficar'."
-  },
-  {
-   "data": "2026-12-18",
+   "data": "2026-12-21",
    "formato": "reels",
    "pilar": "Prova prática",
    "casa": "casa-frida",
-   "tema": "Quem dorme onde na Casa Frida: suíte com cama king, suíte com queen e 1 de solteiro, suíte com 3 de solteiro. Até 8 pessoas, cada suíte com banheiro. Livre de 03 a 07/01, diárias a partir de R$ 1.000.",
-   "gancho_sugerido": "Quem dorme onde numa casa para *8*",
+   "tema": "Quem dorme onde na Casa Frida com 8 amigos: suíte com cama king, suíte com queen e solteiro, suíte com 3 camas de solteiro, cada uma com banheiro privativo e ar-condicionado.",
+   "gancho_sugerido": "Oito amigos: quem dorme *onde*?",
    "midias_sugeridas": [
     "frida-piscina-casa.jpg",
     "frida-quarto.jpg",
     "frida-quarto-solteiro.jpg",
     "frida-banheiro.jpg",
-    "frida-sala-jantar.jpg"
+    "frida-sala-integrada.jpg"
    ],
-   "porque": "É o teste de 'quem dorme onde' sugerido pelo analista, em Reels (o formato definido), com o CTA 'Comenta 6, 7 ou 8' sem prometer resposta automática. A Frida ficou em 0 com gancho de data, então agora abrimos com utilidade. A janela 03→07/01 vende o começo das férias de janeiro. Uso fotos da Frida nunca usadas (quarto de solteiro, banheiro)."
+   "porque": "Ângulo de turma foi o melhor do perfil (\"Uma casa para 8\", 3 curtidas), aqui com gancho novo e em Reels, já que o modelo atual é Reels. Serve à janela mais urgente: Frida ainda livre de 03 a 07/01. Na legenda: diárias a partir de R$ 1.000, consultar no WhatsApp (84) 99111-8864. Data e preço só na legenda, nunca na capa. A capa usa frida-piscina-casa, pouco usada, com piscina embaixo."
   },
   {
-   "data": "2026-12-19",
+   "data": "2026-12-22",
    "formato": "reels",
-   "pilar": "POV / sonho",
+   "pilar": "Cabe a sua turma",
    "casa": "casa-azul",
-   "tema": "POV de um sábado na Casa Azul: churrasqueira, cervejeira, mesa na varanda e piscina privativa cercada de jardim. Livre de 04 a 14/01, diárias a partir de R$ 1.000.",
-   "gancho_sugerido": "POV: churrasco de sábado em *Pipa*",
+   "tema": "Casa Azul para casais viajando juntos: 3 suítes, cada uma com seu banheiro e ar-condicionado, e piscina privativa cercada de jardim.",
+   "gancho_sugerido": "Cada casal com seu *banheiro*",
    "midias_sugeridas": [
-    "azul-entrada.jpg",
-    "azul-sala-jantar.jpg",
-    "azul-sala-estar.jpg",
+    "azul-piscina.jpg",
     "azul-suite-1.jpg",
-    "azul-banheiro.jpg"
+    "azul-suite-3.jpg",
+    "azul-banheiro.jpg",
+    "azul-sala.jpg"
    ],
-   "porque": "A Azul tem a maior janela de janeiro (10 noites, de 04 a 14/01), boa para família ou casais nas férias. O POV publicado no sábado conversa com o momento de quem planeja. Não repete o gancho 'cada quarto é suíte' de 11/12 e usa fotos pouco usadas. Para a capa, o redator pode trocar por azul-piscina se quiser a piscina embaixo."
+   "porque": "Repete o ângulo de privacidade da turma que funcionou na Azul (\"Seis amigos, três suítes\", 2 curtidas), com gancho e mídias inéditas: suite-3, banheiro e sala têm zero usos. Vende a janela de 04 a 14/01 (10 noites). Na legenda: diárias a partir de R$ 1.000, ainda livre, chamar no WhatsApp."
   },
   {
-   "data": "2026-12-20",
+   "data": "2026-12-23",
    "formato": "reels",
-   "pilar": "Tour de uma casa",
-   "casa": "casa-frida",
-   "tema": "Tour pela Casa Frida a partir da cozinha amarela: cozinha completa com air fryer, cafeteira, forno elétrico e adega de vinhos, sala com TV de 50 polegadas, deck com espreguiçadeiras e piscina. Livre de 20 a 22/01, diárias a partir de R$ 1.000.",
-   "gancho_sugerido": "Cozinha *amarela*, adega e piscina",
-   "midias_sugeridas": [
-    "frida-cozinha.jpg",
-    "frida-sala-integrada.jpg",
-    "frida-sala.jpg",
-    "frida-deck.jpg",
-    "frida-area-externa.jpg",
-    "frida-fachada.jpg"
-   ],
-   "porque": "É o segundo post da Frida na semana, com outro ângulo: a cor e os detalhes que dão personalidade à casa. A janela curta de 20 a 22/01 (2 noites, o mínimo) cabe num fim de semana de férias. O gancho de detalhe substitui o gancho só de data, que não funcionou."
-  },
-  {
-   "data": "2026-12-21",
-   "formato": "reels",
-   "pilar": "Segredo local",
+   "pilar": "Cabe a sua turma",
    "casa": "casa-terracota",
-   "tema": "Pouca gente sabe: reservando direto pelo WhatsApp não há taxa de limpeza. Casa Terracota livre de 31/01 a 06/02, diárias a partir de R$ 895.",
-   "gancho_sugerido": "Reserva direta, sem *taxa* de limpeza",
+   "tema": "Na Casa Terracota, sala, cozinha e varanda gourmet são um ambiente só, aberto para a piscina, para reunir até 7 pessoas que gostam de cozinhar e de mesa cheia; e são 3 suítes.",
+   "gancho_sugerido": "A casa que junta a *turma*",
    "midias_sugeridas": [
     "terracota-sala-integrada.jpg",
     "terracota-cozinha-piscina.jpg",
     "terracota-sala-sofas.jpg",
-    "terracota-entrada.jpg",
-    "terracota-banheiro.jpg"
+    "terracota-suite-armario.jpg",
+    "terracota-suite-deck-2.jpg"
    ],
-   "porque": "Reforça o objetivo central: levar a reserva para o WhatsApp, sem plataforma. Usa um fato das políticas que ainda não foi explorado. A janela de 31/01 a 06/02 fecha as férias, a cerca de 6 semanas, dentro da antecedência ideal. Não citar Carnaval: a Terracota está OCUPADA de 05 a 10/02 no calendário de hoje, o que corrige o aprendizado antigo. Fotos novas (sofás, cozinha com piscina) e nada da varanda gourmet, já muito usada."
+   "porque": "A Terracota zerou nos últimos posts. O analista pediu capa nova e ângulo de turma: sai a varanda gourmet (14 usos) e entram fotos com 0 ou 1 uso. Serve à janela de 10 a 16/01. Na legenda: diárias a partir de R$ 1.056, ainda livre, chamar no WhatsApp."
+  },
+  {
+   "data": "2026-12-24",
+   "formato": "reels",
+   "pilar": "Segredo local",
+   "casa": "pipa",
+   "tema": "A Praia do Madeiro, de mar calmo, boa para banho e para aprender surf e onde é comum ver golfinhos, fica a cerca de 20 minutos de trilha do nosso condomínio.",
+   "gancho_sugerido": "Pouca gente sabe: trilha até o *Madeiro*",
+   "midias_sugeridas": [
+    "trilha-praia-do-madeiro-commons.jpg",
+    "madeiro-visto-do-santuario-commons.jpg",
+    "madeiro-coqueiro-falesia-commons.jpg",
+    "ponta-do-madeiro-mar-verde-commons.jpg"
+   ],
+   "porque": "Único post de Pipa da semana, já que o meio-dia segue publicando Pipa. Tema concreto e inédito no feed, que é o tipo que rendeu mais (golfinhos e surf de cima, 3 cada). Nada de falésias, lagoa ou \"selvagem\", repetidos há pouco. Na véspera de Natal, é um post para salvar \"para a próxima viagem\". Só paisagens de banco; a ponte com as casas vai na legenda (\"na volta, a piscina\")."
+  },
+  {
+   "data": "2026-12-25",
+   "formato": "reels",
+   "pilar": "POV / sonho",
+   "casa": "casa-frida",
+   "tema": "POV de um dia de folga na Casa Frida: duas piscinas, deck com espreguiçadeiras e sala com vista para a água.",
+   "gancho_sugerido": "POV: um feriado com duas *piscinas*",
+   "midias_sugeridas": [
+    "frida-piscina.jpg",
+    "frida-deck.jpg",
+    "frida-lateral.jpg",
+    "frida-sala.jpg",
+    "frida-fachada.jpg"
+   ],
+   "porque": "No Natal o público está em casa, com a família, sonhando com a próxima viagem, e o POV foi um dos formatos que funcionaram (\"POV Casa Azul\", 2). Serve às janelas da Frida de 20 a 22/01 e a partir de 01/03. Na legenda, só uma: \"20 a 22/01, diárias a partir de R$ 1.000\", chamar no WhatsApp. Não citar Réveillon."
+  },
+  {
+   "data": "2026-12-26",
+   "formato": "reels",
+   "pilar": "Detalhe que encanta",
+   "casa": "casa-azul",
+   "tema": "O almoço sem pressa na Casa Azul: churrasqueira, cervejeira na cozinha, varanda com mesa ao ar livre e piscina ao lado.",
+   "gancho_sugerido": "Churrasco e cerveja *gelada* na varanda",
+   "midias_sugeridas": [
+    "azul-jardim.jpg",
+    "azul-cozinha.jpg",
+    "azul-sala-jantar.jpg",
+    "azul-entrada.jpg",
+    "azul-sala-estar.jpg"
+   ],
+   "porque": "Gancho de experiência, de sábado com turma, no lugar de gancho de data. Evita azul-varanda e azul-piscina-jardim (12 usos cada) e usa cozinha e sala de jantar, pouco vistas. Serve à janela de 18 a 21/01. Na legenda: diárias a partir de R$ 1.000, consultar no WhatsApp."
+  },
+  {
+   "data": "2026-12-27",
+   "formato": "reels",
+   "pilar": "Tour de uma casa",
+   "casa": "casa-terracota",
+   "tema": "A arquitetura da Casa Terracota: cobogós terracota, pé-direito alto, muita luz natural e o banheiro com parede terracota.",
+   "gancho_sugerido": "Cobogó, terracota e muita *luz*",
+   "midias_sugeridas": [
+    "terracota-jardim.jpg",
+    "terracota-cobogo.jpg",
+    "terracota-entrada.jpg",
+    "terracota-banheiro.jpg",
+    "terracota-cozinha.jpg"
+   ],
+   "porque": "Segunda chance da Terracota na semana, agora pelo design, um tema que dá vontade de salvar e enviar. Não repete a mata nem o deck, que zeraram e já saíram em story no dia 20/12. Serve à janela mais longa de janeiro, de 27/01 a 06/02. Na legenda: diárias a partir de R$ 895, chamar no WhatsApp. Nada de Réveillon, mesmo sendo o início do período."
   }
  ],
- "criada_em": "2026-12-15T07:00:39.639672-03:00"
+ "criada_em": "2026-12-21T18:02:34.486991-03:00"
 }

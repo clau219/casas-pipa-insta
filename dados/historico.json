@@ -2116,10 +2116,7 @@
    "vista-de-drone-falesia-vermelha-com-mata-pexels-37641648.jpg"
   ],
   "media_id": "18138289228755977",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-20T15:45:15.609008-03:00",
@@ -2132,10 +2129,7 @@
   ],
   "media_id": "18018487991761723",
   "slot": "2026-12-20 15:30",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-20T18:04:34.024693-03:00",
@@ -2256,7 +2250,11 @@
   ],
   "media_id": "18070949474517988",
   "permalink": "https://www.instagram.com/reel/DhN0XejB7g-/",
-  "do_plano": "2026-12-21 12:30"
+  "do_plano": "2026-12-21 12:30",
+  "metricas": {
+   "curtidas": 1,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-21T12:39:40.807868-03:00",
@@ -2267,7 +2265,11 @@
   "midias": [
    "video-de-drone-banco-de-areia-na-mare-ba-youtube-050N3UEpC08-t185.mp4"
   ],
-  "media_id": "18119555795617908"
+  "media_id": "18119555795617908",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-21T15:32:59.039990-03:00",
@@ -2279,6 +2281,10 @@
    "frida-piscina.jpg"
   ],
   "media_id": "18103711595557336",
-  "slot": "2026-12-21 15:30"
+  "slot": "2026-12-21 15:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  }
 ]
