@@ -2028,10 +2028,7 @@
    "azul-fachada.jpg"
   ],
   "media_id": "17970070581225262",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-19T20:02:55.542828-03:00",
@@ -2044,10 +2041,7 @@
   ],
   "media_id": "18120200288169925",
   "slot": "2026-12-19 20:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-20T07:02:35.090768-03:00",
@@ -2060,10 +2054,7 @@
   ],
   "media_id": "18102800393672772",
   "slot": "2026-12-20 07:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-20T09:03:08.589887-03:00",
@@ -2076,10 +2067,7 @@
   ],
   "media_id": "18157398487551991",
   "slot": "2026-12-20 09:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-20T11:02:21.200458-03:00",
@@ -2092,10 +2080,7 @@
   ],
   "media_id": "18614226985070331",
   "slot": "2026-12-20 11:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-20T12:34:56.530556-03:00",
@@ -2169,7 +2154,11 @@
   ],
   "media_id": "18462719863192327",
   "permalink": "https://www.instagram.com/reel/DhL00HmCd1o/",
-  "do_plano": "2026-12-20 18:00"
+  "do_plano": "2026-12-20 18:00",
+  "metricas": {
+   "curtidas": 1,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-20T18:04:51.026904-03:00",
@@ -2180,7 +2169,11 @@
   "midias": [
    "frida-deck.jpg"
   ],
-  "media_id": "18355294828270525"
+  "media_id": "18355294828270525",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-20T20:02:33.921917-03:00",
@@ -2192,7 +2185,11 @@
    "terracota-varanda-gourmet.jpg"
   ],
   "media_id": "18131263250474832",
-  "slot": "2026-12-20 20:00"
+  "slot": "2026-12-20 20:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-21T07:03:02.155779-03:00",
@@ -2204,7 +2201,11 @@
    "tabua-de-mares"
   ],
   "media_id": "17877097329643611",
-  "slot": "2026-12-21 07:00"
+  "slot": "2026-12-21 07:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-21T09:02:39.986397-03:00",
@@ -2216,7 +2217,11 @@
    "azul-piscina-jardim.jpg"
   ],
   "media_id": "17974412975964538",
-  "slot": "2026-12-21 09:00"
+  "slot": "2026-12-21 09:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-21T11:02:33.182747-03:00",
@@ -2228,6 +2233,40 @@
    "cartao"
   ],
   "media_id": "18120440018129236",
-  "slot": "2026-12-21 11:00"
+  "slot": "2026-12-21 11:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
+ },
+ {
+  "data": "2026-12-21T12:39:00.680339-03:00",
+  "tipo": "post",
+  "formato": "reels",
+  "pilar": "Viver Pipa",
+  "gancho": "Onde a lagoa encontra o *mar*",
+  "legenda": "Pertinho de Pipa, em Tibau do Sul, fica a Lagoa de Guaraíras. É ali que a lagoa encontra o mar 🌅\n\nDe dia, o drone mostra os bancos de areia na maré baixa, o mangue e as lanchas cruzando a água. No fim da tarde, o céu fica laranja e acontece um dos pores do sol mais bonitos da região.\n\nDica de anfitr",
+  "midias": [
+   "video-de-drone-banco-de-areia-na-mare-ba-youtube-050N3UEpC08-t185.mp4",
+   "video-de-drone-manguezal-e-lancha-na-lag-youtube-050N3UEpC08-t20.mp4",
+   "video-de-drone-banco-de-areia-na-lagoa-g-youtube-050N3UEpC08-t150.mp4",
+   "deck-lagoa-guarairas-commons.jpg",
+   "por-do-sol-lagoa-guarairas-commons.jpg",
+   "por-do-sol-tibau-vertical-commons.jpg"
+  ],
+  "media_id": "18070949474517988",
+  "permalink": "https://www.instagram.com/reel/DhN0XejB7g-/",
+  "do_plano": "2026-12-21 12:30"
+ },
+ {
+  "data": "2026-12-21T12:39:40.807868-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story",
+  "gancho": "Post novo no *feed*: vem ver",
+  "midias": [
+   "video-de-drone-banco-de-areia-na-mare-ba-youtube-050N3UEpC08-t185.mp4"
+  ],
+  "media_id": "18119555795617908"
  }
 ]
