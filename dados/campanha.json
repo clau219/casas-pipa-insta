@@ -6,7 +6,7 @@
  "entrada": "2026-12-27",
  "saida": "2027-01-03",
  "como_funciona": "Enquanto a casa estiver livre nessas noites, TODOS os posts e stories são desta campanha. Quando o calendário do Stays mostrar a casa ocupada, a campanha desliga sozinha e os posts já montados não saem. Para desligar na mão, apague este arquivo ou mude 'fim'.",
- "orientacao": "Objetivo único: alugar a Casa Terracota no Réveillon, pelo WhatsApp (84) 99111-8864. Diga sempre em texto claro que é Réveillon em Pipa, que a Casa Terracota está livre e as datas (27/12 a 03/01). Argumentos (só fatos dos DADOS): casa inteira para até 7 pessoas, 3 suítes com ar-condicionado, piscina privativa, varanda gourmet com mesa para 8, cozinha completa, deck de madeira de frente para a mata, trilha de cerca de 20 minutos até a Praia do Madeiro, aceita animais (taxa única de R$ 150), reserva direta sem taxa de limpeza. PREÇO OFICIAL do anfitrião para reserva direta: R$ 14.000 pelas 7 noites, de 27/12 a 03/01 (R$ 2.000 por noite) (casa inteira, sem taxa de limpeza). Este total está autorizado e vale mais que as regras de preço da estratégia e do calendário: pode e deve aparecer na legenda e em stories, sempre com o período ao lado e exatamente assim. Pode citar R$ 2.000 por noite, sempre junto do total. NÃO divida por pessoa, NÃO compare com Airbnb e NÃO chame de desconto ou promoção. NÃO ofereça outra casa nem outra data. NÃO prometa festa nem evento (não são permitidos), nem fogos ou programação da virada. NÃO invente cancelamento, desconto, promoção ou procura ('última chance', 'muita gente querendo').",
+ "orientacao": "Objetivo único: alugar a Casa Terracota no Réveillon, pelo WhatsApp (84) 99111-8864. Diga sempre em texto claro que é Réveillon em Pipa, que a Casa Terracota está livre e as datas ({periodo}). Argumentos (só fatos dos DADOS): casa inteira para até 7 pessoas, 3 suítes com ar-condicionado, piscina privativa, varanda gourmet com mesa para 8, cozinha completa, deck de madeira de frente para a mata, trilha de cerca de 20 minutos até a Praia do Madeiro, aceita animais (taxa única de R$ 150), reserva direta sem taxa de limpeza. PREÇOS OFICIAIS do anfitrião para reserva direta (casa inteira, sem taxa de limpeza; R$ 2.000 por noite): {pacotes}. O hóspede escolhe as datas dentro do período livre, sempre com a noite da virada (31/12) incluída. Estes valores estão autorizados e valem mais que as regras de preço da estratégia e do calendário: a legenda lista todos os pacotes; nos stories, um ou dois, sempre dizendo o número de noites. Só estes pacotes, exatamente nestes valores. NÃO divida por pessoa, NÃO compare com Airbnb e NÃO chame de desconto ou promoção. NÃO ofereça outra casa nem outra data. NÃO prometa festa nem evento (não são permitidos), nem fogos ou programação da virada. NÃO invente cancelamento, desconto, promoção ou procura ('última chance', 'muita gente querendo').",
  "temas": [
   [
    "casa-terracota",
@@ -36,5 +36,12 @@
    "casa-terracota",
    "Uma casa só para a sua turma na virada: piscina privativa, cozinha completa e 3 suítes"
   ]
- ]
+ ],
+ "virada": "2026-12-31",
+ "pacotes": {
+  "7": "R$ 14.000",
+  "6": "R$ 12.000",
+  "5": "R$ 10.000",
+  "4": "R$ 8.000"
+ }
 }

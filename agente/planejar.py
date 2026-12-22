@@ -173,7 +173,7 @@ def validar(plano, catalogo):
                       "texto": "Post novo no *feed*: vem ver"}
     from . import campanha
     if campanha.ativa():
-        plano["story"]["texto"], plano["campanha"] = campanha.story_do_post(), campanha.dados()["nome"]
+        plano["story"]["texto"], plano["campanha"] = campanha.story_do_post(), campanha.marca()
         plano["story"]["midia"] = "terracota-varanda-gourmet.jpg"  # fala da casa: nunca sobre paisagem de banco
     fmt = plano["post"]["formato"]
     cenas = plano["post"]["cenas"]

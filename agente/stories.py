@@ -125,7 +125,7 @@ Planeje o story."""
         st["midia"] = "cartao"
     from . import campanha
     if campanha.ativa():
-        st["campanha"] = campanha.dados()["nome"]
+        st["campanha"] = campanha.marca()
     return st, catalogo
 
 
