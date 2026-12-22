@@ -2164,10 +2164,7 @@
    "frida-deck.jpg"
   ],
   "media_id": "18355294828270525",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-20T20:02:33.921917-03:00",
@@ -2180,10 +2177,7 @@
   ],
   "media_id": "18131263250474832",
   "slot": "2026-12-20 20:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-21T07:03:02.155779-03:00",
@@ -2196,10 +2190,7 @@
   ],
   "media_id": "17877097329643611",
   "slot": "2026-12-21 07:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-21T09:02:39.986397-03:00",
@@ -2212,10 +2203,7 @@
   ],
   "media_id": "17974412975964538",
   "slot": "2026-12-21 09:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-21T11:02:33.182747-03:00",
@@ -2228,10 +2216,7 @@
   ],
   "media_id": "18120440018129236",
   "slot": "2026-12-21 11:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-21T12:39:00.680339-03:00",
@@ -2252,7 +2237,7 @@
   "permalink": "https://www.instagram.com/reel/DhN0XejB7g-/",
   "do_plano": "2026-12-21 12:30",
   "metricas": {
-   "curtidas": 1,
+   "curtidas": 2,
    "comentarios": 0
   }
  },
@@ -2297,7 +2282,11 @@
    "cartao"
   ],
   "media_id": "18085555079718746",
-  "slot": "2026-12-21 20:00"
+  "slot": "2026-12-21 20:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-22T07:02:44.736086-03:00",
@@ -2309,7 +2298,11 @@
    "tabua-de-mares"
   ],
   "media_id": "18123142157013319",
-  "slot": "2026-12-22 07:00"
+  "slot": "2026-12-22 07:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-22T09:02:52.854077-03:00",
@@ -2321,7 +2314,11 @@
    "terracota-cobogo.jpg"
   ],
   "media_id": "18139276580506637",
-  "slot": "2026-12-22 09:00"
+  "slot": "2026-12-22 09:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-22T11:03:13.015776-03:00",
@@ -2333,6 +2330,40 @@
    "terracota-varanda-gourmet.jpg"
   ],
   "media_id": "17963915859279621",
-  "slot": "2026-12-22 11:00"
+  "slot": "2026-12-22 11:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
+ },
+ {
+  "data": "2026-12-22T12:36:22.358236-03:00",
+  "tipo": "post",
+  "formato": "reels",
+  "pilar": "Réveillon na Terracota",
+  "gancho": "Réveillon em Pipa: casa *livre*",
+  "legenda": "Ainda sem lugar para a virada? A Casa Terracota está livre no Réveillon em Pipa, de 27/12 a 03/01. ✨\n\nÉ a casa inteira só para o seu grupo, até 7 pessoas:\n• 3 suítes com ar-condicionado\n• Piscina privativa\n• Varanda gourmet com mesa para 8, do lado da piscina\n• Cozinha completa e deck de madeira de ",
+  "midias": [
+   "terracota-varanda-gourmet.jpg",
+   "terracota-jardim.jpg",
+   "terracota-cozinha.jpg",
+   "terracota-sala-integrada.jpg",
+   "terracota-deck-pergolado.jpg",
+   "terracota-cobogo.jpg"
+  ],
+  "media_id": "18121194719113006",
+  "permalink": "https://www.instagram.com/reel/DhQY3CUx-i9/",
+  "do_plano": "2026-12-22 12:30"
+ },
+ {
+  "data": "2026-12-22T12:36:39.545538-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story",
+  "gancho": "Réveillon em Pipa: a Casa Terracota está *livre*. Chama no WhatsApp",
+  "midias": [
+   "terracota-varanda-gourmet.jpg"
+  ],
+  "media_id": "18041503457909412"
  }
 ]
