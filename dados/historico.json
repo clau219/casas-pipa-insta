@@ -2310,5 +2310,17 @@
   ],
   "media_id": "18123142157013319",
   "slot": "2026-12-22 07:00"
+ },
+ {
+  "data": "2026-12-22T09:02:52.854077-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: detalhe-da-casa",
+  "gancho": "O *cobogó* terracota deixa a luz de Pipa entrar na casa",
+  "midias": [
+   "terracota-cobogo.jpg"
+  ],
+  "media_id": "18139276580506637",
+  "slot": "2026-12-22 09:00"
  }
 ]
