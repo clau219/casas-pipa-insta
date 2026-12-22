@@ -6,14 +6,35 @@
  "entrada": "2026-12-27",
  "saida": "2027-01-03",
  "como_funciona": "Enquanto a casa estiver livre nessas noites, TODOS os posts e stories são desta campanha. Quando o calendário do Stays mostrar a casa ocupada, a campanha desliga sozinha e os posts já montados não saem. Para desligar na mão, apague este arquivo ou mude 'fim'.",
- "orientacao": "Objetivo único: alugar a Casa Terracota no Réveillon, pelo WhatsApp (84) 99111-8864. Diga sempre em texto claro que é Réveillon em Pipa, que a Casa Terracota está livre e as datas (27/12 a 03/01). Argumentos (só fatos dos DADOS): casa inteira para até 7 pessoas, 3 suítes com ar-condicionado, piscina privativa, varanda gourmet com mesa para 8, cozinha completa, deck de madeira de frente para a mata, trilha de cerca de 20 minutos até a Praia do Madeiro, aceita animais (taxa única de R$ 150), reserva direta sem taxa de limpeza. NÃO cite preço de diária nem total: o valor é passado no WhatsApp. NÃO ofereça outra casa nem outra data. NÃO prometa festa nem evento (não são permitidos), nem fogos ou programação da virada. NÃO invente cancelamento, desconto, promoção ou procura ('última chance', 'muita gente querendo').",
+ "orientacao": "Objetivo único: alugar a Casa Terracota no Réveillon, pelo WhatsApp (84) 99111-8864. Diga sempre em texto claro que é Réveillon em Pipa, que a Casa Terracota está livre e as datas (27/12 a 03/01). Argumentos (só fatos dos DADOS): casa inteira para até 7 pessoas, 3 suítes com ar-condicionado, piscina privativa, varanda gourmet com mesa para 8, cozinha completa, deck de madeira de frente para a mata, trilha de cerca de 20 minutos até a Praia do Madeiro, aceita animais (taxa única de R$ 150), reserva direta sem taxa de limpeza. PREÇO OFICIAL do anfitrião para reserva direta: R$ 12.000 pelas 7 noites, de 27/12 a 03/01 (casa inteira, sem taxa de limpeza). Este total está autorizado e vale mais que as regras de preço da estratégia e do calendário: pode e deve aparecer na legenda e em stories, sempre com o período ao lado e exatamente assim. NÃO divida por noite nem por pessoa, NÃO compare com Airbnb e NÃO chame de desconto ou promoção. NÃO ofereça outra casa nem outra data. NÃO prometa festa nem evento (não são permitidos), nem fogos ou programação da virada. NÃO invente cancelamento, desconto, promoção ou procura ('última chance', 'muita gente querendo').",
  "temas": [
-  ["casa-terracota", "Quem dorme onde na virada: 3 suítes para até 7 pessoas"],
-  ["casa-terracota", "A mesa da virada: cozinha aberta, varanda gourmet com mesa para 8 e a piscina ao lado"],
-  ["pipa", "Réveillon em Pipa: as praias e falésias para o primeiro dia do ano; na legenda, a Casa Terracota livre"],
-  ["casa-terracota", "Primeiro café de 2027 no deck de madeira, de frente para a mata"],
-  ["casa-terracota", "POV: você chegou na casa da virada (entrada, cobogó, sala, cozinha, varanda e piscina)"],
-  ["pipa", "Pôr do sol em Pipa para fechar o ano; na legenda, a Casa Terracota livre"],
-  ["casa-terracota", "Uma casa só para a sua turma na virada: piscina privativa, cozinha completa e 3 suítes"]
+  [
+   "casa-terracota",
+   "Quem dorme onde na virada: 3 suítes para até 7 pessoas"
+  ],
+  [
+   "casa-terracota",
+   "A mesa da virada: cozinha aberta, varanda gourmet com mesa para 8 e a piscina ao lado"
+  ],
+  [
+   "pipa",
+   "Réveillon em Pipa: as praias e falésias para o primeiro dia do ano; na legenda, a Casa Terracota livre"
+  ],
+  [
+   "casa-terracota",
+   "Primeiro café de 2027 no deck de madeira, de frente para a mata"
+  ],
+  [
+   "casa-terracota",
+   "POV: você chegou na casa da virada (entrada, cobogó, sala, cozinha, varanda e piscina)"
+  ],
+  [
+   "pipa",
+   "Pôr do sol em Pipa para fechar o ano; na legenda, a Casa Terracota livre"
+  ],
+  [
+   "casa-terracota",
+   "Uma casa só para a sua turma na virada: piscina privativa, cozinha completa e 3 suítes"
+  ]
  ]
 }

@@ -174,8 +174,9 @@ def texto():
             if promo:
                 v = promo.get("valor")
                 preco = f"COM VALOR PROMOCIONAL ({'R$ ' + str(v) + ' por noite' if v else 'valor não divulgado: não cite número'})"
-            if any(x["casa"] == casa and x["periodo"] in p["periodo"] for x in sem_preco):
-                preco = "não cite preço: o valor é passado no WhatsApp"
+            fixo = next((x for x in sem_preco if x["casa"] == casa and x["periodo"] in p["periodo"]), None)
+            if fixo:
+                preco = fixo.get("texto") or "não cite preço: o valor é passado no WhatsApp"
             linhas.append(f"  - {p['periodo']}: {sit}, {preco}")
         prox = info["janelas"][:8]
         promo_datas = [(ini, fim_p) for nome, ini, fim_p in PERIODOS
@@ -187,7 +188,7 @@ def texto():
                 return "inclui período com valor promocional: não cite número"
             if any(x["casa"] == casa and x["periodo"] == nome and e < fim_p and s > ini
                    for x in sem_preco for nome, ini, fim_p in PERIODOS):
-                return "não cite preço"
+                return "não cite diária"
             return f"a partir de {_r(j['diaria_min'])}"
         if prox:
             linhas.append("  - Próximas janelas livres: " + "; ".join(
