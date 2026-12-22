@@ -1,61 +1,63 @@
 {
- "data": "2026-12-21",
+ "data": "2026-12-22",
  "stories": [
   {
-   "tipo": "bom-dia",
-   "porque": "Story da manhã: um bom dia leve com a piscina da Casa Azul, casa que ainda não apareceu nos stories de ontem nem de hoje e que tem janelas livres em janeiro.",
-   "midia": "azul-piscina-jardim.jpg",
+   "tipo": "detalhe-da-casa",
+   "porque": "Story da manhã sem repetir tipo nem mídia de hoje (marés) e de ontem (bom-dia, dica, disponibilidade, pergunta); mostra o cobogó da Terracota, casa ainda sem destaque, sem competir com o post da Azul às 18h.",
+   "midia": "terracota-cobogo.jpg",
    "rotulo": "",
-   "texto": "Bom dia de Pipa: segunda começa melhor com *piscina* e jardim",
+   "texto": "O *cobogó* terracota deixa a luz de Pipa entrar na casa",
    "horario": "09:00",
    "ata": [
-    "Redator de stories: bom-dia · \"Bom dia de Pipa: segunda começa melhor com *piscina* e jardim\"",
-    "Revisor (rodada 1): aprovou — obs.: Opcional: \"Bom dia de Pipa:\" soa um pouco como rótulo. \"Bom dia, Pipa: segunda começa melhor com *piscina* e jardim\" ou \"Segunda em Pipa começa melhor com *piscina* e jardim\" fica mais natural e mais curto. | Opcional: em story de bom dia, um sticker de enquete (\"Café na beira da piscina ou na varanda?\") pode puxar interação sem prometer resposta automática."
+    "Redator de stories: detalhe-da-casa · \"O *cobogó* terracota deixa a luz de Pipa entrar na casa\"",
+    "Revisor (rodada 1): aprovou — obs.: Ângulo opcional: um texto mais sensorial e curto pode render mais no story, por exemplo \"Fim de tarde atrás do *cobogó*\" (5 palavras). Só use essa versão se a foto mostrar de fato luz de fim de tarde; a descrição do catálogo não diz o horário. | Como a Terracota vem com engajamento zerado (aprendizado 7), vale usar este story para puxar a janela livre de 10/01 a 16/01 num story seguinte de disponibilidade. Não precisa ser neste: aqui o tipo é detalhe da casa."
    ],
-   "previa": "relatorios/previas/2026-12-21/story-0900.jpg"
+   "previa": "relatorios/previas/2026-12-22/story-0900.jpg"
   },
   {
    "tipo": "dica-de-pipa",
-   "porque": "Hoje já saíram bom-dia (9h) e marés (7h); uma dica de praia do Madeiro liga Pipa às casas, sem repetir a maré de ontem nem a venda da Terracota do post das 18h.",
+   "porque": "Hoje a maré baixa foi às 08h32 e a alta vem às 14h57; explicar por que conferir a maré antes de sair é útil, salvável e ainda não saiu esta semana.",
    "midia": "cartao",
-   "rotulo": "Dica de praia",
-   "texto": "Do nosso condomínio, 20 minutos de trilha até a Praia do *Madeiro*, de mar calmo.",
+   "rotulo": "Maré em Pipa",
+   "texto": "Em Pipa, a *maré* manda no roteiro: confira a tábua antes de sair.",
    "horario": "11:00",
    "ata": [
-    "Redator de stories: dica-de-pipa · \"Da nossa rua no condomínio, uma trilha de uns 20 minutos leva à Praia do *Madeiro*, de mar calmo. Na volta, piscina.\"",
-    "Revisor (rodada 1): REPROVOU — Story (cartão): o texto tem 22 palavras, acima do limite de 6 a 18 palavras para cartão só de texto. Corte para no máximo 18 palavras, mantendo uma ideia só. Sugestão (15 palavras): \"Do nosso condomínio, 20 minutos de trilha até a Praia do *Madeiro*, de mar calmo.\"",
-    "Redator reescreveu: \"Do nosso condomínio, 20 minutos de trilha até a Praia do *Madeiro*, de mar calmo.\"",
-    "Revisor (rodada 2): aprovou — obs.: Os dados dizem 'cerca de 20 minutos'. Para não soar como tempo exato, prefira '…uns 20 minutos de trilha…' ou 'cerca de 20 minutos de trilha…'. O texto fica com 16 a 17 palavras, ainda dentro do limite. | Para quem não conhece a marca, 'Das nossas casas' situa melhor que 'Do nosso condomínio'. Exemplo: 'Das nossas casas, uns 20 minutos de trilha até a Praia do *Madeiro*, de mar calmo.' | Se couber, troque 'de mar calmo' por 'onde é comum ver golfinhos'. É um fato do guia e dá mais vontade de salvar. | O Madeiro pela trilha saiu em 07/12, há exatamente 14 dias. Confirme que nenhum outro story ou post recente repetiu esse tema e que o cartão não é a mesma mídia de outro story de hoje."
+    "Redator de stories: dica-de-pipa · \"Em Pipa, a *maré* manda no roteiro: algumas passagens entre praias só abrem na maré baixa. Confira a tábua antes de sair.\"",
+    "Revisor (rodada 1): REPROVOU — Story (cartão): o texto tem 22 palavras, e o limite do cartão só de texto é de 6 a 18. Corte para uma ideia só. Opção 1: \"Em Pipa, a *maré* manda no roteiro: confira a tábua antes de sair.\" (13 palavras). Opção 2: \"Em Pipa, algumas passagens entre praias só abrem na *maré* baixa.\" (11 palavras). Mantenha uma ênfase só, sem emoji e sem caixa alta.",
+    "Redator reescreveu: \"Em Pipa, a *maré* manda no roteiro: confira a tábua antes de sair.\"",
+    "Revisor (rodada 2): aprovou — obs.: 'Confira a tábua' pode soar vago para quem não conhece o termo. Sugestão: 'Em Pipa, a *maré* manda no roteiro: confira a tábua das marés antes de sair.' (15 palavras, dentro do limite). | Às 7h já sai a tábua de marés automática. Se este story avulso também falar de maré, o assunto se repete no mesmo dia. Vale publicá-lo longe das 7h, ou ligar os dois com algo como 'a tábua de hoje está no story das 7h'."
    ],
-   "previa": "relatorios/previas/2026-12-21/story-1100.jpg"
+   "previa": "relatorios/previas/2026-12-22/story-1100.jpg"
+  },
+  {
+   "tipo": "contagem",
+   "porque": "A 5 dias do fim do ano, com o Réveillon esgotado, a janela livre de 04 a 14/01 da Casa Azul vira convite para as férias de janeiro, e o tipo ainda não saiu hoje.",
+   "midia": "cartao",
+   "rotulo": "Férias de janeiro em Pipa",
+   "texto": "Réveillon esgotado, mas a Casa Azul tem *janela livre* de 04 a 14/01. Chama no WhatsApp: (84) 99111-8864.",
+   "horario": "15:30",
+   "ata": [
+    "Redator de stories: contagem · \"Réveillon esgotado, mas janeiro ainda tem *casa livre*: Casa Azul de 04 a 14/01. Chama no WhatsApp (84) 99111-8864.\"}\"",
+    "Revisor (rodada 1): REPROVOU — Story (texto do cartão): o texto termina com os caracteres soltos `\"}` depois de '99111-8864.'. Eles apareceriam no cartão como lixo de formatação. Corrija para terminar em '99111-8864.' sem aspas nem chave. | Story (cartão): o texto tem cerca de 19 palavras, contando '(84)' e '99111-8864', e o limite do cartão é 6 a 18. Enxugue, por exemplo assim: 'Réveillon esgotado, mas a Casa Azul tem *janela livre* de 04 a 14/01. Chama no WhatsApp: (84) 99111-8864.' Outra opção: tire 'mas janeiro ainda tem'.",
+    "Redator reescreveu: \"Réveillon esgotado, mas a Casa Azul tem *janela livre* de 04 a 14/01. Chama no WhatsApp: (84) 99111-8864.\"",
+    "Revisor (rodada 2): aprovou — obs.: O cartão tem 18 palavras, no limite máximo, e mistura três ideias: Réveillon esgotado, janela da Casa Azul e o WhatsApp. A estratégia pede uma ideia por cartão. Uma versão mais limpa: \"Réveillon esgotou. A Casa Azul ainda tem *janela* de 04 a 14/01\". O WhatsApp pode ir como link ou sticker do story. | Troque \"janela livre\" por \"ainda livre\" ou \"ainda tem janela\". O calendário recomenda esse tom, porque a disponibilidade muda rápido. | Para quem não conhece o perfil, vale situar o lugar: \"a Casa Azul, em Pipa\" ou \"nossa Casa Azul em Pipa\". | O pilar está marcado como \"story: contagem\", mas o conteúdo é de disponibilidade. Ajuste o rótulo para não confundir o rodízio de tipos do dia (nunca o mesmo tipo duas vezes). | Se couber, cite o gancho de turma da Azul, que é o que mais rende segundo o analista: \"3 suítes para 6 pessoas\" ou \"para casais viajando juntos\". Isso já ajuda a vender a janela."
+   ],
+   "previa": "relatorios/previas/2026-12-22/story-1530.jpg"
   },
   {
    "tipo": "disponibilidade",
-   "porque": "Janeiro está a 3 semanas e a Casa Frida tem janela livre curta de 03 a 07/01; ontem o story de venda foi da Casa Azul e o post das 18h é da Terracota, então a Frida equilibra.",
-   "midia": "frida-piscina.jpg",
+   "porque": "Às 20h o público planeja as férias e a Casa Frida tem a janela de 20 a 22/01 ainda livre, que nenhum story de hoje cobre, com mídia nova.",
+   "midia": "frida-deck.jpg",
    "rotulo": "",
-   "texto": "Ainda *livre* 03–07/01: diárias a partir de R$ 1.000. Chama no WhatsApp",
-   "horario": "15:30",
-   "ata": [
-    "Redator de stories: disponibilidade · \"Casa Frida *livre* de 03 a 07/01: diárias a partir de R$ 1.000. Chama no WhatsApp.\"",
-    "Revisor (rodada 1): REPROVOU — Story, forma: o texto tem cerca de 16 palavras ('Casa Frida *livre* de 03 a 07/01: diárias a partir de R$ 1.000. Chama no WhatsApp.'). Como a mídia é foto e não cartão, o limite é de 12 palavras. Corte o nome da casa, que o selo já mostra pelo arquivo frida-piscina.jpg. Sugestão com 12 palavras, uma ênfase só, preço exato do calendário com o período ao lado e CTA permitido: 'Ainda *livre* de 03 a 07/01: diária a partir de R$ 1.000. Chama no WhatsApp' (se contar '03 a 07/01' como três palavras, troque por '03–07/01').",
-    "Redator reescreveu: \"Ainda *livre* 03–07/01: diárias a partir de R$ 1.000. Chama no WhatsApp\"",
-    "Revisor (rodada 2): aprovou — obs.: O texto está no limite de 12 palavras e tem muitos números (datas e preço). Para leitura em 3 segundos, uma opção mais limpa é: \"Ainda *livre* de 3 a 7 de janeiro, a partir de R$ 1.000\", deixando o \"Chama no WhatsApp\" para o botão ou o adesivo de link. | Se o story não tiver adesivo de link ou o número na tela, vale incluir o (84) 99111-8864. Quem vê o story avulso não tem legenda para encontrar o contato. | Os aprendizados pedem confirmar com o anfitrião antes de cada post de venda. Como a disponibilidade muda rápido, confira de novo a janela da Frida de 03/01 a 07/01 no Stays antes de publicar. | O texto não diz onde a casa fica. O selo mostra a Casa Frida, mas um toque como \"em Pipa\" ajudaria quem não conhece o perfil, se couber no limite de palavras."
-   ],
-   "previa": "relatorios/previas/2026-12-21/story-1530.jpg"
-  },
-  {
-   "tipo": "pergunta",
-   "porque": "Às 20h, com o dia já cheio de dicas e vendas, uma pergunta leve sobre a viagem dos sonhos puxa conversa e mantém o perfil presente, em cartão para não repetir mídia nem tipo de hoje.",
-   "midia": "cartao",
-   "rotulo": "Pergunta para você",
-   "texto": "Se você acordasse em Pipa amanhã, começava o dia na *piscina* ou na praia? Responde aqui no story",
+   "texto": "*Ainda livre* 20–22/01: diárias a partir de R$ 1.000, chama no WhatsApp",
    "horario": "20:00",
    "ata": [
-    "Redator de stories: pergunta · \"Se você acordasse em Pipa amanhã, começava o dia na *piscina* ou na praia? Responde aqui no story\"",
-    "Revisor (rodada 1): aprovou — obs.: No registro de 'Se você acordasse… começava', a forma 'começaria' é a mais correta no condicional. 'Começava' é coloquial e aceitável, mas vale trocar para evitar ruído: 'Se você acordasse em Pipa amanhã, começaria o dia na *piscina* ou na praia?' | 'Responde aqui no story' supõe uma caixinha de pergunta ou enquete, e o cartão tipográfico não tem isso. Se o story sair sem figurinha de enquete, troque por 'Me conta por mensagem' ou simplesmente tire a frase. A pergunta se sustenta sozinha e o texto fica mais curto, com 14 palavras. | Para amarrar com as casas sem vender, use a pergunta como gancho para um story seguinte mostrando uma piscina de uma das casas, com uma casa e mídia diferentes das já usadas hoje."
+    "Redator de stories: disponibilidade · \"Casa Frida *livre* 20–22/01, diárias a partir de R$ 1.000. Chama no WhatsApp\"",
+    "Revisor (rodada 1): REPROVOU — Story, forma: o texto tem 13 palavras (Casa / Frida / livre / 20–22/01 / diárias / a / partir / de / R$ / 1.000 / Chama / no / WhatsApp), e o limite do story é 12. Corte uma ou mais palavras. Como o selo com o nome da casa entra sozinho pela foto frida-deck.jpg, dá para tirar 'Casa Frida'. Sugestão com 12 palavras, mantendo data, preço exato e chamada: '*Ainda livre* 20–22/01: diárias a partir de R$ 1.000, chama no WhatsApp'.",
+    "Redator reescreveu: \"*Ainda livre* 20–22/01: diárias a partir de R$ 1.000, chama no WhatsApp\"",
+    "Revisor (rodada 2): aprovou — obs.: Antes de publicar, confirme com o anfitrião que a janela de 20 a 22/01 da Frida continua livre. O analista pediu essa checagem, e a janela tem só 2 noites, então pode fechar a qualquer momento. | Pontuação: troque a vírgula antes de 'chama' por ponto ou travessão. Exemplo: '*Ainda livre* 20–22/01: diárias a partir de R$ 1.000. Chama no WhatsApp'. Fica com 12 palavras, dentro do limite. | O texto não diz o que tem na imagem. Se couber, troque 'diárias' por algo que puxe o deck e a piscina da foto, sem passar de 12 palavras. Exemplo: '*Ainda livre* 20–22/01 · a partir de R$ 1.000 · chama no WhatsApp'. | Avalie colocar o número (84) 99111-8864 ou um link de WhatsApp no story. Quem vê só o story não tem o contato à mão."
    ],
-   "previa": "relatorios/previas/2026-12-21/story-2000.jpg"
+   "previa": "relatorios/previas/2026-12-22/story-2000.jpg"
   }
  ]
 }
