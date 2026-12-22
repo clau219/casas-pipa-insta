@@ -67,7 +67,8 @@
     "relatorios/previas/2026-12-22/post-1230-05.jpg",
     "relatorios/previas/2026-12-22/post-1230-06.jpg",
     "relatorios/previas/2026-12-22/post-1230-07.jpg"
-   ]
+   ],
+   "campanha": "Réveillon na Casa Terracota"
   },
   "18:00": {
    "slot": "18:00",
@@ -78,29 +79,24 @@
     "gancho": "Sua turma na *virada* em Pipa",
     "cenas": [
      {
-      "midia": "terracota-deck-mata.jpg",
+      "midia": "terracota-sala-cozinha.jpg",
       "texto": "",
       "segundos": 2.5
      },
      {
-      "midia": "terracota-entrada.jpg",
+      "midia": "terracota-cobogo.jpg",
       "texto": "",
-      "segundos": 2.0
+      "segundos": 2
      },
      {
-      "midia": "terracota-sala-cozinha.jpg",
+      "midia": "terracota-deck-mata.jpg",
       "texto": "",
-      "segundos": 2.0
-     },
-     {
-      "midia": "terracota-cozinha-piscina.jpg",
-      "texto": "",
-      "segundos": 2.0
+      "segundos": 2.2
      },
      {
       "midia": "terracota-suite-deck.jpg",
       "texto": "",
-      "segundos": 2.0
+      "segundos": 2
      },
      {
       "midia": "terracota-varanda-gourmet.jpg",
@@ -120,7 +116,7 @@
     ]
    },
    "story": {
-    "midia": "terracota-deck-mata.jpg",
+    "midia": "terracota-sala-cozinha.jpg",
     "texto": "Sua turma na *virada*: Casa Terracota livre de 27/12 a 03/01"
    },
    "ata": [
@@ -133,9 +129,9 @@
     "relatorios/previas/2026-12-22/post-1800-03.jpg",
     "relatorios/previas/2026-12-22/post-1800-04.jpg",
     "relatorios/previas/2026-12-22/post-1800-05.jpg",
-    "relatorios/previas/2026-12-22/post-1800-06.jpg",
-    "relatorios/previas/2026-12-22/post-1800-07.jpg"
-   ]
+    "relatorios/previas/2026-12-22/post-1800-06.jpg"
+   ],
+   "campanha": "Réveillon na Casa Terracota"
   }
  }
 }

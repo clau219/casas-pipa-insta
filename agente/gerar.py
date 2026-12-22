@@ -111,11 +111,16 @@ def _extra_do_slot(slot, salvos):
     """O post das 12h30 é o 'extra' do dia: tema, pilar e mídias diferentes do das 18h."""
     if slot != "12:30":
         return ""
+    from . import campanha
     from .estrategista import pauta_de_hoje
     outro = (salvos.get("18:00") or {}).get("post")
     pauta = pauta_de_hoje()
     sobre = (f"gancho \"{outro['gancho']}\", mídias {[c['midia'] for c in outro['cenas']]}" if outro
              else (f"pauta \"{pauta['tema']}\"" if pauta else "ainda não definido"))
+    if campanha.ativa():
+        p = campanha.pauta("12:30")
+        return (f"Este é o POST DAS 12h30 da campanha; o outro sai às 18h00 ({sobre}). Tema deste: \"{p['tema']}\" "
+                f"(grupo de imagens: {p['casa']}). Use capa e ângulo diferentes do das 18h.\n")
     return ("Este é o POST DAS 12h30, o primeiro dos dois posts de feed de hoje (o outro sai às 18h00: "
             f"{sobre}). Faça um post com TEMA, PILAR e MÍDIAS diferentes do das 18h. Bom horário para Pipa "
             "(pilares Viver Pipa ou Segredo local) e para conteúdo leve de salvar/compartilhar.\n")
@@ -177,7 +182,9 @@ def _plano_da_manha(historico, slot):
     hoje = agora().date().isoformat()
     if any(h.get("do_plano") == f"{hoje} {slot}" for h in historico):
         return None  # já saiu (ex.: execução manual): a equipe faz outro
-    return _salvos_hoje().get(slot)
+    from .campanha import vencido
+    plano = _salvos_hoje().get(slot)
+    return None if vencido(plano) else plano  # casa alugada: a equipe faz outro
 
 
 def _montar_manha(historico, pedido=""):

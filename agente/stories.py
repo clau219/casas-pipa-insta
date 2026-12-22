@@ -123,6 +123,9 @@ Planeje o story."""
     existentes = {c["arquivo"] for c in catalogo}
     if st["midia"] not in existentes:
         st["midia"] = "cartao"
+    from . import campanha
+    if campanha.ativa():
+        st["campanha"] = campanha.dados()["nome"]
     return st, catalogo
 
 
@@ -199,6 +202,9 @@ def _do_plano(hora):
     if any(h.get("slot") == f"{dia['data']} {hr}" for h in ler_json(HISTORICO, [])):
         return None  # este horário já saiu (ex.: execução manual): planeja na hora
     st = next((x for x in dia["stories"] if x.get("horario") == hr and x.get("texto") and not x.get("erro")), None)
+    from .campanha import vencido
+    if vencido(st):
+        return None  # casa alugada: planeja outro na hora
     return ({k: v for k, v in st.items() if k != "previa"}, hr) if st else None
 
 

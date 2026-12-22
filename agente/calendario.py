@@ -159,6 +159,7 @@ def texto():
         _cache = (f"(calendário indisponível hoje: {cal['erro']}. NÃO fale de datas livres nem de preços; "
                   "use \"chama no WhatsApp para consultar\".)")
         return _cache
+    sem_preco = (ler_json(DADOS / "disponibilidade.json") or {}).get("sem_preco", [])
     linhas = [f"Disponibilidade lida AO VIVO do sistema de reservas hoje ({_d(cal['hoje'])}); diárias da tabela "
               "oficial para reserva direta (por noite, sem taxa de limpeza na reserva direta; mínimo 2 noites)."]
     for casa, info in cal["casas"].items():
@@ -173,6 +174,8 @@ def texto():
             if promo:
                 v = promo.get("valor")
                 preco = f"COM VALOR PROMOCIONAL ({'R$ ' + str(v) + ' por noite' if v else 'valor não divulgado: não cite número'})"
+            if any(x["casa"] == casa and x["periodo"] in p["periodo"] for x in sem_preco):
+                preco = "não cite preço: o valor é passado no WhatsApp"
             linhas.append(f"  - {p['periodo']}: {sit}, {preco}")
         prox = info["janelas"][:8]
         promo_datas = [(ini, fim_p) for nome, ini, fim_p in PERIODOS
@@ -182,6 +185,9 @@ def texto():
             e, s = date.fromisoformat(j["entrada"]), date.fromisoformat(j["saida"])
             if any(e < fim_p and s > ini for ini, fim_p in promo_datas):
                 return "inclui período com valor promocional: não cite número"
+            if any(x["casa"] == casa and x["periodo"] == nome and e < fim_p and s > ini
+                   for x in sem_preco for nome, ini, fim_p in PERIODOS):
+                return "não cite preço"
             return f"a partir de {_r(j['diaria_min'])}"
         if prox:
             linhas.append("  - Próximas janelas livres: " + "; ".join(

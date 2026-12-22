@@ -86,6 +86,9 @@ def planejar_semana():
 
 
 def pauta_de_hoje():
+    from . import campanha
+    if campanha.ativa():
+        return campanha.pauta()
     pauta = ler_json(PAUTA)
     if not pauta:
         return None

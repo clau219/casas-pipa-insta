@@ -35,6 +35,9 @@ def contexto_marca():
     apr = DADOS / "aprendizados.md"
     if apr.exists():
         partes.append("=== APRENDIZADOS DO ANALISTA (últimas semanas) ===\n" + apr.read_text(encoding="utf-8"))
+    from .campanha import texto as campanha
+    if campanha():
+        partes.append(campanha())
     return "\n\n".join(partes)
 
 

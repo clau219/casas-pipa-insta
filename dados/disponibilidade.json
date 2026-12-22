@@ -16,5 +16,12 @@
    "saida": "2027-01-03",
    "motivo": "Réveillon reservado (anfitrião, 07/12/2026)"
   }
+ ],
+ "sem_preco": [
+  {
+   "casa": "casa-terracota",
+   "periodo": "Réveillon",
+   "motivo": "valor passado no WhatsApp"
+  }
  ]
 }
