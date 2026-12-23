@@ -2448,5 +2448,17 @@
   ],
   "media_id": "17959984794343069",
   "slot": "2026-12-23 09:00"
+ },
+ {
+  "data": "2026-12-23T11:02:54.903835-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: pergunta",
+  "gancho": "Terracota livre no Réveillon em *Pipa*, 27/12 a 03/01. Quantos vêm?",
+  "midias": [
+   "terracota-sala-cozinha.jpg"
+  ],
+  "media_id": "18107573138441862",
+  "slot": "2026-12-23 11:00"
  }
 ]
