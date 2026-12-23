@@ -2351,10 +2351,7 @@
    "terracota-varanda-gourmet.jpg"
   ],
   "media_id": "18041503457909412",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-22T15:32:56.942567-03:00",
@@ -2367,10 +2364,7 @@
   ],
   "media_id": "17983925748164581",
   "slot": "2026-12-22 15:30",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-22T18:04:26.920338-03:00",
@@ -2491,7 +2485,11 @@
   ],
   "media_id": "17886152568651757",
   "permalink": "https://www.instagram.com/reel/DhS94BYvc_O/",
-  "do_plano": "2026-12-23 12:30"
+  "do_plano": "2026-12-23 12:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-23T12:38:35.597629-03:00",
@@ -2502,7 +2500,11 @@
   "midias": [
    "terracota-varanda-gourmet.jpg"
   ],
-  "media_id": "18017171061000693"
+  "media_id": "18017171061000693",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-23T15:39:18.919006-03:00",
@@ -2514,6 +2516,40 @@
    "cartao"
   ],
   "media_id": "17922077235552758",
-  "slot": "2026-12-23 15:30"
+  "slot": "2026-12-23 15:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
+ },
+ {
+  "data": "2026-12-23T18:09:59.086064-03:00",
+  "tipo": "post",
+  "formato": "reels",
+  "pilar": "Cabe a sua turma",
+  "gancho": "A casa que junta a *turma*",
+  "legenda": "Na Casa Terracota ninguém fica isolado 🧡\n\nSala, cozinha e varanda gourmet formam um ambiente só, de pé-direito alto e aberto para a piscina. Quem está na bancada da cozinha conversa com quem está no sofá, e quem está na água ouve tudo. Na varanda, a mesa é para 8.\n\nNo fim de tarde, a luz atravessa o",
+  "midias": [
+   "terracota-sala-integrada.jpg",
+   "terracota-varanda-gourmet.jpg",
+   "terracota-jardim.jpg",
+   "terracota-sala.jpg",
+   "terracota-entrada.jpg",
+   "terracota-sala-cozinha.jpg"
+  ],
+  "media_id": "18292006015292085",
+  "permalink": "https://www.instagram.com/reel/DhTj1H1Rh_I/",
+  "do_plano": "2026-12-23 18:00"
+ },
+ {
+  "data": "2026-12-23T18:10:17.884224-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story",
+  "gancho": "Post novo no *feed*: vem ver",
+  "midias": [
+   "terracota-sala-integrada.jpg"
+  ],
+  "media_id": "18117898064522778"
  }
 ]
