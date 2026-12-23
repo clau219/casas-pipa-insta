@@ -1,57 +1,71 @@
 {
- "data": "2026-12-22",
+ "data": "2026-12-23",
  "stories": [
   {
-   "tipo": "detalhe-da-casa",
-   "porque": "Story da manhã sem repetir tipo nem mídia de hoje (marés) e de ontem (bom-dia, dica, disponibilidade, pergunta); mostra o cobogó da Terracota, casa ainda sem destaque, sem competir com o post da Azul às 18h.",
-   "midia": "terracota-cobogo.jpg",
+   "tipo": "bom-dia",
+   "porque": "Manhã de 23/12, a 4 dias da entrada: um bom dia com a Terracota livre no Réveillon mantém a campanha presente, com tipo e mídia que ainda não saíram hoje.",
+   "midia": "terracota-deck-mata.jpg",
    "rotulo": "",
-   "texto": "O *cobogó* terracota deixa a luz de Pipa entrar na casa",
+   "texto": "Bom dia! Réveillon em Pipa: Casa Terracota *livre*, 27/12 a 03/01",
+   "campanha": "Réveillon na Casa Terracota (27/12 a 03/01)",
    "horario": "09:00",
    "ata": [
-    "Redator de stories: detalhe-da-casa · \"O *cobogó* terracota deixa a luz de Pipa entrar na casa\"",
-    "Revisor (rodada 1): aprovou — obs.: Ângulo opcional: um texto mais sensorial e curto pode render mais no story, por exemplo \"Fim de tarde atrás do *cobogó*\" (5 palavras). Só use essa versão se a foto mostrar de fato luz de fim de tarde; a descrição do catálogo não diz o horário. | Como a Terracota vem com engajamento zerado (aprendizado 7), vale usar este story para puxar a janela livre de 10/01 a 16/01 num story seguinte de disponibilidade. Não precisa ser neste: aqui o tipo é detalhe da casa."
+    "Redator de stories: bom-dia · \"Bom dia de Pipa. Réveillon na Casa Terracota, *livre* de 27/12 a 03/01\"",
+    "Revisor (rodada 1): REPROVOU — Story (texto de tela): o texto tem 13 palavras (Bom / dia / de / Pipa / Réveillon / na / Casa / Terracota / livre / de / 27/12 / a / 03/01), e o limite para story com foto é 12. Corte pelo menos uma palavra e mantenha Réveillon, Pipa, Casa Terracota, livre e as datas. Sugestão com 11 palavras: \"Bom dia! Réveillon em Pipa: Casa Terracota *livre*, 27/12 a 03/01\".",
+    "Redator reescreveu: \"Bom dia! Réveillon em Pipa: Casa Terracota *livre*, 27/12 a 03/01\"",
+    "Revisor (rodada 2): aprovou — obs.: O story não tem chamada para ação. Se couber no limite de 12 palavras, troque a abertura para fechar com o WhatsApp, por exemplo: \"Réveillon em Pipa: Casa Terracota *livre*, 27/12 a 03/01. Chama no WhatsApp\". Isso dá 12 palavras, mas tira o \"Bom dia\". Outra opção é manter o texto e garantir que o sticker ou link do WhatsApp entre no story. | O texto não conversa com a foto do deck de frente para a mata. Uma alternativa que liga o bom dia à imagem: \"Bom dia do deck: Réveillon em Pipa *livre*, 27/12 a 03/01\". Só funciona se o selo da Casa Terracota aparecer, o que acontece sozinho pelo nome do arquivo. | Para variar o ângulo ao longo do dia de campanha, avalie usar em outro story um pacote autorizado, sempre com o número de noites (ex.: \"4 noites com a virada por R$ 8.000\"). Neste bom dia não é obrigatório."
    ],
-   "previa": "relatorios/previas/2026-12-22/story-0900.jpg"
+   "previa": "relatorios/previas/2026-12-23/story-0900.jpg"
   },
   {
-   "tipo": "disponibilidade",
-   "porque": "Foco total: alugar a Casa Terracota no Réveillon (pedido do anfitrião, 22/12).",
-   "midia": "terracota-varanda-gourmet.jpg",
+   "tipo": "pergunta",
+   "porque": "Campanha do Réveillon: pergunta sobre a turma convida a responder o story e mostra que a Terracota está livre, sem repetir tipo nem mídia dos stories de hoje.",
+   "midia": "terracota-sala-cozinha.jpg",
    "rotulo": "",
-   "texto": "Casa Terracota ainda *livre* no Réveillon: 27/12 a 03/01, em Pipa",
+   "texto": "Terracota livre no Réveillon em *Pipa*, 27/12 a 03/01. Quantos vêm?",
+   "campanha": "Réveillon na Casa Terracota (27/12 a 03/01)",
    "horario": "11:00",
    "ata": [
-    "Escrito à mão a pedido do anfitrião (22/12)."
+    "Redator de stories: pergunta · \"Réveillon em Pipa: quantos *amigos* na sua turma? A Casa Terracota, livre de 27/12 a 03/01, cabe 7. Responda aqui\"",
+    "Revisor (rodada 1): REPROVOU — Story, forma: o texto tem cerca de 20 palavras, e o limite para story com foto é 12. Encurte para no máximo 12 palavras. Sugestão (12 palavras): \"Réveillon em *Pipa*: Casa Terracota livre, 27/12 a 03/01. Chama no WhatsApp\". | Story, chamada para ação: \"Responda aqui\" não está entre as chamadas permitidas (\"chama no WhatsApp\", \"link na bio\", \"salva para a sua próxima viagem\"). A campanha também exige fechar pelo WhatsApp (84) 99111-8864. Troque por \"Chama no WhatsApp\". | Story, português: \"A Casa Terracota […] cabe 7\" está incorreto e não diz 7 o quê. Use \"cabem até 7 pessoas\" ou, se a frase couber no limite de 12 palavras, \"para até 7 pessoas\".",
+    "Redator reescreveu: \"Réveillon em *Pipa*: quantos na sua turma? Casa para até 7. Chama no WhatsApp\"",
+    "Revisor (rodada 2): REPROVOU — Story, forma: o texto tem 14 palavras ('Réveillon em *Pipa*: quantos na sua turma? Casa para até 7. Chama no WhatsApp'), e o limite de story com foto é 12. Corte para no máximo 12 palavras. | Story, campanha ativa: a campanha exige dizer em texto claro que a Casa Terracota está livre no Réveillon e dar as datas (27/12 a 03/01). O texto não diz 'livre' nem traz as datas, e a pergunta solta não informa que há casa disponível. Sugestão de reescrita, com 11 palavras: 'Terracota livre no Réveillon em *Pipa*, 27/12 a 03/01. Quantos vêm?'. Se quiser manter a capacidade: 'Réveillon em *Pipa*: livre de 27/12 a 03/01, até 7 pessoas'. O WhatsApp pode ir num sticker de link ou de texto, fora da contagem da frase.",
+    "Redator reescreveu: \"Terracota livre no Réveillon em *Pipa*, 27/12 a 03/01. Quantos vêm?\"",
+    "Revisor (rodada 3): aprovou — obs.: Story: troque 'Terracota' por 'Casa Terracota' para cumprir a campanha ('a Casa Terracota está livre'). Quem não conhece a marca pode não ligar o nome à casa só pelo selo. Exemplo com 12 palavras: 'Casa Terracota livre no Réveillon em *Pipa*, 27/12 a 03/01. Quantos vêm?' | Story: a pergunta 'Quantos vêm?' ganharia força com a capacidade ('Cabem até 7. Quem vem?'), mas aí o texto passa de 12 palavras. Se fizer isso, corte as datas para a legenda ou para o sticker. | Story: se a ferramenta permitir, adicione o sticker de link ou de WhatsApp (84) 99111-8864, já que o objetivo único da campanha é fechar pelo WhatsApp."
    ],
-   "previa": "relatorios/previas/2026-12-22/story-1100.jpg",
-   "campanha": "Réveillon na Casa Terracota (27/12 a 03/01)"
+   "previa": "relatorios/previas/2026-12-23/story-1100.jpg"
   },
   {
    "tipo": "detalhe-da-casa",
-   "porque": "Foco total: alugar a Casa Terracota no Réveillon (pedido do anfitrião, 22/12).",
-   "midia": "terracota-deck-pergolado.jpg",
+   "porque": "Story da tarde da campanha do Réveillon: mostra a suíte que abre direto para o deck e a mata, ângulo ainda não usado hoje nem ontem, com datas.",
+   "midia": "terracota-suite-deck.jpg",
    "rotulo": "",
-   "texto": "Réveillon em Pipa, casa para 7: *4 noites* por R$ 8.000 ou *7 noites* por R$ 14.000",
+   "texto": "Réveillon em Pipa: Casa Terracota livre, 27/12 a 03/01, com *deck*",
+   "campanha": "Réveillon na Casa Terracota (27/12 a 03/01)",
    "horario": "15:30",
    "ata": [
-    "Escrito à mão a pedido do anfitrião (22/12)."
+    "Redator de stories: detalhe-da-casa · \"Réveillon em Pipa: suítes da Casa Terracota abrem para o *deck*. Livre de 27/12 a 03/01\"",
+    "Revisor (rodada 1): REPROVOU — Story (texto): tem 16 palavras, e o limite para story com foto é 12 (regra 4). Corte para no máximo 12 palavras, mantendo Réveillon em Pipa, Casa Terracota, livre e as datas. Duas opções: 'Casa Terracota livre no *Réveillon* em Pipa: 27/12 a 03/01' (10 palavras) ou 'Réveillon em Pipa: Casa Terracota livre, 27/12 a 03/01, com *deck*' (11 palavras).",
+    "Redator reescreveu: \"Réveillon em Pipa: Casa Terracota livre, 27/12 a 03/01, com *deck*\"",
+    "Revisor (rodada 2): aprovou — obs.: O final 'com *deck*' soa solto e pouco atraente para quem não conhece a casa. Sugestão dentro de 12 palavras: 'Réveillon em Pipa: Casa Terracota livre, suíte com *deck* na mata' (as datas podem ir para outro story). Outra opção é manter as datas e trocar o final por 'suíte abre para o *deck*'. | A campanha permite citar um ou dois pacotes nos stories. Se couber em outro story do dia, use por exemplo '7 noites por R$ 14.000', sempre com o número de noites. | Não há chamada para o WhatsApp (84) 99111-8864 no texto. Confirme se o story já leva a cartela ou o link automático; se não levar, vale um sticker de link. | A foto é horizontal (1600x900) e o story é vertical. Confira se o recorte mantém visíveis a porta de vidro e o deck, porque é o que o texto destaca."
    ],
-   "previa": "relatorios/previas/2026-12-22/story-1530.jpg",
-   "campanha": "Réveillon na Casa Terracota (27/12 a 03/01)"
+   "previa": "relatorios/previas/2026-12-23/story-1530.jpg"
   },
   {
    "tipo": "contagem",
-   "porque": "Foco total: alugar a Casa Terracota no Réveillon (pedido do anfitrião, 22/12).",
+   "porque": "A virada está a poucos dias e a Casa Terracota é a prioridade nº 1; o cartão de contagem fecha o dia com o prazo e o WhatsApp, sem repetir os preços do cartão de ontem.",
    "midia": "cartao",
-   "rotulo": "Réveillon em Pipa",
-   "texto": "Réveillon na Casa Terracota: *4 noites* R$ 8.000, *5 noites* R$ 10.000, *6 noites* R$ 12.000, *7 noites* R$ 14.000",
+   "rotulo": "Contagem para o Réveillon",
+   "texto": "Réveillon em Pipa: a Casa Terracota está *livre* de 27/12 a 03/01. Chama no WhatsApp (84) 99111-8864.",
+   "campanha": "Réveillon na Casa Terracota (27/12 a 03/01)",
    "horario": "20:00",
    "ata": [
-    "Escrito à mão a pedido do anfitrião (22/12)."
+    "Redator de stories: contagem · \"Faltam poucos dias para o Réveillon em Pipa. A Casa Terracota segue *livre*, de 27/12 a 03/01. Chama no WhatsApp (84) 99111-8864.}\"",
+    "Revisor (rodada 1): REPROVOU — Story (cartão): o texto tem cerca de 22 palavras, acima do limite de 6 a 18 para cartão só de texto. Corte a abertura 'Faltam poucos dias para' ou encurte o resto. Sugestão com 17 palavras: 'Réveillon em Pipa: a Casa Terracota está *livre* de 27/12 a 03/01. Chama no WhatsApp (84) 99111-8864.' | Story (cartão): há um '}' solto no fim do texto ('…99111-8864.}'). Ele apareceria na tela. Remova o caractere.",
+    "Redator reescreveu: \"Réveillon em Pipa: a Casa Terracota está *livre* de 27/12 a 03/01. Chama no WhatsApp (84) 99111-8864.\"",
+    "Revisor (rodada 2): aprovou — obs.: O story está marcado como 'contagem', mas não conta nada. Se quiser manter o tipo, use um fato do calendário, por exemplo 'Faltam 8 dias para a virada em Pipa' (hoje é 23/12). Mantenha o total do cartão em até 18 palavras; hoje ele tem 17. | A campanha prevê um ou dois pacotes nos stories, sempre com o número de noites. Para caber no limite de 18 palavras, troque parte do texto por um pacote exato. Exemplo: 'Réveillon em Pipa na Casa Terracota, *livre*: 4 noites por R$ 8.000. WhatsApp (84) 99111-8864.' Se fizer isso, cite as datas (27/12 a 03/01) em outro story do dia. | Na semana, a campanha deixa claro que a virada (31/12) precisa estar incluída e que a casa recebe até 7 pessoas. Vale incluir esse ângulo em outro story do dia, para variar o argumento."
    ],
-   "previa": "relatorios/previas/2026-12-22/story-2000.jpg",
-   "campanha": "Réveillon na Casa Terracota (27/12 a 03/01)"
+   "previa": "relatorios/previas/2026-12-23/story-2000.jpg"
   }
  ]
 }

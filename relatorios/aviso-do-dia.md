@@ -1,112 +1,40 @@
-## Programação de hoje — terça, 22/12/2026
+## Programação de hoje — quarta, 23/12/2026
 
 | Horário | O quê |
 |---|---|
-| 07h00 | Story · Tábua de marés: alta 02h34 (2,19 m) · baixa 08h32 (0,36 m) · alta 14h57 (2,31 m) · baixa 21h06 (0,19 m) |
-| 09h00 | Story · Detalhe da casa: "O cobogó terracota deixa a luz de Pipa entrar na casa" |
-| 11h00 | Story · Dica de pipa: "Em Pipa, a maré manda no roteiro: confira a tábua antes de sair." |
-| **12h30** | **Reels** — "Pipa na maré baixa" + story do post (pronto e aprovado, prévia abaixo) |
-| 15h30 | Story · Contagem: "Réveillon esgotado, mas a Casa Azul tem janela livre de 04 a 14/01. Chama no WhatsApp: (84) 99111-8864." |
-| **18h00** | **Reels** — "Três suítes, uma piscina para todos" + story do post (pronto e aprovado, prévia abaixo) |
-| 20h00 | Story · Disponibilidade: "Ainda livre 20–22/01: diárias a partir de R$ 1.000, chama no WhatsApp" |
+| 07h00 | Story · Tábua de marés: alta 03h29 (2,27 m) · baixa 09h23 (0,28 m) · alta 15h49 (2,42 m) · baixa 22h01 (0,08 m) |
+| 09h00 | Story · Bom dia: "Bom dia! Réveillon em Pipa: Casa Terracota livre, 27/12 a 03/01" |
+| 11h00 | Story · Pergunta: "Terracota livre no Réveillon em Pipa, 27/12 a 03/01. Quantos vêm?" |
+| **12h30** | **Post** (montado na hora pela equipe) + story do post |
+| 15h30 | Story · Detalhe da casa: "Réveillon em Pipa: Casa Terracota livre, 27/12 a 03/01, com deck" |
+| **18h00** | **Reels · Casa Terracota** — "A casa que junta a turma" + story do post (montado na hora) |
+| 20h00 | Story · Contagem: "Réveillon em Pipa: a Casa Terracota está livre de 27/12 a 03/01. Chama no WhatsApp (84) 99111-8864." |
 
 ### Prévia dos stories
 
 | 07h00 | 09h00 | 11h00 | 15h30 | 20h00 |
 |---|---|---|---|---|
-| <img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-22/mares.jpg" width="200"> | <img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-22/story-0900.jpg" width="200"> | <img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-22/story-1100.jpg" width="200"> | <img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-22/story-1530.jpg" width="200"> | <img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-22/story-2000.jpg" width="200"> |
+| <img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-23/mares.jpg" width="200"> | <img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-23/story-0900.jpg" width="200"> | <img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-23/story-1100.jpg" width="200"> | <img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-23/story-1530.jpg" width="200"> | <img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-23/story-2000.jpg" width="200"> |
 
-### Post das 12h30
+**Tema do post das 18h:** Na Casa Terracota, sala, cozinha e varanda gourmet são um ambiente só, aberto para a piscina, para reunir até 7 pessoas que gostam de cozinhar e de mesa cheia; e são 3 suítes.
 
-**Capa e cenas do Reels (a última imagem é o story):**
-
-<img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-22/post-1230-01.jpg" width="150"> <img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-22/post-1230-02.jpg" width="150"> <img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-22/post-1230-03.jpg" width="150"> <img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-22/post-1230-04.jpg" width="150"> <img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-22/post-1230-05.jpg" width="150"> <img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-22/post-1230-06.jpg" width="150"> <img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-22/post-1230-07.jpg" width="150"> <img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-22/post-1230-08.jpg" width="150">
-
-**Legenda:**
-
-> Em Pipa, quem monta o roteiro é a maré 🌊
-> 
-> Na maré baixa, as pedras aparecem e passagens que estavam debaixo d'água ficam livres. É assim que se chega a pé da Praia do Centro (a praia da vila, de onde saem os barcos) até a Baía dos Golfinhos, a enseada cercada de falésias onde os golfinhos costumam aparecer perto da areia. Pela areia, só na maré baixa.
-> 
-> Dica de anfitrião: antes de sair, confira a tábua das marés e programe a praia pelo horário dela. Todo dia de manhã a gente posta a tábua de Pipa nos stories.
-> 
-> E para descansar entre uma maré e outra, nossas casas ficam no Condomínio Pipa Natureza. A Casa Terracota ainda tem janela livre de 10 a 16/01, com diárias a partir de R$ 1.056. Chama no WhatsApp: (84) 99111-8864.
-> 
-> Salva para a sua próxima viagem e manda para quem vai com você ☀️
-
-> #pipa #praiadapipa #pipabrasil #riograndedonorte #tibaudosul #nordeste #feriasemfamilia
-
-**Story junto com o post:** "Post novo no feed: vem ver"
-
-**Por quê:** A maré é o segredo prático de Pipa que todo viajante precisa saber; o tema é inédito no feed, bom de salvar, e as férias de janeiro estão a poucos dias.
-
-<details><summary>Ata da agência</summary>
-
-- Estrategista: post extra do dia; redator decidiu
-- Redator: reels · "O que a *maré baixa* revela em Pipa"
-- Revisor (rodada 1): REPROVOU — Gancho: 'O que a *maré baixa* revela em Pipa' tem 8 palavras, e o limite é de 3 a 7. Corrija para, por exemplo, 'O que a *maré baixa* revela' (5 palavras) ou 'Pipa na *maré baixa*' (4 palavras). Mantenha uma ênfase só.
-- Redator reescreveu: "Pipa na *maré baixa*"
-- Revisor (rodada 2): REPROVOU — LEGENDA x IMAGENS (regra 3): o 4º parágrafo diz 'E na volta, piscina e sombra nas nossas casas', mas nenhuma das 7 cenas mostra piscina ou casa. Todas são paisagens de Pipa do banco de imagens. 'Sombra' também não aparece nos DADOS. Correção: tire a piscina e a sombra do texto e faça a ponte sem citar o que não aparece. Exemplo: 'E para descansar entre uma maré e outra, nossas casas ficam no Condomínio Pipa Natureza. A Casa Terracota ainda tem janela livre de 10 a 16/01, com diárias a partir de R$ 1.056. Chama no WhatsApp: (84) 99111-8864.' Outra saída é trocar o post por um carrossel que tenha uma foto da piscina da Terracota (aí pode manter a piscina, mas sem 'sombra').
-- Redator reescreveu: "Pipa na *maré baixa*"
-- Revisor (rodada 3): aprovou — obs.: Duração: as cenas somam 16 s, acima da faixa de 7 a 15 s da estratégia. Corte 1 s, por exemplo deixando a cena 1 (drone das piscinas entre pedras) com 2,0 s em vez de 3,0 s. | Gancho: 'Pipa na *maré baixa*' está correto, mas é genérico. O analista aponta que temas concretos rendem mais. Uma opção mais específica, apoiada no GUIA: 'O caminho que só abre na *maré baixa*' (7 palavras). | Story: 'Post novo no *feed*: vem ver' é genérico e lembra o 'venha conferir' que evitamos. Sugestão: 'Em Pipa, a *maré* escolhe a praia' ou 'Tem caminho que só abre na *maré baixa*', que conversam com o drone das piscinas entre pedras. | Legenda: 'as pedras aparecem' não está literalmente no GUIA, embora as imagens mostrem isso. Se quiser ficar 100% colado ao GUIA, use 'várias praias e passagens só ficam livres na maré baixa'. | Repetição: o analista pede que nenhum tema se repita em 14 dias, contando também o meio-dia. Confira se 'maré' já saiu recentemente. As falésias aparecem em 3 das 7 cenas, e falésias foi tema repetido em 12, 16 e 20/12. | Janela da Terracota (10 a 16/01): o analista pede confirmação com o anfitrião antes de cada post. Confirme se ela continua livre no dia da publicação ou troque 'ainda tem janela livre' por 'consulte a janela de 10 a 16/01'.
-- Diretor de arte (rodada 3): pediu ajustes, nota 5/10 — cena 5 e cena 6: a mesma imagem da falésia com casas no topo aparece duas vezes (o vídeo falesia-alta e o baia-golfinhos-areia-falesia-commons.jpg mostra o mesmo quadro). Trocar a cena 6 por praia-do-amor-do-alto-2-commons.jpg ou falesia-verde-praia-em-curva-e-mar-azul-pexels-30911921.jpg. | cena 5: a foto é de falésia seca com casas e entulho de pedras, sem graça e fora do tema 'maré baixa'. Trocar por video-de-drone-visto-de-cima-ondas-baten-pexels-20613459.mp4 (ondas nas pedras escuras e areia clara, mantém o tema). | cena 4: o céu azul liso ocupa metade do quadro e a foto não mostra maré baixa de forma clara (reflexo ok, mas é horizontal esticada). Aceitável, mas melhor trocar por praia-de-pipa-vista-do-alto-da-falesia-m-pexels-27237395.jpg (vertical) para dar ritmo. | cena 7: foto cinzenta, enevoada e de baixo contraste, fecha o Reels sem brilho e não mostra piscinas naturais como o nome diz. Trocar por video-de-drone-praia-de-pipa-em-curva-co-pexels-20613564.mp4 (mar azul-turquesa, recifes) como final forte. | cenas 1 e 2: são quase o mesmo plano (mesmo voo, recife e mar verde) em sequência, parecendo repetição. Manter a cena 1 como capa e trocar a cena 2 por video-de-drone-ondas-sobre-o-recife-e-ma-pexels-28892005-t15.mp4 ou aproveitar a cena 3 logo depois para variar. | cena 3 (vídeo recife): legenda de crédito 'Imagens: Andre Dantas / Pexels' encosta no recife escuro e fica pouco legível sobre a rocha; sugestão de gosto, não reprova. | story: a foto é a mesma da capa do Reels, o que é coerente, mas o texto 'Post novo no feed: vem ver' fica sem ver nesta prévia; conferir que o texto está legível sobre a foto verde, sem encostar na borda.
-- Redator reescreveu: "Pipa na *maré baixa*"
-- Revisor (rodada 4): aprovou — obs.: Duração: as cenas somam 15,5 s, acima do teto de 15 s da estratégia. A cena 1 tem 3,0 s, acima da faixa de 1,5 a 2,5 s por cena. Sugestão: baixar a cena 1 para 2,5 s, o que fecha em 15 s. | Gancho x imagens: só as cenas 1 (piscinas entre pedras) e 2 (Chapadão na maré baixa) mostram maré baixa com clareza. As cenas 4, 5, 6 e 7 são praia, falésia e ondas sem relação visível com a maré. Para a história ficar mais coesa, troque uma ou duas delas por outro trecho de maré baixa, se houver no catálogo, ou coloque as de maré baixa no início e no fim. | Story: 'Post novo no *feed*: vem ver' é genérico e não diz o tema. Melhor algo que se entenda sozinho e combine com o vídeo das pedras, ex.: 'Em Pipa, a *maré* escolhe a praia'. Vale também usar no story uma mídia diferente da capa do Reels, para não repetir a mesma imagem no dia. | Repetição: os aprendizados apontam temas repetidos (falésias em 12, 16 e 20/12). Este post usa muitas imagens de falésia e de drone do mesmo voo. Confira se 'maré' ou 'maré baixa' não saiu nos últimos 14 dias, incluindo os posts do meio-dia, e se essas mesmas mídias de drone não foram usadas há pouco. | Legenda: 'as pedras aparecem e passagens que estavam debaixo d'água ficam livres' vai um pouco além do guia, que fala só em passagens livres na maré baixa. Fica mais seguro escrever 'várias praias e passagens só ficam livres na maré baixa'. | Legenda: a Terracota está zerada nos aprendizados, e o ângulo de turma funcionou melhor. Pode valer 'cabem 7 pessoas, 3 suítes' junto da janela de 10 a 16/01. Confirme essa janela com o anfitrião antes de publicar, como pedem os aprendizados.
-- Diretor de arte (rodada 4): NÃO aprovou, mas é a última rodada: segue com aviso, nota 5/10 — cena 5: a imagem está com dupla exposição, a falésia da cena 4 sobreposta às pedras e ao céu, e o crédito fica duplicado e ilegível ('Imagens: Ivett M / Pexels' misturado com outro). Parece erro de render e repete o quadro da cena 4. Corrigir a transição/renderização para mostrar só video-de-drone-visto-de-cima-ondas-baten-pexels-20613459.mp4, ou trocar por video-de-drone-ondas-quebrando-sobre-ped-pexels-28892002.mp4. | cena 6: é uma foto aérea vertical de pedras escuras e musgo, quase abstrata, sem mar azul nem horizonte e com pouca leitura de Pipa. Fica pesada e escura entre cenas luminosas. Trocar por video-de-drone-ondas-sobre-o-recife-e-ma-pexels-28892005-t15.mp4 ou praia-do-amor-do-alto-2-commons.jpg. | cenas 1 e 2 da sequência visual: a capa (cena 1) e o início do vídeo repetem o mesmo plano, com pequena variação do mesmo voo. Reduzir a duração da cena 1 ou trocar o enquadramento para o Reels não parecer travado no começo. | cena 2: o crédito 'Luciajimena1990 / Wikimedia Commons' está sobre rocha escura e fica pouco legível, e a foto parece horizontal esticada, de baixa qualidade. Sugestão: trocar por piscinas-naturais-praia-do-amor-commons.jpg se quiser algo mais nítido. | cena 5 e 4: a falésia da cena 4 aparece de novo na cena 5 (no render com sobreposição), então a sequência parece repetida. Depois de corrigir a cena 5, conferir que não sobra o quadro da cena 4.
-
-</details>
-
-### Post das 18h00
-
-**Capa e cenas do Reels (a última imagem é o story):**
-
-<img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-22/post-1800-01.jpg" width="150"> <img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-22/post-1800-02.jpg" width="150"> <img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-22/post-1800-03.jpg" width="150"> <img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-22/post-1800-04.jpg" width="150"> <img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-22/post-1800-05.jpg" width="150"> <img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-22/post-1800-06.jpg" width="150"> <img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-22/post-1800-07.jpg" width="150"> <img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-22/post-1800-08.jpg" width="150">
-
-**Legenda:**
-
-> Viajar em turma é ótimo. Dividir banheiro, nem tanto. 😅
-> 
-> Na Casa Azul são 3 suítes, cada uma com banheiro privativo e ar-condicionado. Duas camas de casal e duas de solteiro: cabem até 6 pessoas, com privacidade para cada um.
-> 
-> E quando todo mundo sai do quarto, o encontro é lá fora: piscina privativa cercada de jardim, varanda com mesa ao ar livre e churrasqueira para fechar o dia juntos. A casa fica no Condomínio Pipa Natureza, com uma trilha de cerca de 20 minutos até a Praia do Madeiro, de mar calmo.
-> 
-> Ainda livre de 04/01 a 14/01, diárias a partir de R$ 1.000 (reserva direta, sem taxa de limpeza, mínimo de 2 noites). A agenda muda rápido: chama no WhatsApp (84) 99111-8864 ☀️
-> 
-> Com quem você dividiria essa casa? Marca a sua turma aqui.
-
-> #pipa #praiadapipa #casadetemporada #casacompiscina #riograndedonorte #nordeste #tibaudosul
-
-**Story junto com o post:** "Post novo no feed: vem ver"
-
-**Por quê:** Repete o ângulo de privacidade da turma que funcionou na Casa Azul, agora com gancho curto, capa luminosa e mídias pouco usadas (sala, banheiro, suítes), e vende a janela livre de 04 a 14/01, daqui a cerca de duas semanas.
-
-<details><summary>Ata da agência</summary>
-
-- Estrategista: pauta do dia — Casa Azul para casais viajando juntos: 3 suítes, cada uma com seu banheiro e ar-condicionado, e piscina privativa cercada de jardim.
-- Redator: reels · "Cada casal com seu *banheiro*"
-- Revisor (rodada 1): REPROVOU — Legenda e hashtags estão vazias. A estratégia exige chamada para ação ("chama no WhatsApp (84) 99111-8864", "link na bio" ou "salva para a sua próxima viagem") e 5 a 8 hashtags. Escreva a legenda só com fatos da Casa Azul: 3 suítes, cada uma com banheiro privativo e ar-condicionado; 2 camas de casal e 2 de solteiro; até 6 pessoas; piscina privativa e jardim. Como o pilar é "Cabe a sua turma", inclua uma janela livre com preço exato do calendário, por exemplo "de 04/01 a 14/01, diárias a partir de R$ 1.000". Use só um "a partir de" e feche com o WhatsApp. Sugestão de hashtags: #pipa #praiadapipa #casadetemporada #casacompiscina #riograndedonorte #nordeste.
-- Redator reescreveu: "Cada casal com seu *banheiro*"
-- Revisor (rodada 2): aprovou — obs.: Legenda: cita 'varanda com mesa ao ar livre e churrasqueira', mas nenhuma cena mostra varanda ou churrasqueira. Se houver foto delas no catálogo da Casa Azul, troque a sala ou o jardim por ela. Se não houver, encurte para 'piscina privativa cercada de jardim para juntar todo mundo no fim do dia'. | Ordem das cenas: o gancho fala de banheiro, e o banheiro só aparece na 5ª cena. Vale subir a sequência suíte, banheiro, suíte para logo depois da capa (piscina, suíte 1, banheiro, suíte 3, suíte 2, sala, jardim). Assim a promessa da capa é cumprida nos primeiros segundos. | Gancho: 'Cada casal com seu *banheiro*' funciona, mas o ângulo é próximo de 'Seis amigos, três suítes', que já saiu. Se quiser marcar a diferença, teste 'Três suítes, *zero* fila no banheiro'. Ainda é de turma, mas é um ângulo novo. | Story: 'Post novo no *feed*: vem ver' é genérico e repete a foto da capa. Um texto com a ideia do post, como 'Um banheiro para cada *casal*' sobre azul-suite-1.jpg ou azul-banheiro.jpg, dá mais motivo para tocar. | Legenda: a janela 04/01 a 14/01 começa em cerca de 2 semanas e o analista pediu para confirmá-la com o anfitrião antes de publicar. Confira no calendário do dia antes de soltar.
-- Diretor de arte (rodada 2): pediu ajustes, nota 4/10 — cena 5 (azul-banheiro.jpg): a foto é uma dupla exposição, o quarto sobreposto ao banheiro, com tom rosado e marca d'água. Parece um defeito. Trocar por azul-suite-2.jpg, que já está na cena 6, e tirar a cena 6 duplicada, ou usar azul-cozinha.jpg. | cena 6 (azul-suite-2.jpg): é o banheiro laranja, bonito, mas a ordem está invertida em relação ao arquivo. Se a cena 5 for removida, ela passa a ser a única do banheiro. Manter. | capa/cena 1 (azul-piscina.jpg): a piscina é a mesma imagem da capa e do story, então a sequência começa repetida. A foto é escura, de fim de tarde, com a água esverdeada e o painel areia ocupando um terço do quadro. Trocar a capa por azul-piscina-jardim.jpg ou azul-fachada.jpg, mais luminosas, e manter azul-piscina.jpg só no story. | gancho 'Cada casal com seu banheiro': a frase promete banheiro, mas a capa mostra a piscina e o banheiro só aparece na cena 5 ou 6. Trocar o gancho por algo que combine com a foto, como 'Piscina, sombra e *silêncio*', ou colocar o banheiro na capa. | cena 2 (azul-sala.jpg): a foto é torta e inclinada, com o sofá preto grande em primeiro plano e uma bandeja vermelha cortada no canto. Trocar por azul-sala-estar.jpg ou azul-cozinha.jpg. | cena 3 (azul-suite-1.jpg) e cena 4 (azul-suite-3.jpg): são duas suítes quase iguais, com cama amarela e piso cinza, e a repetição enfraquece o ritmo. Manter só uma, azul-suite-3.jpg, e usar o espaço para azul-varanda.jpg. | cena 7 (azul-jardim.jpg): a imagem é um quarto com a cama branca e não o jardim. A cena fecha o Reels de forma fraca. Trocar por azul-piscina-jardim.jpg ou azul-varanda.jpg para um fechamento externo. | story (azul-piscina.jpg): o cartão areia cobre a parte inferior da foto, mas o texto está legível. É aceitável. Depois de trocar a capa, o story pode manter a foto da piscina.
-- Redator reescreveu: "Cada um na sua suíte, todos na *piscina*"
-- Revisor (rodada 3): REPROVOU — Gancho fora do limite: 'Cada um na sua suíte, todos na *piscina*' tem 8 palavras. O máximo é 7. Encurte e mantenha uma única ênfase, por exemplo: 'Três suítes, uma *piscina* para todos' (6 palavras) ou 'Cada um na sua suíte, todos *juntos*' (7 palavras).
-- Redator reescreveu: "Três suítes, uma *piscina* para todos"
-- Revisor (rodada 4): aprovou — obs.: Legenda, 3º parágrafo: a churrasqueira é citada, mas nenhuma cena a mostra. Se azul-varanda.jpg não deixar a churrasqueira visível, tire a menção ou troque por algo que aparece no vídeo (a mesa ao ar livre ao lado da piscina). | Legenda, 2º parágrafo: 'com privacidade para cada um' não fecha bem, porque a suíte 3 tem 2 camas de solteiro (duas pessoas dividem o quarto). Sugestão: 'com privacidade para cada casal' ou 'cada quarto com seu banheiro'. | Story: o texto 'Post novo no *feed*: vem ver' é genérico e não conversa com a foto da piscina. Algo como 'Três suítes e uma *piscina* para a turma' combina mais com a imagem e dá motivo para tocar. | Story: usa a mesma foto da capa do Reels (azul-piscina-jardim.jpg). Para variar o dia, considere azul-varanda.jpg no story. | Cena 5 (azul-banheiro.jpg, 1,5 s): o banheiro sozinho é a imagem mais fraca do vídeo. Se quiser um ritmo mais 'turma', pode encurtar ou tirar a cena e manter o foco em suítes, piscina e varanda. | Legenda: como a janela de 04 a 14/01 começa em menos de 2 semanas, vale confirmar com o anfitrião, no dia da publicação, que ela continua livre (recomendação do analista).
-- Diretor de arte (rodada 4): NÃO aprovou, mas é a última rodada: segue com aviso, nota 5/10 — cena 1 (azul-piscina-jardim.jpg): é a mesma foto da capa, então o Reels abre repetido. Trocar a cena 1 por azul-fachada.jpg ou azul-varanda.jpg (ou usar azul-piscina.jpg só se estiver clara). | cena 5 (azul-banheiro.jpg): o arquivo mostra a mesma suíte amarela da cena 4 (azul-suite-3.jpg), foto repetida. Trocar por azul-sala-estar.jpg ou remover a cena. | cena 2 (azul-sala.jpg): foto torta e inclinada, com sofá preto enorme em primeiro plano e bandeja vermelha cortada no canto. Trocar por azul-sala-estar.jpg, como já pedido. | cena 3 (azul-cozinha.jpg): foto inclinada e com luz fria de lâmpada fluorescente, sem graça. Trocar por azul-sala-jantar.jpg ou cortar, deixando o ritmo mais curto. | gancho 'Três suítes, uma piscina para todos': a capa mostra só a piscina e a casa, mas o Reels tem poucas suítes distintas e a sequência é interna e escura. Reordenar com a área externa (azul-fachada.jpg, azul-varanda.jpg) no meio e fechar com azul-suite-2.jpg para dar ritmo. | sequência: cenas 2 a 6 são quase todas interiores com luz artificial e fria, sem respiro externo. Intercalar azul-varanda.jpg depois da cozinha e usar azul-fachada.jpg como fechamento externo. | story: foto igual à capa do Reels, repetindo imagem. Trocar por azul-piscina.jpg ou azul-fachada.jpg, mantendo o texto no cartão, que está legível.
-
-</details>
+**Por quê:** A Terracota zerou nos últimos posts. O analista pediu capa nova e ângulo de turma: sai a varanda gourmet (14 usos) e entram fotos com 0 ou 1 uso. Serve à janela de 10 a 16/01. Na legenda: diárias a partir de R$ 1.056, ainda livre, chamar no WhatsApp.
 
 **Foco da semana:** Vender as janelas livres de janeiro com ganchos de turma e de experiência, que renderam mais que ganchos de data. A Frida (03 a 07/01) e a Azul (04 a 14/01) são as mais urgentes, e a semana serve também para recuperar a Terracota com capas novas. O Réveillon esgotou e fica fora do feed; um único post de Pipa traz um tema concreto e inédito: a trilha do condomínio ao Madeiro.
 
+Post das 12h30 e 18h00 ainda vai ser montado pela equipe na hora (sem prévia).
+
 Não gostou de algo? Me avise antes do horário, ou apague a entrada em `dados/post-hoje.json` / `dados/stories-hoje.json` para a equipe refazer na hora.
 
-### O que saiu ontem (21/12)
-- 07:03 · Story (mares): "Marés de hoje: alta 01h38 (2,09 m) · baixa 07h40 (0,46 m) · alta 14h02 (2,19 m) · baixa 20h12 (0,34 m)"
-- 09:02 · Story (bom-dia): "Bom dia de Pipa: segunda começa melhor com piscina e jardim"
-- 11:02 · Story (dica-de-pipa): "Do nosso condomínio, 20 minutos de trilha até a Praia do Madeiro, de mar calmo."
-- 12:39 · Reels: "Onde a lagoa encontra o mar" — [ver](https://www.instagram.com/reel/DhN0XejB7g-/)
-- 12:39 · Story (story): "Post novo no feed: vem ver"
-- 15:32 · Story (disponibilidade): "Ainda livre 03–07/01: diárias a partir de R$ 1.000. Chama no WhatsApp"
-- 20:02 · Story (pergunta): "Se você acordasse em Pipa amanhã, começava o dia na piscina ou na praia? Responde aqui no story"
+### O que saiu ontem (22/12)
+- 07:02 · Story (mares): "Marés de hoje: alta 02h34 (2,19 m) · baixa 08h32 (0,36 m) · alta 14h57 (2,31 m) · baixa 21h06 (0,19 m)"
+- 09:02 · Story (detalhe-da-casa): "O cobogó terracota deixa a luz de Pipa entrar na casa"
+- 11:03 · Story (disponibilidade): "Casa Terracota ainda livre no Réveillon: 27/12 a 03/01, em Pipa"
+- 12:36 · Reels: "Réveillon em Pipa: casa livre" — [ver](https://www.instagram.com/reel/DhQY3CUx-i9/)
+- 12:36 · Story (story): "Réveillon em Pipa: a Casa Terracota está livre. Chama no WhatsApp"
+- 15:32 · Story (detalhe-da-casa): "Réveillon em Pipa, casa para 7: 4 noites por R$ 8.000 ou 7 noites por R$ 14.000"
+- 18:04 · Reels: "Sua turma na virada em Pipa" — [ver](https://www.instagram.com/reel/DhQ-ZjYNWIH/)
+- 18:04 · Story (story): "Sua turma na virada: Casa Terracota livre de 27/12 a 03/01"
+- 20:03 · Story (contagem): "Réveillon na Casa Terracota: 4 noites R$ 8.000, 5 noites R$ 10.000, 6 noites R$ 12.000, 7 noites R$ 14.000"
 
 Para pedir um post específico hoje: Actions → Instagram diário → Run workflow → campo "pedido".
