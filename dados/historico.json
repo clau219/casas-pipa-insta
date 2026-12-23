@@ -2277,10 +2277,7 @@
   ],
   "media_id": "18085555079718746",
   "slot": "2026-12-21 20:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-22T07:02:44.736086-03:00",
@@ -2293,10 +2290,7 @@
   ],
   "media_id": "18123142157013319",
   "slot": "2026-12-22 07:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-22T09:02:52.854077-03:00",
@@ -2309,10 +2303,7 @@
   ],
   "media_id": "18139276580506637",
   "slot": "2026-12-22 09:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-22T11:03:13.015776-03:00",
@@ -2325,10 +2316,7 @@
   ],
   "media_id": "17963915859279621",
   "slot": "2026-12-22 11:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-22T12:36:22.358236-03:00",
@@ -2349,7 +2337,7 @@
   "permalink": "https://www.instagram.com/reel/DhQY3CUx-i9/",
   "do_plano": "2026-12-22 12:30",
   "metricas": {
-   "curtidas": 1,
+   "curtidas": 2,
    "comentarios": 0
   }
  },
@@ -2400,7 +2388,11 @@
   ],
   "media_id": "17920518579503257",
   "permalink": "https://www.instagram.com/reel/DhQ-ZjYNWIH/",
-  "do_plano": "2026-12-22 18:00"
+  "do_plano": "2026-12-22 18:00",
+  "metricas": {
+   "curtidas": 2,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-22T18:04:43.625586-03:00",
@@ -2411,7 +2403,11 @@
   "midias": [
    "terracota-sala-cozinha.jpg"
   ],
-  "media_id": "18446193763196404"
+  "media_id": "18446193763196404",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-22T20:03:29.474389-03:00",
@@ -2423,7 +2419,11 @@
    "cartao"
   ],
   "media_id": "18136767814877482",
-  "slot": "2026-12-22 20:00"
+  "slot": "2026-12-22 20:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-23T07:29:04.652495-03:00",
@@ -2435,7 +2435,11 @@
    "tabua-de-mares"
   ],
   "media_id": "17933990520449065",
-  "slot": "2026-12-23 07:00"
+  "slot": "2026-12-23 07:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-23T09:02:59.596260-03:00",
@@ -2447,7 +2451,11 @@
    "terracota-deck-mata.jpg"
   ],
   "media_id": "17959984794343069",
-  "slot": "2026-12-23 09:00"
+  "slot": "2026-12-23 09:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-23T11:02:54.903835-03:00",
@@ -2459,6 +2467,41 @@
    "terracota-sala-cozinha.jpg"
   ],
   "media_id": "18107573138441862",
-  "slot": "2026-12-23 11:00"
+  "slot": "2026-12-23 11:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
+ },
+ {
+  "data": "2026-12-23T12:38:26.121489-03:00",
+  "tipo": "post",
+  "formato": "reels",
+  "pilar": "Prova prática (campanha Réveillon na Casa Terracota)",
+  "gancho": "Sete pessoas, três suítes, uma *virada*",
+  "legenda": "Réveillon em Pipa com a turma toda junta, e cada um no seu canto na hora de dormir. 🌙\n\nA Casa Terracota está livre de 27/12 a 03/01. Quem dorme onde:\n• Suíte 1: cama de casal e sofá-cama\n• Suíte 2: 2 camas de solteiro\n• Suíte 3: 2 camas de solteiro\n\nAs três suítes têm banheiro privativo e ar-condici",
+  "midias": [
+   "terracota-deck-mata.jpg",
+   "terracota-suite-deck.jpg",
+   "terracota-suite-deck-2.jpg",
+   "terracota-suite-armario.jpg",
+   "terracota-banheiro.jpg",
+   "terracota-deck-pergolado.jpg",
+   "terracota-jardim.jpg"
+  ],
+  "media_id": "17886152568651757",
+  "permalink": "https://www.instagram.com/reel/DhS94BYvc_O/",
+  "do_plano": "2026-12-23 12:30"
+ },
+ {
+  "data": "2026-12-23T12:38:35.597629-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story",
+  "gancho": "Réveillon em Pipa: a Casa Terracota está *livre*. Chama no WhatsApp",
+  "midias": [
+   "terracota-varanda-gourmet.jpg"
+  ],
+  "media_id": "18017171061000693"
  }
 ]

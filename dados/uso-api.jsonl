@@ -672,3 +672,12 @@
 {"quando": "2026-12-23T10:37:29", "quem": "revisor", "modelo": "claude-opus-5-5", "entrada": 2903, "cache_lido": 13279, "cache_gravado": 0, "saida": 2664, "usd": 0.0675}
 {"quando": "2026-12-23T10:37:44", "quem": "redator", "modelo": "claude-opus-5-5", "entrada": 24618, "cache_lido": 14111, "cache_gravado": 0, "saida": 1852, "usd": 0.1383}
 {"quando": "2026-12-23T10:38:04", "quem": "revisor", "modelo": "claude-opus-5-5", "entrada": 2806, "cache_lido": 13279, "cache_gravado": 0, "saida": 2173, "usd": 0.0573}
+{"quando": "2026-12-23T15:32:46", "quem": "redator", "modelo": "claude-opus-5-5", "entrada": 22929, "cache_lido": 0, "cache_gravado": 14111, "saida": 2216, "usd": 0.2066}
+{"quando": "2026-12-23T15:33:06", "quem": "revisor", "modelo": "claude-opus-5-5", "entrada": 2990, "cache_lido": 0, "cache_gravado": 13279, "saida": 2281, "usd": 0.124}
+{"quando": "2026-12-23T15:33:21", "quem": "redator", "modelo": "claude-opus-5-5", "entrada": 24410, "cache_lido": 14111, "cache_gravado": 0, "saida": 1808, "usd": 0.1366}
+{"quando": "2026-12-23T15:33:41", "quem": "revisor", "modelo": "claude-opus-5-5", "entrada": 2907, "cache_lido": 13279, "cache_gravado": 0, "saida": 2195, "usd": 0.0582}
+{"quando": "2026-12-23T15:33:54", "quem": "redator", "modelo": "claude-opus-5-5", "entrada": 24343, "cache_lido": 14111, "cache_gravado": 0, "saida": 1699, "usd": 0.1342}
+{"quando": "2026-12-23T15:34:14", "quem": "revisor", "modelo": "claude-opus-5-5", "entrada": 2994, "cache_lido": 13279, "cache_gravado": 0, "saida": 2272, "usd": 0.0601}
+{"quando": "2026-12-23T15:34:28", "quem": "redator", "modelo": "claude-opus-5-5", "entrada": 24386, "cache_lido": 14111, "cache_gravado": 0, "saida": 1709, "usd": 0.1345}
+{"quando": "2026-12-23T15:34:47", "quem": "revisor", "modelo": "claude-opus-5-5", "entrada": 2993, "cache_lido": 13279, "cache_gravado": 0, "saida": 1928, "usd": 0.0532}
+{"quando": "2026-12-23T15:35:56", "quem": "diretor de arte", "modelo": "claude-sonnet-5-5", "entrada": 18564, "cache_lido": 0, "cache_gravado": 0, "saida": 757, "usd": 0.0447}
