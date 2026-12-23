@@ -2436,5 +2436,17 @@
   ],
   "media_id": "17933990520449065",
   "slot": "2026-12-23 07:00"
+ },
+ {
+  "data": "2026-12-23T09:02:59.596260-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: bom-dia",
+  "gancho": "Bom dia! Réveillon em Pipa: Casa Terracota *livre*, 27/12 a 03/01",
+  "midias": [
+   "terracota-deck-mata.jpg"
+  ],
+  "media_id": "17959984794343069",
+  "slot": "2026-12-23 09:00"
  }
 ]
