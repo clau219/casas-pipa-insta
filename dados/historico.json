@@ -2503,5 +2503,17 @@
    "terracota-varanda-gourmet.jpg"
   ],
   "media_id": "18017171061000693"
+ },
+ {
+  "data": "2026-12-23T15:39:18.919006-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: dica-de-pipa",
+  "gancho": "Em Pipa, a *maré* manda no roteiro: algumas passagens entre praias só abrem na maré baixa.",
+  "midias": [
+   "cartao"
+  ],
+  "media_id": "17922077235552758",
+  "slot": "2026-12-23 15:30"
  }
 ]
