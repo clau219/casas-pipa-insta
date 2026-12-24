@@ -2486,10 +2486,7 @@
    "terracota-varanda-gourmet.jpg"
   ],
   "media_id": "18017171061000693",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-23T15:39:18.919006-03:00",
@@ -2502,10 +2499,7 @@
   ],
   "media_id": "17922077235552758",
   "slot": "2026-12-23 15:30",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-23T18:09:59.086064-03:00",
@@ -2627,7 +2621,11 @@
   ],
   "media_id": "18121228196015310",
   "permalink": "https://www.instagram.com/reel/DhVifRJBmmj/",
-  "do_plano": "2026-12-24 12:30"
+  "do_plano": "2026-12-24 12:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-24T12:37:50.726192-03:00",
@@ -2638,7 +2636,11 @@
   "midias": [
    "video-de-drone-falesias-vermelhas-em-cur-pexels-28892004-t17.mp4"
   ],
-  "media_id": "17916554502605582"
+  "media_id": "17916554502605582",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-24T15:33:06.221727-03:00",
@@ -2650,6 +2652,41 @@
    "cartao"
   ],
   "media_id": "18136780882862151",
-  "slot": "2026-12-24 15:30"
+  "slot": "2026-12-24 15:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
+ },
+ {
+  "data": "2026-12-24T18:04:50.946598-03:00",
+  "tipo": "post",
+  "formato": "reels",
+  "pilar": "Segredo local",
+  "gancho": "Do nosso condomínio à Praia do *Madeiro*",
+  "legenda": "Pouca gente sabe, mas do nosso condomínio dá para ir a pé até a praia 🌴\n\nA Praia do Madeiro é uma das praias de Pipa (RN). Tem mar mais calmo, bom para banho e para aprender surf, e é comum ver golfinhos por lá.\n\nDo fim da rua do bosque, no Condomínio Pipa Natureza, uma trilha de cerca de 20 minutos",
+  "midias": [
+   "pontinha-do-madeiro-commons.jpg",
+   "madeiro-visto-do-santuario-commons.jpg",
+   "madeiro-coqueiro-falesia-commons.jpg",
+   "trilha-praia-do-madeiro-commons.jpg",
+   "falesia-verde-tibau-para-pipa-commons.jpg",
+   "ponta-do-madeiro-mar-verde-commons.jpg",
+   "mata-da-pipa-falesia-vertical-commons.jpg"
+  ],
+  "media_id": "17984537684922860",
+  "permalink": "https://www.instagram.com/reel/DhWICe_KVVW/",
+  "do_plano": "2026-12-24 18:00"
+ },
+ {
+  "data": "2026-12-24T18:04:59.810904-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story",
+  "gancho": "Post novo no *feed*: vem ver",
+  "midias": [
+   "pontinha-do-madeiro-commons.jpg"
+  ],
+  "media_id": "18175452262464227"
  }
 ]
