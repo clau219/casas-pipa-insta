@@ -2688,5 +2688,17 @@
    "pontinha-do-madeiro-commons.jpg"
   ],
   "media_id": "18175452262464227"
+ },
+ {
+  "data": "2026-12-24T20:02:29.068105-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: pergunta",
+  "gancho": "Se a trilha das nossas casas até a Praia do *Madeiro* fosse amanhã, com quem você iria?",
+  "midias": [
+   "cartao"
+  ],
+  "media_id": "18081196694468636",
+  "slot": "2026-12-24 20:00"
  }
 ]
