@@ -1,137 +1,174 @@
 {
- "data": "2026-12-22",
+ "data": "2026-12-24",
  "posts": {
-  "12:30": {
-   "slot": "12:30",
-   "pilar": "Réveillon na Terracota",
-   "porque": "Foco total: alugar a Casa Terracota no Réveillon (pedido do anfitrião, 22/12).",
-   "post": {
-    "formato": "reels",
-    "gancho": "Réveillon em Pipa: casa *livre*",
-    "cenas": [
-     {
-      "midia": "terracota-varanda-gourmet.jpg",
-      "texto": "",
-      "segundos": 2.5
-     },
-     {
-      "midia": "terracota-jardim.jpg",
-      "texto": "",
-      "segundos": 2.0
-     },
-     {
-      "midia": "terracota-cozinha.jpg",
-      "texto": "",
-      "segundos": 2.0
-     },
-     {
-      "midia": "terracota-sala-integrada.jpg",
-      "texto": "",
-      "segundos": 2.0
-     },
-     {
-      "midia": "terracota-deck-pergolado.jpg",
-      "texto": "",
-      "segundos": 2.0
-     },
-     {
-      "midia": "terracota-cobogo.jpg",
-      "texto": "",
-      "segundos": 2.0
-     }
-    ],
-    "legenda": "Ainda sem lugar para a virada? A Casa Terracota está livre no Réveillon em Pipa, de 27/12 a 03/01. ✨\n\nÉ a casa inteira só para o seu grupo, até 7 pessoas:\n• 3 suítes com ar-condicionado\n• Piscina privativa\n• Varanda gourmet com mesa para 8, do lado da piscina\n• Cozinha completa e deck de madeira de frente para a mata\n\nFica no Condomínio Pipa Natureza, com uma trilha de cerca de 20 minutos até a Praia do Madeiro.\n\nReserva direta com o anfitrião:\n• 7 noites: R$ 14.000\n• 6 noites: R$ 12.000\n• 5 noites: R$ 10.000\n• 4 noites: R$ 8.000\nVocê escolhe as datas entre 27/12 e 03/01, com a virada incluída. Sem taxa de limpeza.\n\nChama no WhatsApp: (84) 99111-8864. E marca aqui quem passaria a virada com você 🧡",
-    "hashtags": [
-     "#reveillonempipa",
-     "#pipa",
-     "#praiadapipa",
-     "#reveillon2027",
-     "#casadetemporada",
-     "#casacompiscina",
-     "#tibaudosul"
-    ]
-   },
-   "story": {
-    "midia": "terracota-varanda-gourmet.jpg",
-    "texto": "Réveillon em Pipa: a Casa Terracota está *livre*. Chama no WhatsApp"
-   },
-   "ata": [
-    "Escrito à mão a pedido do anfitrião (22/12): foco no Réveillon da Casa Terracota."
-   ],
-   "gerado_em": "2026-12-22T09:58:00.215367-03:00",
-   "previas": [
-    "relatorios/previas/2026-12-22/post-1230-01.jpg",
-    "relatorios/previas/2026-12-22/post-1230-02.jpg",
-    "relatorios/previas/2026-12-22/post-1230-03.jpg",
-    "relatorios/previas/2026-12-22/post-1230-04.jpg",
-    "relatorios/previas/2026-12-22/post-1230-05.jpg",
-    "relatorios/previas/2026-12-22/post-1230-06.jpg",
-    "relatorios/previas/2026-12-22/post-1230-07.jpg"
-   ],
-   "campanha": "Réveillon na Casa Terracota (27/12 a 03/01)"
-  },
   "18:00": {
-   "slot": "18:00",
-   "pilar": "Réveillon na Terracota",
-   "porque": "Foco total: alugar a Casa Terracota no Réveillon (pedido do anfitrião, 22/12).",
+   "pilar": "Segredo local",
+   "porque": "Na véspera de Natal, um tema concreto e inédito de Pipa, a trilha do condomínio até a Praia do Madeiro, dá vontade de salvar para a próxima viagem e liga a paisagem às casas.",
    "post": {
     "formato": "reels",
-    "gancho": "Sua turma na *virada* em Pipa",
+    "gancho": "Do nosso condomínio à Praia do *Madeiro*",
     "cenas": [
      {
-      "midia": "terracota-sala-cozinha.jpg",
+      "midia": "pontinha-do-madeiro-commons.jpg",
       "texto": "",
       "segundos": 2.5
      },
      {
-      "midia": "terracota-cobogo.jpg",
+      "midia": "madeiro-visto-do-santuario-commons.jpg",
       "texto": "",
-      "segundos": 2
+      "segundos": 2.0
      },
      {
-      "midia": "terracota-deck-mata.jpg",
+      "midia": "madeiro-coqueiro-falesia-commons.jpg",
       "texto": "",
-      "segundos": 2.2
+      "segundos": 2.0
      },
      {
-      "midia": "terracota-suite-deck.jpg",
+      "midia": "trilha-praia-do-madeiro-commons.jpg",
       "texto": "",
-      "segundos": 2
+      "segundos": 2.0
      },
      {
-      "midia": "terracota-varanda-gourmet.jpg",
+      "midia": "falesia-verde-tibau-para-pipa-commons.jpg",
+      "texto": "",
+      "segundos": 2.0
+     },
+     {
+      "midia": "ponta-do-madeiro-mar-verde-commons.jpg",
+      "texto": "",
+      "segundos": 2.0
+     },
+     {
+      "midia": "mata-da-pipa-falesia-vertical-commons.jpg",
       "texto": "",
       "segundos": 2.5
      }
     ],
-    "legenda": "Imagina começar 2027 assim: café no deck, mata na frente e piscina a poucos passos. 🌿\n\nA Casa Terracota, em Pipa (RN), ainda está livre de 27/12 a 03/01. São 3 suítes com ar-condicionado para até 7 pessoas: 1 cama de casal, 4 de solteiro e 1 sofá-cama. A cozinha se abre para a varanda e a piscina, e as suítes que dão para o deck novo acordam olhando para o verde.\n\nO centro de Pipa fica a poucos minutos de carro, e a trilha do condomínio leva à Praia do Madeiro em cerca de 20 minutos.\n\nAceita animais de estimação, com taxa única de R$ 150 por estadia. 🐾\n\nReserva direta:\n• 7 noites: R$ 14.000\n• 6 noites: R$ 12.000\n• 5 noites: R$ 10.000\n• 4 noites: R$ 8.000\nVocê escolhe as datas entre 27/12 e 03/01, com a virada incluída. Sem taxa de limpeza. Chama no WhatsApp (84) 99111-8864.\n\nManda para o grupo que ainda não decidiu a virada.",
+    "legenda": "Pouca gente sabe, mas do nosso condomínio dá para ir a pé até a praia 🌴\n\nA Praia do Madeiro é uma das praias de Pipa (RN). Tem mar mais calmo, bom para banho e para aprender surf, e é comum ver golfinhos por lá.\n\nDo fim da rua do bosque, no Condomínio Pipa Natureza, uma trilha de cerca de 20 minutos leva até a areia. É só pedir ao anfitrião a senha do portão.\n\nDica de anfitrião: confira a tábua das marés antes de sair, porque em Pipa a maré manda no roteiro. E na volta, são só 20 minutinhos de trilha até a casa 😉\n\nAs imagens são paisagens de Pipa (a Praia do Madeiro e o litoral ao redor), não das casas.\n\nA Casa Azul, no mesmo condomínio, ainda está livre de 04 a 14/01, com diárias a partir de R$ 1.000. Chama no WhatsApp: (84) 99111-8864.\n\nFeliz Natal! Salva este post para a sua próxima viagem a Pipa.",
     "hashtags": [
-     "#reveillonempipa",
      "#pipa",
      "#praiadapipa",
-     "#reveillon2027",
-     "#casadetemporada",
-     "#casacompiscina",
-     "#tibaudosul"
+     "#pipabrasil",
+     "#riograndedonorte",
+     "#tibaudosul",
+     "#nordeste",
+     "#casadetemporada"
     ]
    },
    "story": {
-    "midia": "terracota-sala-cozinha.jpg",
-    "texto": "Sua turma na *virada*: Casa Terracota livre de 27/12 a 03/01"
+    "midia": "pontinha-do-madeiro-commons.jpg",
+    "texto": "Post novo no *feed*: vem ver"
    },
    "ata": [
-    "Escrito à mão a pedido do anfitrião (22/12): foco no Réveillon da Casa Terracota."
+    "Estrategista: pauta do dia — A Praia do Madeiro, de mar calmo, boa para banho e para aprender surf e onde é comum ver golfinhos, fica a cerca de 20 minutos de trilha do nosso condomínio.",
+    "Redator: reels · \"Pouca gente sabe: trilha até o *Madeiro*\"",
+    "Revisor (rodada 1): REPROVOU — Gancho (clareza, regra 6): 'Pouca gente sabe: trilha até o *Madeiro*' cita 'Madeiro' sem dizer que é uma praia. Também não diz de onde sai a trilha. Quem não conhece Pipa, olhando a capa por 3 segundos, não entende que se trata de uma praia a pé das casas. Corrija para até 7 palavras com o tipo de lugar e o ponto de partida, por exemplo: 'Do nosso condomínio à Praia do *Madeiro*' ou 'Da casa à Praia do *Madeiro*, a pé'. | Legenda (regra 3, legenda contra imagens): a frase 'E na volta, a piscina da casa está esperando 😉' fala de piscina, mas todas as cenas são paisagens de banco, sem nenhuma imagem de piscina ou de casa. Retire a menção à piscina. Uma alternativa é 'E na volta, a casa está esperando 😉'. Também dá para manter a ponte só na frase da oferta da Casa Azul, sem descrever comodidade que não aparece.",
+    "Redator reescreveu: \"Do nosso condomínio à Praia do *Madeiro*\"",
+    "Revisor (rodada 2): aprovou — obs.: Cena 2 (trilha-praia-do-madeiro-commons.jpg): a foto de banco mostra uma trilha de madeira que pode não ser a do condomínio, e o gancho fala da trilha 'do nosso condomínio'. Para não sugerir que aquela é a nossa trilha, troque a linha da legenda por 'As fotos são da Praia do Madeiro e arredores, não das casas nem da trilha do condomínio'. Outra opção é tirar essa cena. | Cena 1 (madeiro-visto-do-santuario-commons.jpg): a vista é do Santuário Ecológico, não do caminho a partir do condomínio. Não chega a ser erro, mas a capa ficaria mais fiel ao gancho com a foto do coqueiro na areia (madeiro-coqueiro-falesia-commons.jpg). | Cena 5 (tartaruga): pelo GUIA, a praia conhecida pelas tartarugas é a das Minas. A legenda não afirma nada sobre tartarugas no Madeiro, o que está certo. Mantenha assim e não acrescente esse fato. | Story: 'Post novo no *feed*: vem ver' não diz o tema. Algo como 'Do condomínio à praia, a *pé*' (6 palavras) daria motivo para tocar e combinaria com a foto do Madeiro. | Legenda: a oferta da Casa Azul aparece num Reels sem nenhuma imagem dela. Está permitido, mas a ponte fica mais natural se você nomear a casa antes: 'E na volta, a piscina da Casa Azul está esperando'. A piscina é citada só como ponte, sem tratar a paisagem como casa. | Calendário: confirme com o anfitrião que a Casa Azul segue livre de 04 a 14/01 antes de publicar, como pede o analista. Também vale avisar a equipe de um conflito: a observação do anfitrião diz que a Terracota está livre no Réveillon, mas o calendário ao vivo mostra OCUPADA. O post fez bem em não oferecê-la.",
+    "Diretor de arte (rodada 2): pediu ajustes, nota 5/10 — cena 5 (tartaruga-praia-do-madeiro-commons.jpg): imagem borrada, de baixa resolução e com a tartaruga quase invisível no canto. O crédito aparece duplicado e sobreposto, ilegível. Trocar por mata-da-pipa-falesia-vertical-commons.jpg ou falesia-verde-tibau-para-pipa-commons.jpg. | cena 6 (pontinha-do-madeiro-commons.jpg): é a foto mais forte do tema, com tartaruga, onda, falésia verde e céu bonito, mas está no fim e a capa usa uma foto mais fraca. Usar esta imagem como capa/cena 1 e mover a foto dos galhos para outra posição. | capa/cena 1 (madeiro-visto-do-santuario-commons.jpg): foto cheia de galhos e folhas, com o mar atrás, bagunçada, e o assunto (a praia) quase não aparece. Não é a imagem mais forte do tema. Trocar a capa por pontinha-do-madeiro-commons.jpg. | cena 4 (ponta-do-madeiro-mar-verde-commons.jpg): foto com cor lavada e aparência de baixa resolução, com o céu estourado. Se não houver foto melhor do Madeiro, manter, mas colocar entre cenas mais fortes ou trocar por praia-de-pipa-vista-do-alto-da-falesia-m-pexels-27237395.jpg. | cena 2 (trilha-praia-do-madeiro-commons.jpg): foto escura, com o corrimão cortando a imagem e a legenda de crédito sobre área escura e confusa. É aceitável como cena de transição, mas não deve ser a 2ª cena logo após a capa; mover para o meio da sequência. | story: o texto fica legível no cartão areia, mas o crédito da foto e o ícone ficam colados no topo, apertados e sobrepostos aos galhos. Com a troca da capa, usar a mesma foto nova (pontinha-do-madeiro-commons.jpg) no story para a foto mostrar o que o post promete.",
+    "Redator reescreveu: \"Do nosso condomínio à Praia do *Madeiro*\"",
+    "Revisor (rodada 3): REPROVOU — Legenda, 4º parágrafo: 'E na volta, a piscina da casa está esperando' fala de piscina, mas as 7 cenas são paisagens do banco e nenhuma mostra piscina. Pela regra 3, isso é grave. Corrija de um destes jeitos: (a) troque por uma ponte sem objeto visual, como 'E na volta, são só 20 minutinhos de trilha até a casa'; ou (b) mantenha a piscina, mas leve-a para outro post que tenha foto da piscina. Não dá para inserir cena da casa neste Reels, porque misturar casa com banco também é grave.",
+    "Redator reescreveu: \"Do nosso condomínio à Praia do *Madeiro*\"",
+    "Revisor (rodada 4): aprovou — obs.: Cena 4 (trilha-praia-do-madeiro-commons.jpg): a passarela de madeira provavelmente é a trilha do Santuário Ecológico (mesma autora da foto do Santuário), não a trilha do condomínio. Com o gancho 'Do nosso condomínio à Praia do *Madeiro*', parece que essa é a nossa trilha. Sugestão: trocar a foto por outra do Madeiro ou tirá-la e redistribuir os segundos. Se ficar, evite qualquer frase que a chame de 'a nossa trilha'. | Cenas 5 e 7 (falesia-verde-tibau-para-pipa e mata-da-pipa-falesia-vertical) não mostram o Madeiro. A legenda já avisa que é 'o litoral ao redor', então pode ficar. Para o vídeo contar só a história do gancho, vale trocar por fotos do próprio Madeiro, se houver. | Story: 'Post novo no *feed*: vem ver' é genérico e não conversa com a foto da Pontinha do Madeiro. Sugestão: 'Do condomínio ao *Madeiro*: uma trilha de 20 minutos' (9 palavras). O story também usa a mesma foto da capa do Reels. Se quiser variar, use madeiro-coqueiro-falesia-commons.jpg. | Legenda: 'na volta, são só 20 minutinhos de trilha até a casa' estica um pouco o dado. A trilha sai do fim da rua do bosque, não da porta das casas. Sugestão: 'na volta, são uns 20 minutos de trilha até o condomínio'. | Legenda: a Casa Azul aparece no fim sem nenhuma imagem dela, o que pode confundir quem chega pelo vídeo. Sugestão de ponte: 'e na volta, a piscina da Casa Azul te espera'. Pelo relatório do analista, confirme com o anfitrião que a janela de 04 a 14/01 segue livre antes de publicar. | Calendário: a observação do anfitrião diz que a Terracota está livre no Réveillon, mas o Stays de hoje mostra a Terracota OCUPADA. Este post não fala de Réveillon, então está certo. Vale levar a divergência ao anfitrião antes de qualquer post sobre a data.",
+    "Diretor de arte (rodada 4): NÃO aprovou, mas é a última rodada: segue com aviso, nota 5/10 — cena 5 (falesia-verde-tibau-para-pipa-commons.jpg): a imagem mostra a trilha com dupla exposição fantasma e o crédito duplicado e ilegível; trocar por praia-de-pipa-vista-do-alto-da-falesia-m-pexels-27237395.jpg (vertical, nítida). | cena 4 (trilha-praia-do-madeiro-commons.jpg): foto escura, com o corrimão cortando o quadro e a legenda sobre área confusa, logo após a cena 3 mais fraca; trocar por vista-de-drone-falesia-vermelha-com-mata-pexels-37641648.jpg (vertical). | cena 2 (madeiro-visto-do-santuario-commons.jpg): galhos bagunçados cobrem o assunto e ela vem logo depois da capa, quebrando o ritmo; mover para o meio da sequência (por exemplo, a posição 4) ou trocar por mata-da-pipa-falesia-vertical-commons.jpg, e colocar uma cena forte na posição 2. | cena 3 (madeiro-coqueiro-falesia-commons.jpg): metade do quadro é céu azul chapado e o assunto fica pequeno embaixo; aceitável, mas melhor usar depois de uma cena forte. | gancho/capa: 'Do nosso condomínio à Praia do Madeiro' está legível e combina com a foto, porém a capa e a cena 1 são idênticas; está tudo certo, só evitar repetir a mesma foto no story, que pode usar mata-da-pipa-falesia-vertical-commons.jpg. | cena 6 (ponta-do-madeiro-mar-verde-commons.jpg): céu cinza lavado e baixa resolução, mas serve como cena intermediária se ficar entre fotos fortes; senão, trocar por praia-do-amor-do-alto-2-commons.jpg. | story: o crédito 'Imagens: ...' está colado ao ícone no topo, apertado, e o cartão de texto cobre a parte principal da falésia; afastar o crédito do ícone ou usar a foto vertical mata-da-pipa-falesia-vertical-commons.jpg."
    ],
-   "gerado_em": "2026-12-22T09:58:00.215367-03:00",
+   "slot": "18:00",
+   "gerado_em": "2026-12-24T07:38:30.300119-03:00",
    "previas": [
-    "relatorios/previas/2026-12-22/post-1800-01.jpg",
-    "relatorios/previas/2026-12-22/post-1800-02.jpg",
-    "relatorios/previas/2026-12-22/post-1800-03.jpg",
-    "relatorios/previas/2026-12-22/post-1800-04.jpg",
-    "relatorios/previas/2026-12-22/post-1800-05.jpg",
-    "relatorios/previas/2026-12-22/post-1800-06.jpg"
+    "relatorios/previas/2026-12-24/post-1800-01.jpg",
+    "relatorios/previas/2026-12-24/post-1800-02.jpg",
+    "relatorios/previas/2026-12-24/post-1800-03.jpg",
+    "relatorios/previas/2026-12-24/post-1800-04.jpg",
+    "relatorios/previas/2026-12-24/post-1800-05.jpg",
+    "relatorios/previas/2026-12-24/post-1800-06.jpg",
+    "relatorios/previas/2026-12-24/post-1800-07.jpg",
+    "relatorios/previas/2026-12-24/post-1800-08.jpg"
+   ]
+  },
+  "12:30": {
+   "pilar": "Viver Pipa",
+   "porque": "Na véspera de Natal, um passeio leve por Pipa vista de cima, das falésias à vila, à Praia do Amor e ao fim de tarde: é bom de salvar, usa mídias pouco repetidas e tem tema diferente do Madeiro das 18h.",
+   "post": {
+    "formato": "reels",
+    "gancho": "Pipa vista do *alto*",
+    "cenas": [
+     {
+      "midia": "video-de-drone-falesias-vermelhas-em-cur-pexels-28892004-t17.mp4",
+      "texto": "",
+      "segundos": 3.0
+     },
+     {
+      "midia": "vila-de-pipa-e-a-praia-do-centro-vistas-pexels-5368095.jpg",
+      "texto": "",
+      "segundos": 2.5
+     },
+     {
+      "midia": "video-de-drone-barcos-de-pesca-de-perto-pexels-28892001-t22.mp4",
+      "texto": "",
+      "segundos": 2.5
+     },
+     {
+      "midia": "vista-de-drone-falesia-vermelha-com-mata-pexels-37641648.jpg",
+      "texto": "",
+      "segundos": 2.0
+     },
+     {
+      "midia": "praia-do-amor-do-alto-2-commons.jpg",
+      "texto": "",
+      "segundos": 2.5
+     },
+     {
+      "midia": "video-de-drone-mar-azul-com-ondas-batend-pexels-20613565.mp4",
+      "texto": "",
+      "segundos": 2.5
+     },
+     {
+      "midia": "fim-de-tarde-coqueiros-vertical-commons.jpg",
+      "texto": "",
+      "segundos": 3.0
+     }
+    ],
+    "legenda": "Feliz Natal, direto de Pipa! 🎄\n\nVista de cima, Pipa explica por que tanta gente volta. As falésias abrem o passeio, com tons que vão do branco ao vermelho e ao laranja.\n\nDepois vem a vila: ruas de pedra com restaurantes, lojinhas e vida noturna, a poucos minutos de carro do nosso condomínio. Logo abaixo fica a Praia do Centro, a praia da vila, com os barcos de pescadores e o ponto de partida dos passeios de barco.\n\nMais adiante, a Praia do Amor, de falésias altas e ondas boas para surf. Vista do alto do Chapadão, o mirante no topo das falésias, o contorno dela lembra um coração.\n\nE o dia termina assim: coqueiros em silhueta e céu rosa num fim de tarde em Pipa 🌅\n\nDepois de um dia desses, a volta é para as nossas casas no Condomínio Pipa Natureza, em meio à mata atlântica.\n\nQual dessas vistas você queria ver ao vivo primeiro?\n\nSalva para a sua próxima viagem ou chama no WhatsApp (84) 99111-8864.",
+    "hashtags": [
+     "#pipa",
+     "#praiadapipa",
+     "#pipabrasil",
+     "#pipabeach",
+     "#riograndedonorte",
+     "#tibaudosul",
+     "#nordeste"
+    ]
+   },
+   "story": {
+    "midia": "video-de-drone-falesias-vermelhas-em-cur-pexels-28892004-t17.mp4",
+    "texto": "Post novo no *feed*: vem ver"
+   },
+   "ata": [
+    "Estrategista: post extra do dia; redator decidiu",
+    "Redator: reels · \"A vila de Pipa vista do *alto*\"",
+    "Revisor (rodada 1): REPROVOU — Legenda: está vazia. Sem legenda o post fica sem chamada para ação e sem o WhatsApp (84) 99111-8864, o que quebra a regra 4 da estratégia. Também falta o contexto para quem não conhece Pipa. Corrija com uma legenda curta, calorosa e só com fatos do GUIA DE PIPA. Sugestão: 'O centro de Pipa tem ruas de pedra com restaurantes, bares, lojinhas e vida noturna, a poucos minutos de carro do nosso condomínio. Lá embaixo fica a Praia do Centro, a praia da vila, com barcos de pescadores. É de lá que saem os passeios de barco. E o pôr do sol de lá é dos bons 🌅' + 'Salva para a sua próxima viagem ou chama no WhatsApp (84) 99111-8864.' Não trate as paisagens como se fossem as casas. Se citar as casas, faça a ponte ('e na volta, a sua casa no Condomínio Pipa Natureza'). Não escreva os créditos; eles entram sozinhos. | Hashtags: a lista está vazia, e a estratégia pede de 5 a 8 por post. Sugestão: #pipa #praiadapipa #pipabrasil #riograndedonorte #tibaudosul #nordeste.",
+    "Redator reescreveu: \"A vila de Pipa vista do *alto*\"",
+    "Revisor (rodada 2): aprovou — obs.: Duração: as cenas somam 15,5 s, um pouco acima da faixa de 7 a 15 s. Sugestão: reduzir a cena 1 ou a cena 6 de 3,0 para 2,5 s. | Gancho x imagens: o gancho promete a vila 'vista do alto', mas as cenas 4 (barcos de perto), 5 (guarda-sóis ao pé da falésia) e 6 (pôr do sol na Praia do Centro) são vistas de baixo ou de perto. Não é grave, porque o tema segue sendo a vila e a Praia do Centro. Duas saídas: trocar a cena 5 por outra tomada aérea do catálogo ou abrir o gancho para algo como 'A vila de Pipa, do alto ao *mar*'. | Story: 'Post novo no *feed*: vem ver' é genérico e não diz o tema. Algo como 'Já viu a vila de Pipa do *alto*?' dá mais motivo para tocar. Vale também usar no story outra mídia em vez da mesma foto da capa do Reels, por exemplo a foto do pôr do sol. | Legenda: a pergunta 'praia de manhã ou vila à noite?' funciona. Para reforçar a venda sem citar data, pode fechar a dica de anfitrião com a ponte para as casas, por exemplo '…na volta, a piscina te espera'. Se fizer isso, não cite uma casa específica, já que nenhuma cena mostra casa.",
+    "Diretor de arte (rodada 2): pediu ajustes, nota 4/10 — cena 5 (guarda-sois-pe-da-falesia-commons.jpg): imagem desbotada, esverdeada e de baixa qualidade, com créditos sobrepostos e ilegíveis ('Andre Dantas' misturado com 'Wikimedia Commons'). Trocar por praia-do-amor-do-alto-2-commons.jpg ou mata-da-pipa-falesia-vertical-commons.jpg. | cena 6 (por-do-sol-praia-do-centro-commons.jpg): foto acinzentada, escura e sem graça, com o sol pequeno e cortado no canto. Trocar por por-do-sol-tibau-vertical-commons.jpg ou fim-de-tarde-coqueiros-vertical-commons.jpg. | cena 3 (video-de-drone-praia-do-centro-de-pipa ... t98.mp4): vídeo de baixa resolução, borrado e muito lotado, com o assunto principal difuso e sem foco. Trocar por video-de-drone-praia-de-pipa-em-curva-co-pexels-20613564.mp4. | cena 2 (video-de-drone-rua-da-vila-de-pipa ... t10.mp4): vídeo de baixa resolução, com aparência de captura de tela, e a rua cheia de carros e uma placa chamam mais atenção que a paisagem. Trocar por video-de-drone-litoral-de-pipa-com-morro-pexels-20613557.mp4. | Ritmo e coerência: as cenas 2, 3, 5 e 6 têm qualidade muito desigual e a sequência não faz sentido como 'vila vista do alto'. Depois da capa, sugiro: vista de drone da falésia (vista-de-drone-falesia-vermelha-com-mata-pexels-37641648.jpg), praia-de-pipa-vista-do-alto-da-falesia-m-pexels-27237395.jpg, video-de-drone-praia-de-pipa-em-curva-co-pexels-20613564.mp4 e um pôr do sol vertical. | Cena 1 (que repete a capa): a capa e a cena 1 são a mesma foto com o mesmo texto, o que é normal, mas a foto é boa. Manter a capa; o crédito 'Imagens: isabel ph' está em cima de guarda-sóis, mas é aceitável. | Story: a foto é a mesma da capa, com o cartão de texto cobrindo boa parte do centro da imagem e o texto legível, mas o chip de crédito e o ícone ficam no canto sem harmonia. Sugestão de gosto: usar praia-de-pipa-vista-do-alto-da-falesia-m-pexels-27237395.jpg para variar.",
+    "Redator reescreveu: \"Pipa vista do *alto*\"",
+    "Revisor (rodada 3): aprovou — obs.: Duração: o Reels soma 17,5 s, acima da faixa de 7 a 15 s da estratégia. Sugestão: tirar uma cena (por exemplo, a foto da falésia vermelha ou a da praia vista do alto da falésia) ou reduzir a cena 1 e a cena 7 para 2,5 s. | Repetição de tema: os aprendizados apontam que falésias coloridas (12, 16 e 20/12), surf visto de cima e praia-coração já saíram nos últimos 14 dias. A legenda volta a falar das falésias e do coração da Praia do Amor. Vale dar mais peso ao que é inédito, como a vila, os barcos da Praia do Centro e o pôr do sol de Tibau, e encurtar o trecho das falésias. | Legenda: 'Pipa explica por que tanta gente volta' é uma afirmação genérica, sem dado que a sustente. Prefira algo mais concreto, como 'Vista de cima, Pipa é assim:'. | Story: 'Post novo no *feed*: vem ver' funciona, mas é genérico. Algo ligado à imagem engajaria mais, como 'Pipa vista do *alto*: já viu?'. | Ponte com as casas: a frase final poderia citar uma comodidade real para dar vontade de reservar, como 'a volta é para a piscina privativa de uma das nossas casas no Condomínio Pipa Natureza'.",
+    "Diretor de arte (rodada 3): pediu ajustes, nota 5/10 — cena 5 (praia-de-pipa-vista-do-alto-da-falesia-m-pexels-27237395.jpg): imagem com dupla exposição, duas fotos sobrepostas com emenda no meio e aspecto de glitch. Trocar por mata-da-pipa-falesia-vertical-commons.jpg ou praia-do-amor-do-alto-2-commons.jpg. | cena 6 (video-de-drone-praia-de-pipa-em-curva-co-pexels-20613564.mp4): o quadro também tem sobreposição fantasma, com o crédito duplicado e ilegível ('Imagens: Matt M / ...'), além de uma emenda horizontal. Trocar por video-de-drone-falesias-vermelhas-em-cur-pexels-28892004-t17.mp4 ou video-de-drone-mar-azul-com-ondas-batend-pexels-20613565.mp4. | cena 7 (por-do-sol-tibau-vertical-commons.jpg): não é pôr do sol, é uma vista aérea de praia com coqueiros, e o crédito está sobreposto ('Vinicius Barbosa' misturado com 'Commons'), ilegível. Trocar por fim-de-tarde-coqueiros-vertical-commons.jpg. | cena 1 repete a capa: abrir direto na cena 2 ou usar outra foto na cena 1, por exemplo video-de-drone-falesias-vermelhas-em-cur-pexels-28892004-t17.mp4, para não ter dois quadros idênticos seguidos. | cena 3 (video-de-drone-litoral-de-pipa-com-morro-pexels-20613557.mp4): o crédito 'Vinicius Barbosa' repete o da cena 7 e a cena é muito parecida com a 2 (mar e morro). Se mantida, separar as duas com a cena 4. | story: o chip de crédito e o ícone ficam amontoados no canto superior esquerdo, e o cartão cobre boa parte da foto. Sugestão de gosto: usar vista-de-drone-falesia-vermelha-com-mata-pexels-37641648.jpg para variar a capa.",
+    "Redator reescreveu: \"Pipa vista do *alto*\"",
+    "Revisor (rodada 4): aprovou — obs.: Duração: as 7 cenas somam 18 s, acima dos 7 a 15 s que a estratégia recomenda. Sugestão: cortar a cena 4 (falésia com mata) ou a cena 6 (mar batendo nas falésias), que repetem a ideia de falésia vermelha, e baixar a cena 1 para 2,5 s. | A cena 7 (coqueiros em silhueta, fim de tarde) não é uma vista do alto, como promete o gancho 'Pipa vista do *alto*'. Não chega a quebrar a história, mas a coerência melhora se ela for trocada por outra imagem aérea ou se o gancho virar algo como 'Pipa de cima, até o *pôr do sol*'. | Repetição de tema: o analista registrou 'falésias coloridas' publicado 3 vezes (12, 16 e 20/12), sempre com 1 curtida. A legenda abre de novo com 'tons que vão do branco ao vermelho e ao laranja', e 3 das 7 cenas são falésias vermelhas. Vale abrir a legenda pela vila ou pela Praia do Amor (praia-coração, que rendeu bem) e reduzir as cenas de falésia. | 'Pipa explica por que tanta gente volta' é uma afirmação genérica que não está no guia. Prefira algo descritivo, como 'Vista de cima, Pipa é assim'. | O story usa o mesmo vídeo da cena 1 do Reels. É aceitável por ser o story do post, mas confira se esse vídeo não aparece também nos stories avulsos do dia (regra: nunca a mesma mídia duas vezes no dia). | A ponte para as casas é fraca: só uma frase genérica no fim. Dá para citar uma casa e um ângulo de turma (hipótese 5 do analista), sem preço nem data, já que o vídeo é só paisagem. Não mencione o Réveillon: o calendário ao vivo mostra a Terracota como OCUPADA, o que contradiz a observação do anfitrião. Confirme com ele antes de qualquer post sobre essa data.",
+    "Diretor de arte (rodada 4): NÃO aprovou, mas é a última rodada: segue com aviso, nota 6/10 — cena 7 (fim-de-tarde-coqueiros-vertical-commons.jpg): continua com dupla exposição, com coqueiro fantasma à esquerda, faixa laranja borrada no rodapé e crédito sobreposto ('Vinicius Barbosa'). Não é fim de tarde com céu rosa. Trocar por mata-da-pipa-falesia-vertical-commons.jpg ou praia-do-amor-do-alto-1-commons.jpg. | cena 6 (video-de-drone-mar-azul-com-ondas-batend-pexels-20613565.mp4): crédito duplicado e ilegível ('Humberto Sales' sobreposto). O quadro é quase igual à cena 5, que é a mesma praia e o mesmo ângulo, e parece dupla exposição. Trocar por video-de-drone-recife-de-pedras-e-ondas-pexels-28891998-t45.mp4 ou por falesia-verde-praia-em-curva-e-mar-azul-pexels-30911921.jpg. | cena 1 repete a capa: o quadro é praticamente idêntico, e a capa só deve ser a 1ª cena se o ritmo seguir. Manter, mas a capa e a cena 1 aparecem como a mesma imagem (aceitável, pois é o mesmo arquivo da capa). | cena 2 (vila-de-pipa-e-a-praia-do-centro-vistas-pexels-5368095.jpg): a foto está esticada e com baixa nitidez, e o crédito 'isabel ph' está sobre os guarda-sóis, quase ilegível. Se possível, trocar por video-de-drone-praia-do-centro-de-pipa-c-youtube-Quu77EKH1Jw-t98.mp4. | cena 3 (video-de-drone-barcos-de-pesca-de-perto-pexels-28892001-t22.mp4): muito parecida com a capa/cena 1, com os mesmos barcos e a mesma falésia. Aceitável se separada, mas já está ok na ordem atual."
    ],
-   "campanha": "Réveillon na Casa Terracota (27/12 a 03/01)"
+   "slot": "12:30",
+   "gerado_em": "2026-12-24T07:44:51.084457-03:00",
+   "previas": [
+    "relatorios/previas/2026-12-24/post-1230-01.jpg",
+    "relatorios/previas/2026-12-24/post-1230-02.jpg",
+    "relatorios/previas/2026-12-24/post-1230-03.jpg",
+    "relatorios/previas/2026-12-24/post-1230-04.jpg",
+    "relatorios/previas/2026-12-24/post-1230-05.jpg",
+    "relatorios/previas/2026-12-24/post-1230-06.jpg",
+    "relatorios/previas/2026-12-24/post-1230-07.jpg",
+    "relatorios/previas/2026-12-24/post-1230-08.jpg"
+   ]
   }
  }
 }
