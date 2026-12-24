@@ -2398,10 +2398,7 @@
    "terracota-sala-cozinha.jpg"
   ],
   "media_id": "18446193763196404",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-22T20:03:29.474389-03:00",
@@ -2414,10 +2411,7 @@
   ],
   "media_id": "18136767814877482",
   "slot": "2026-12-22 20:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-23T07:29:04.652495-03:00",
@@ -2430,10 +2424,7 @@
   ],
   "media_id": "17933990520449065",
   "slot": "2026-12-23 07:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-23T09:02:59.596260-03:00",
@@ -2446,10 +2437,7 @@
   ],
   "media_id": "17959984794343069",
   "slot": "2026-12-23 09:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-23T11:02:54.903835-03:00",
@@ -2462,10 +2450,7 @@
   ],
   "media_id": "18107573138441862",
   "slot": "2026-12-23 11:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-23T12:38:26.121489-03:00",
@@ -2539,7 +2524,11 @@
   ],
   "media_id": "18292006015292085",
   "permalink": "https://www.instagram.com/reel/DhTj1H1Rh_I/",
-  "do_plano": "2026-12-23 18:00"
+  "do_plano": "2026-12-23 18:00",
+  "metricas": {
+   "curtidas": 1,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-23T18:10:17.884224-03:00",
@@ -2550,7 +2539,11 @@
   "midias": [
    "terracota-sala-integrada.jpg"
   ],
-  "media_id": "18117898064522778"
+  "media_id": "18117898064522778",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-23T20:04:12.252710-03:00",
@@ -2562,7 +2555,11 @@
    "terracota-deck-pergolado.jpg"
   ],
   "media_id": "18090658946709505",
-  "slot": "2026-12-23 20:00"
+  "slot": "2026-12-23 20:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-24T07:03:11.298814-03:00",
@@ -2574,7 +2571,11 @@
    "tabua-de-mares"
   ],
   "media_id": "17984077434135130",
-  "slot": "2026-12-24 07:00"
+  "slot": "2026-12-24 07:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-24T09:02:41.194442-03:00",
@@ -2586,7 +2587,11 @@
    "azul-piscina-jardim.jpg"
   ],
   "media_id": "18124784242948080",
-  "slot": "2026-12-24 09:00"
+  "slot": "2026-12-24 09:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-24T11:02:54.925119-03:00",
@@ -2598,6 +2603,41 @@
    "terracota-cozinha-piscina.jpg"
   ],
   "media_id": "17919852336479285",
-  "slot": "2026-12-24 11:00"
+  "slot": "2026-12-24 11:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
+ },
+ {
+  "data": "2026-12-24T12:36:40.847849-03:00",
+  "tipo": "post",
+  "formato": "reels",
+  "pilar": "Viver Pipa",
+  "gancho": "Pipa vista do *alto*",
+  "legenda": "Feliz Natal, direto de Pipa! 🎄\n\nVista de cima, Pipa explica por que tanta gente volta. As falésias abrem o passeio, com tons que vão do branco ao vermelho e ao laranja.\n\nDepois vem a vila: ruas de pedra com restaurantes, lojinhas e vida noturna, a poucos minutos de carro do nosso condomínio. Logo ab",
+  "midias": [
+   "video-de-drone-falesias-vermelhas-em-cur-pexels-28892004-t17.mp4",
+   "vila-de-pipa-e-a-praia-do-centro-vistas-pexels-5368095.jpg",
+   "video-de-drone-barcos-de-pesca-de-perto-pexels-28892001-t22.mp4",
+   "vista-de-drone-falesia-vermelha-com-mata-pexels-37641648.jpg",
+   "praia-do-amor-do-alto-2-commons.jpg",
+   "video-de-drone-mar-azul-com-ondas-batend-pexels-20613565.mp4",
+   "fim-de-tarde-coqueiros-vertical-commons.jpg"
+  ],
+  "media_id": "18121228196015310",
+  "permalink": "https://www.instagram.com/reel/DhVifRJBmmj/",
+  "do_plano": "2026-12-24 12:30"
+ },
+ {
+  "data": "2026-12-24T12:37:50.726192-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story",
+  "gancho": "Post novo no *feed*: vem ver",
+  "midias": [
+   "video-de-drone-falesias-vermelhas-em-cur-pexels-28892004-t17.mp4"
+  ],
+  "media_id": "17916554502605582"
  }
 ]
