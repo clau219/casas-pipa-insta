@@ -2587,5 +2587,17 @@
   ],
   "media_id": "18124784242948080",
   "slot": "2026-12-24 09:00"
+ },
+ {
+  "data": "2026-12-24T11:02:54.925119-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: disponibilidade",
+  "gancho": "*Livre* de 10 a 16/01: diárias a partir de R$ 1.056",
+  "midias": [
+   "terracota-cozinha-piscina.jpg"
+  ],
+  "media_id": "17919852336479285",
+  "slot": "2026-12-24 11:00"
  }
 ]
