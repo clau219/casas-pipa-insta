@@ -2575,5 +2575,17 @@
   ],
   "media_id": "17984077434135130",
   "slot": "2026-12-24 07:00"
+ },
+ {
+  "data": "2026-12-24T09:02:41.194442-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: bom-dia",
+  "gancho": "Bom dia de Pipa! Véspera de Natal com piscina e *jardim*",
+  "midias": [
+   "azul-piscina-jardim.jpg"
+  ],
+  "media_id": "18124784242948080",
+  "slot": "2026-12-24 09:00"
  }
 ]
