@@ -37,7 +37,7 @@ jobs:
       - name: Prévia da tábua de marés
         continue-on-error: true
         run: python -m agente.mares previa
-      - name: Montar e aprovar os posts das 12h30 e 18h00 (com prévias)
+      - name: Montar e aprovar o post das 18h00 (com prévias)
         continue-on-error: true
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}

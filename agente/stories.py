@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Stories avulsos ao longo do dia, além dos stories que saem com os posts das 12h30 e 18h00.
+"""Stories avulsos ao longo do dia, além do story que sai com o post das 18h00.
 Às 07h00 sai a tábua de marés de Pipa (sem IA: dados da Marinha, ver agente/mares.py).
 
     python -m agente.stories gerar            # redator de stories → revisor → arte, em saida/
@@ -13,7 +13,7 @@ import sys
 
 from .config import DADOS, HISTORICO, RAIZ, SAIDA, agora, gravar_json, ler_json
 
-HORARIOS = ["09:00", "11:00", "15:30", "20:00"]  # stories da equipe (IA)
+HORARIOS = ["11:00", "20:00"]  # stories da equipe (IA)
 MARES = "07:00"  # tábua de marés
 PLANO_DIA = DADOS / "stories-hoje.json"
 PREVIAS = RAIZ / "relatorios" / "previas"
@@ -58,7 +58,7 @@ CONTEXTO É OBRIGATÓRIO: o story é visto por alguém que NÃO conhece Pipa, em
 
 Regras: siga a estratégia (nunca invente fato, preço ou disponibilidade; fatos de Pipa só do GUIA DE PIPA e das \
 dicas dos DADOS; preço e datas só do CALENDÁRIO). Não repita o tipo nem a mídia dos stories que já saíram hoje e \
-evite repetir os de ontem. Não temos fotos de Pipa, só das casas: para falar de Pipa use "cartao". Fotos marcadas \
+evite repetir os de ontem. Para falar de Pipa, prefira uma paisagem do grupo [pipa] do catálogo (nunca como se fosse a casa); "cartao" só quando nenhuma imagem mostra o assunto. Fotos marcadas \
 como baixa resolução não servem para story. Escreva em português do Brasil, tom caloroso e direto.
 
 {contexto}
@@ -92,21 +92,18 @@ def _stories_recentes(historico, dias=2):
 def planejar_story(historico, extra="", correcoes=None, anterior=None, horario=None):
     from .estrategista import pauta_de_hoje
     from .ia import contexto_marca, perguntar
-    from .planejar import catalogo_midia
-    catalogo = catalogo_midia()
+    from .planejar import catalogo_midia, catalogo_texto, com_usos
+    catalogo = com_usos(catalogo_midia(), historico)
     hoje = agora()
     dia = ["segunda", "terça", "quarta", "quinta", "sexta", "sábado", "domingo"][hoje.weekday()]
     pauta = pauta_de_hoje()
     h, m = (int(x) for x in (horario or hoje.strftime("%H:%M")).split(":"))
     pedido = f"""Hoje: {dia}, {hoje.strftime('%d/%m/%Y')}. Este story vai ao ar às {h:02d}h{m:02d} (Brasília) — story da {_turno(h)}.
 
-=== CATÁLOGO DE MÍDIA ===
-{json.dumps(catalogo, ensure_ascii=False)}
-
 === STORIES DE ONTEM E DE HOJE ===
 {_stories_recentes(historico)}
 
-=== PAUTA DO POST DE FEED DAS 18h DE HOJE (há também um post às 12h30; o story pode conversar com eles, sem repetir) ===
+=== PAUTA DO POST DE FEED DAS 18h DE HOJE (o story pode conversar com ele, sem repetir) ===
 {json.dumps(pauta, ensure_ascii=False) if pauta else "(sem pauta)"}
 {extra}
 Planeje o story."""
@@ -119,7 +116,8 @@ Planeje o story."""
 === CORREÇÕES DO REVISOR (atenda TODAS) ===
 {correcoes}"""
     sistema = SISTEMA.format(tipos="\n".join(f"- {k}: {v}" for k, v in TIPOS.items()), contexto=contexto_marca())
-    st = perguntar(sistema, pedido, ESQUEMA, esforco="medium", quem="redator de stories")
+    st = perguntar(sistema, pedido, ESQUEMA, esforco="medium", quem="redator de stories",
+                   fixo=catalogo_texto(catalogo))
     existentes = {c["arquivo"] for c in catalogo}
     if st["midia"] not in existentes:
         st["midia"] = "cartao"

@@ -21,8 +21,8 @@ arte olha as peças prontas, e o post é publicado pela API oficial do Instagram
    07h00 ───► tábua de marés (dados da Marinha, sem IA) ─► story
    07h30 ───► REDATOR ─► REVISOR (veto) ─► ARTE (código) ─► DIRETOR DE ARTE ─► prévia por e-mail
                      │
-   09h/11h/15h30/20h ─► stories planejados de manhã ─► publica
-   12h30 e 18h ──► posts + stories aprovados de manhã ─► publica ─► histórico
+   11h/20h ─► stories planejados de manhã ─► publica
+   18h ──► post + story aprovados de manhã ─► publica ─► histórico
 ```
 
 ---
@@ -39,7 +39,7 @@ fixo** (`output_config.format = json_schema`). Assim o código sempre consegue l
 | **Redator** | `agente/planejar.py` | todo dia | pauta do dia, catálogo de mídia, histórico | plano: formato, gancho, cenas (mídia + texto), legenda, hashtags, story |
 | **Revisor** | `agente/revisor.py` | todo dia | plano + catálogo | `{aprovado, problemas[]}`; **tem veto** |
 | **Diretor de arte** | `agente/diretor_arte.py` | todo dia | **as imagens renderizadas** (visão) | `{aprovado, nota, problemas[]}` |
-| **Redator de stories** | `agente/stories.py` | todo dia, de manhã | catálogo, stories recentes, post do dia | 4 stories (tipo, mídia, rótulo, texto), cada um revisado |
+| **Redator de stories** | `agente/stories.py` | todo dia, de manhã | catálogo, stories recentes, post do dia | 2 stories (tipo, mídia, rótulo, texto), cada um revisado |
 | **Publicador** | `agente/publicar.py` | 18h | peças + plano | posta no Instagram e grava `dados/historico.json` |
 
 **Ciclo de qualidade (até 3 rodadas):**
@@ -64,9 +64,9 @@ fixo** (`output_config.format = json_schema`). Assim o código sempre consegue l
 | Hora | Workflow | O que acontece |
 |---|---|---|
 | 07h00 | `stories.yml` | Story da **tábua de marés** de Pipa, desenhado pelo código com os dados oficiais da Marinha (`agente/mares.py`, `dados/mares/`). |
-| 07h30 | `aviso-diario.yml` | Planeja e revisa os 4 stories do dia. Monta os posts das 12h30 e 18h com a equipe inteira (temas diferentes). Gera **prévias em imagem**. Abre uma Issue "Programação de hoje", que chega por **e-mail**, e fecha a do dia anterior. |
-| 09h00, 11h00, 15h30, 20h00 | `stories.yml` | Publica o story planejado para aquele horário. Se não houver plano, cria um na hora. |
-| 12h30 e 18h00 | `instagram-diario.yml` | Publica **exatamente** o post e o story que estavam na prévia. Se não houver prévia, a equipe faz na hora. |
+| 07h30 | `aviso-diario.yml` | Planeja e revisa os 2 stories do dia. Monta o post das 18h com a equipe inteira. Gera **prévias em imagem**. Abre uma Issue "Programação de hoje", que chega por **e-mail**, e fecha a do dia anterior. |
+| 11h00, 20h00 | `stories.yml` | Publica o story planejado para aquele horário. Se não houver plano, cria um na hora. |
+| 18h00 | `instagram-diario.yml` | Publica **exatamente** o post e o story que estavam na prévia. Se não houver prévia, a equipe faz na hora. |
 | Segunda 09h00 | `agencia-semanal.yml` | Analista e estrategista rodam e mandam o relatório + a pauta da semana por Issue/e-mail. |
 
 Os workflows usam `concurrency: group: instagram` para nunca rodarem ao mesmo tempo, o que evita conflito no
@@ -94,7 +94,7 @@ textos; o layout é fixo e segue a identidade da marca.
 
 - `agente/marca.py`: cores, fontes, logo, padrão gráfico (aqui o cobogó) e texto com *ênfase* em itálico colorido.
 - `agente/renderizar.py`:
-  - **Reels 1080×1920:** capa com painel do gancho, cenas com zoom lento, legenda animada, transições e cartela
+  - **Reels 1080×1920:** capa em foto cheia com o gancho, cenas com zoom lento, legenda animada, transições e cartela
     final com o WhatsApp.
   - **Carrossel 1080×1350:** capa, slides com cartão de legenda e contador, slide final de reserva.
   - **Story 1080×1920:** foto + cartão com o texto.
@@ -160,7 +160,7 @@ O revisor cobra esses limites.
   para não falhar por indisponibilidade.
 - **Avisos por e-mail:** Issues do GitHub. Precisa ligar o *Watch → Custom → Issues* no repositório, senão o
   e-mail não chega.
-- **Custo:** cerca de US$ 35–45/mês de API do Claude, com 2 posts por dia, 4 stories e relatório semanal (a tábua de marés não usa IA). GitHub e
+- **Custo:** estimativa de US$ 21/mês de API do Claude, com 1 post por dia, 2 stories e relatório semanal (a tábua de marés não usa IA). GitHub e
   Instagram: grátis.
   - Mantenha **crédito na conta da Anthropic**. Sem saldo, tudo para; aconteceu uma vez.
 

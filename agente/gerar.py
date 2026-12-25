@@ -1,11 +1,12 @@
 # -*- coding: utf-8 -*-
 """Etapa 1 (o dia da agência): métricas → redator → revisor → arte → diretor de arte, tudo em saida/.
-São 2 posts de feed por dia: 12h30 e 18h00 (POST_SLOT escolhe qual; sem ele, decide pela hora).
+É 1 post de feed por dia, às 18h00 (decisão do anfitrião, 25/12/2026; antes eram 2). Para voltar a 2: POSTS aqui
+e a AGENDA do despertador.
 
     python -m agente.gerar                 # completo (precisa de ANTHROPIC_API_KEY)
     python -m agente.gerar --exemplo       # sem IA, usa um plano de exemplo (teste de renderização)
     python -m agente.gerar --pedido "..."  # instrução extra só para hoje
-    python -m agente.gerar --manha         # de manhã: monta e aprova os 2 posts do dia, com prévias
+    python -m agente.gerar --manha         # de manhã: monta e aprova o post do dia, com prévias
 """
 import argparse
 import os
@@ -58,9 +59,9 @@ def agencia(historico, extra="", rodadas=4, usar_pauta=True):
     """O dia da agência: redator escreve → revisor confere → arte é produzida → diretor de arte aprova.
     Reprovou? O redator reescreve com as correções. O revisor tem poder de veto; o diretor de arte não
     trava o post na última rodada (só registra o aviso)."""
-    from .diretor_arte import avaliar
+    from .diretor_arte import aplicar_trocas, avaliar
     from .estrategista import pauta_de_hoje
-    from .planejar import catalogo_midia, planejar
+    from .planejar import catalogo_midia, conferir, planejar, validar
     from .revisor import revisar
 
     catalogo = catalogo_midia()
@@ -71,7 +72,8 @@ def agencia(historico, extra="", rodadas=4, usar_pauta=True):
     ata.append(f"Redator: {plano['post']['formato']} · \"{plano['post']['gancho']}\"")
     for rodada in range(1, rodadas + 1):
         ultima = rodada == rodadas
-        rev = revisar(plano, catalogo)
+        basicos = conferir(plano)  # sem IA: o que o código já sabe que está errado não paga o revisor
+        rev = {"aprovado": False, "problemas": basicos} if basicos else revisar(plano, catalogo)
         if not rev["aprovado"]:
             ata.append(f"Revisor (rodada {rodada}): REPROVOU — " + " | ".join(rev["problemas"]))
             if ultima:
@@ -90,6 +92,11 @@ def agencia(historico, extra="", rodadas=4, usar_pauta=True):
             return plano, ata
         pedidos_arte = arte["problemas"]
         ata.append(f"Diretor de arte (rodada {rodada}): pediu ajustes, nota {arte['nota']}/10 — " + " | ".join(arte["problemas"]))
+        trocas = [] if arte["problema_no_texto"] else aplicar_trocas(plano, arte["trocas"], catalogo)
+        if trocas:  # só foto: troca direto, sem pagar uma reescrita (o revisor confere de novo a legenda)
+            plano = validar(plano, catalogo)
+            ata.append("Fotos trocadas: " + " | ".join(trocas))
+            continue
         plano = planejar(historico, extra, pauta, correcoes="\n".join(f"- {p}" for p in arte["problemas"]), anterior=plano)
         ata.append(f"Redator reescreveu: \"{plano['post']['gancho']}\"")
     raise RuntimeError("A agência não chegou a um post aprovado")
@@ -97,14 +104,14 @@ def agencia(historico, extra="", rodadas=4, usar_pauta=True):
 
 POST_HOJE = DADOS / "post-hoje.json"
 PREVIAS = RAIZ / "relatorios" / "previas"
-POSTS = ["12:30", "18:00"]  # horários dos posts de feed (Brasília)
+POSTS = ["18:00"]  # horários dos posts de feed (Brasília)
 
 
 def _slot_post():
     s = os.environ.get("POST_SLOT", "")
     if s in POSTS:
         return s
-    return POSTS[0] if agora().hour < 15 else POSTS[1]
+    return POSTS[0] if agora().hour < 15 else POSTS[-1]
 
 
 def _extra_do_slot(slot, salvos):
@@ -138,14 +145,11 @@ def _previas_post(plano, pasta, slot):
     pecas, fontes = plano["pecas"], []
     if pecas["post"]["formato"] == "reels":
         fontes.append(pasta / pecas["post"]["capa"])
-        t = 0.0
-        for i, c in enumerate(plano["post"]["cenas"]):
-            seg = float(c["segundos"])
+        for i, t in enumerate(R.instantes(plano["post"]["cenas"])):
             if i:
                 q = pasta / f"_previa{i:02d}.jpg"
-                R.rodar(["-ss", f"{t + seg * 0.6:.2f}", "-i", pasta / "reels.mp4", "-frames:v", "1", "-q:v", "3", q])
+                R.rodar(["-ss", f"{t:.2f}", "-i", pasta / "reels.mp4", "-frames:v", "1", "-q:v", "3", q])
                 fontes.append(q)
-            t += seg - R.TRANSICAO
     else:
         fontes += [pasta / n for n in pecas["post"]["arquivos"]]
     fontes = fontes[:10]
@@ -191,7 +195,7 @@ def _montar_manha(historico, pedido=""):
     """De manhã: monta e aprova os posts do dia (18h primeiro, que segue a pauta; depois 12h30, diferente)."""
     hoje = agora().date().isoformat()
     salvos = _salvos_hoje()
-    for slot in ["18:00", "12:30"]:
+    for slot in sorted(POSTS, reverse=True):
         if slot in salvos:
             print(f"Post das {slot} já montado hoje: mantido.")
             continue

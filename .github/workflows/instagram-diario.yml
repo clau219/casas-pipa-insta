@@ -3,7 +3,7 @@ name: Instagram diário
 run-name: ${{ inputs.origem || github.workflow }}
 
 on:
-  # Sem cron aqui: o cron-job.org chama o Relógio (relogio.yml), que dispara às 12h30 e às 18h00 com modo=publicar.
+  # Sem cron aqui: o cron-job.org chama o Relógio (relogio.yml), que dispara às 18h00 com modo=publicar.
   workflow_dispatch:
     inputs:
       modo:
@@ -18,7 +18,7 @@ on:
         description: "Quem disparou (preenchido pelo relógio; deixe vazio)"
         required: false
       slot:
-        description: "Qual post: 12:30 ou 18:00 (vazio = decide pela hora)"
+        description: "Qual post: 18:00 (vazio = o do dia)"
         required: false
 
 permissions:

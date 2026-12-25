@@ -31,6 +31,8 @@ Frases curtas. Emojis com moderação (1 a 3 por legenda). Nada de "imperdível"
   período ou a janela ao lado, e com o WhatsApp para fechar. Só fale
    de casa livre ou ocupada conforme `dados/disponibilidade.json` (o anfitrião atualiza).
 3. Nunca usar o nome, a foto ou a marca de outro perfil/empresa como se fosse nossa.
+   **Casa Frida**: recebe até 8 pessoas, mas a diária vale para até 6. A 7ª e a 8ª pagam R$ 150 por pessoa, por dia.
+   Post que junta preço da Frida com grupo de 7 ou 8 tem que dizer isso na legenda.
 4. Chamada para ação: "chama no WhatsApp", "link na bio" ou "salva para a sua próxima viagem".
    O WhatsApp é (84) 99111-8864.
 5. Não prometer resposta automática por direct ("comenta X que te mando") — não temos isso.
@@ -49,7 +51,7 @@ Frases curtas. Emojis com moderação (1 a 3 por legenda). Nada de "imperdível"
 | Cabe a sua turma | Reels ou foto | "Cabem 8 pessoas nessa casa em Pipa" + janela livre do calendário |
 | Segredo local | Reels | "Pouca gente sabe: tem trilha do condomínio ao Madeiro" |
 
-Ritmo semanal sugerido: 4 Reels, 2 carrosséis, 1 foto única, sendo **2 posts por semana sobre Pipa**
+Ritmo: **1 Reels por dia, às 18h**, sendo **2 posts por semana sobre Pipa**
 (Viver Pipa). Pipa é o que as pessoas procuram e salvam; as casas aparecem como "o lugar para ficar".
 
 ## Pipa sem fotos de Pipa
@@ -73,9 +75,8 @@ Não temos fotos da região, só das casas, e não podemos usar fotos de outros 
   paisagem é a casa; faça a ponte ("…e na volta, a piscina da Casa Azul").
 
 ## Stories (perfil sempre ativo)
-São 2 posts de feed por dia, às **12h30** e às **18h00**, cada um com seu story. Além deles saem 4 stories avulsos:
-**9h, 11h, 15h30 e 20h** (workflow *Stories do dia*), e às **7h** a **tábua de marés** de Pipa (dados da Marinha,
-sem IA). O post das 12h30 tem tema, pilar e mídias diferentes do das 18h.
+É 1 post de feed por dia, às **18h00**, com seu story. Além dele saem 2 stories avulsos: **11h e 20h** (workflow
+*Stories do dia*), e às **7h** a **tábua de marés** de Pipa (dados da Marinha, sem IA).
 Tipos em rodízio: bom dia de Pipa, dica de Pipa, detalhe da casa, disponibilidade, pergunta ao seguidor,
 contagem para a próxima data. Nunca o mesmo tipo nem a mesma mídia duas vezes no dia.
 
@@ -102,9 +103,8 @@ Ao escrever textos de tela:
 - **Gancho**: até 8 palavras, em tom editorial, como título de revista de viagem.
 - **Textos das cenas**: até 7 palavras, sem repetir o nome da casa (o selo já mostra). Pode deixar vazio
   em cenas que falam sozinhas.
-- **Reels**: a 1ª cena é a capa (o gancho aparece num painel areia no topo); escolha para ela uma foto
-  com o melhor da casa na parte de baixo (piscina, fachada). Uma cartela final com a marca e o WhatsApp
-  é adicionada sozinha — não crie cena de "chame no WhatsApp".
+- **Reels**: a 1ª cena é a capa: foto em tela cheia, com o gancho em letras claras na parte de baixo; escolha
+  para ela uma foto com o melhor da casa no meio ou no alto do quadro. Não crie cena de "chame no WhatsApp".
 - **Carrossel**: a 1ª cena é a capa (foto emoldurada + gancho). Depois até 8 slides. O slide final de
   reserva é adicionado sozinho.
 - Prefira sequências de uma mesma casa por bloco (a cor acompanha); misture casas só em comparações.

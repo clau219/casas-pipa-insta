@@ -7,7 +7,7 @@
 - Carrossel 1080x1350: capa editorial, slides com cartão de legenda e contador, slide final de reserva.
 - Story 1080x1920: foto + cartão areia com o texto.
 - FEED "REELS DE UM TEMA" (escolha do anfitrião, 07/12/2026): Reels com fotos/vídeos de UM tema em tela
-  cheia, zoom lento e música; UMA frase (o gancho) só na capa/1ª cena, no painel areia; as outras cenas sem
+  cheia, movimento lento e música; UMA frase (o gancho) só na capa/1ª cena, sobre a foto; as outras cenas sem
   texto; sem cartela final. Carrossel e foto (se usados) = imagens limpas em 4:5. Só o crédito obrigatório de
   imagem de banco aparece (pílula discreta). Dicas e chamadas ficam na legenda e nos stories.
 """
@@ -145,6 +145,22 @@ def painel_gancho(gancho, cor, w=W, cor_txt=None):
     return ov, ph + faixa
 
 
+def gancho_sobre_foto(gancho, casa):
+    """Capa A (escolha do anfitrião, 25/12/2026): foto em tela cheia e a frase grande embaixo, com sombra leve.
+    Tudo fica dentro do recorte 3:4 da grade (y de 240 a 1680)."""
+    ov = M.degrade(W, H, 880, 1560, 185)
+    larg, base = W - 2 * MARGEM, 1440
+    alt = M.texto_rico(ImageDraw.Draw(ov), 0, 0, gancho, larg, 122, M.BRANCO, desenhar=False, max_linhas=4)
+    y = base - alt
+    ov.alpha_composite(M.texto_com_sombra(W, H, lambda dd: M.texto_rico(dd, MARGEM, y, gancho, larg, 122, M.BRANCO,
+                                                                        M.AREIA, max_linhas=4), raio=22, alfa=110))
+    d = ImageDraw.Draw(ov)
+    if casa:
+        M.selo(d, MARGEM, y - 88, M.CASAS[casa]["nome"], M.cor_da_casa(casa), 28)
+    M.rotulo(d, MARGEM, base + 28, M.LOCAL, 29, M.AREIA)
+    return ov
+
+
 def legenda_sobre_foto(texto, casa, w=W):
     """Selo da casa + legenda branca, alinhada à esquerda, acima da área dos botões."""
     ov = vazio(w)
@@ -236,6 +252,27 @@ def _parte_imagem(fundo_png, seg, destino, idx, ov_estatico=None, ov_anim=None):
            "-c:v", "libx264", "-pix_fmt", "yuv420p", "-color_range", "tv", "-preset", "medium", "-crf", "18", "-an", destino])
 
 
+PAN_ESCALA = 1.5      # folga de resolução para o deslize ficar liso
+PAN_VELOCIDADE = 130  # px por segundo na tela
+
+
+def _parte_deslize(foto, seg, destino, idx, ov_estatico=None):
+    """Foto horizontal em tela cheia com a câmera deslizando na lateral (alterna o sentido a cada cena)."""
+    jw, jh = int(W * PAN_ESCALA), int(H * PAN_ESCALA)
+    img = foto.resize((max(jw, round(foto.width * jh / foto.height)), jh), Image.LANCZOS)
+    percurso = min(img.width - jw, int(PAN_VELOCIDADE * seg * PAN_ESCALA))
+    esq = (img.width - jw - percurso) // 2
+    fundo = Path(destino).with_suffix(".jpg")
+    img.crop((esq, 0, esq + jw + percurso, jh)).save(fundo, quality=95, subsampling=0)
+    frames = int(round(seg * FPS))
+    x = f"{percurso}*n/{frames}" if idx % 2 else f"{percurso}*(1-n/{frames})"
+    entradas = ["-loop", "1", "-framerate", FPS, "-i", fundo]
+    filtro = f"[0:v]crop={jw}:{jh}:x='{x}':y=0,scale={W}:{H},setsar=1,format=yuv420p[bg]"
+    filtro, entradas = _overlays(filtro, entradas, ov_estatico, None, seg, 1)
+    rodar([*entradas, "-filter_complex", filtro, "-map", "[v]", "-frames:v", frames, "-r", FPS,
+           "-c:v", "libx264", "-pix_fmt", "yuv420p", "-color_range", "tv", "-preset", "medium", "-crf", "18", "-an", destino])
+
+
 def _parte_video(video, seg, destino, ov_estatico=None, ov_anim=None, inicio=0):
     frames = int(round(seg * FPS))
     entradas = ["-ss", inicio, "-t", seg + 0.5, "-i", video]
@@ -292,6 +329,17 @@ def _juntar(partes, duracoes, destino):
            "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-movflags", "+faststart", destino])
     mudo.unlink(missing_ok=True)
     return total
+
+
+def instantes(cenas):
+    """Segundo do vídeo em que cada cena está inteira na tela, antes da transição de saída.
+    A cena k entra inteira na soma das durações anteriores e começa a sair TRANSICAO antes do fim."""
+    saida, inicio = [], 0.0
+    for c in cenas:
+        seg = float(c["segundos"])
+        saida.append(inicio + 0.75 * (seg - TRANSICAO))
+        inicio += seg
+    return saida
 
 
 def reels(cenas, destino, gancho="", com_final=True):
@@ -502,8 +550,8 @@ def _casa_das_cenas(cenas):
 
 
 def reels_vibe(cenas, destino, gancho=""):
-    """Reels de um tema: cenas em tela cheia, zoom lento, fade e música. A frase (gancho) aparece SÓ na
-    1ª cena, no painel areia do topo; as outras cenas não têm texto. Sem cartela final."""
+    """Reels de um tema: cenas em tela cheia, zoom lento (vertical) ou deslize (horizontal), fade e música. A frase
+    (gancho) aparece SÓ na 1ª cena, sobre a foto; as outras cenas não têm texto. Sem cartela final."""
     tmp = Path(tempfile.mkdtemp())
     partes, duracoes = [], []
     casa = _casa_das_cenas(cenas)
@@ -512,16 +560,19 @@ def reels_vibe(cenas, destino, gancho=""):
         parte = tmp / f"p{i}.mp4"
         ov = None
         if i == 0 and gancho:
-            painel, _ = painel_gancho(gancho, M.cor_da_casa(casa), cor_txt=M.cor_texto_da_casa(casa))
             ov = tmp / "ove0.png"
-            painel.save(ov)
+            gancho_sobre_foto(gancho, casa).save(ov)
         ov = _ov_credito(ov, T.credito(c["midia"]), tmp, i)
         if eh_video(c["midia"]):
             _parte_video(caminho(c["midia"]), seg, parte, ov)
         else:
-            fundo = tmp / f"bg{i}.png"
-            M.recortar(abrir_foto(c["midia"]), W * 2, H * 2).save(fundo)
-            _parte_imagem(fundo, seg, parte, i, ov)
+            foto = abrir_foto(c["midia"])
+            if i and M.eh_paisagem(foto):  # a 1ª cena fica igual à capa (recorte do centro)
+                _parte_deslize(foto, seg, parte, i, ov)
+            else:
+                fundo = tmp / f"bg{i}.png"
+                M.recortar(foto, W * 2, H * 2).save(fundo)
+                _parte_imagem(fundo, seg, parte, i, ov)
         partes.append(parte)
         duracoes.append(seg)
     _juntar(partes, duracoes, destino)
@@ -530,11 +581,11 @@ def reels_vibe(cenas, destino, gancho=""):
 
 
 def capa_vibe(cenas, destino, gancho=""):
-    """Capa do Reels: a primeira cena com a frase no painel do topo (dentro do recorte 3:4 da grade)."""
+    """Capa do Reels: a primeira cena com a frase sobre a foto (dentro do recorte 3:4 da grade)."""
     base = M.recortar(abrir_foto(cenas[0]["midia"]), W, H).convert("RGBA")
     if gancho:
         casa = _casa_das_cenas(cenas)
-        base.alpha_composite(painel_gancho(gancho, M.cor_da_casa(casa), cor_txt=M.cor_texto_da_casa(casa))[0])
+        base.alpha_composite(gancho_sobre_foto(gancho, casa))
     desenhar_credito(base, T.credito(cenas[0]["midia"]))
     base.convert("RGB").save(destino, quality=93)
 

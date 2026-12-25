@@ -33,7 +33,8 @@ dicas de Pipa precisa estar nos DADOS DAS CASAS ou no GUIA DE PIPA. Se não esti
 inventados; nada de prometer resposta automática por direct; WhatsApp correto; chamada para ação permitida. \
 Disponibilidade e preço: confira contra o CALENDÁRIO DAS CASAS. É grave: oferecer casa OCUPADA no período; \
 dizer "livre" sem estar lá; qualquer valor em R$ diferente do menor valor mostrado para aquela casa e período/janela; \
-citar número em período COM VALOR PROMOCIONAL sem valor escrito; inventar total, desconto ou porcentagem.
+citar número em período COM VALOR PROMOCIONAL sem valor escrito; \
+dar preço da Casa Frida para 7 ou 8 pessoas sem dizer que a diária vale até 6 e que a 7ª e a 8ª pagam R$ 150 por pessoa, por dia; inventar total, desconto ou porcentagem.
 3. REELS DE UM TEMA: o post do feed é um Reels com UMA história só. Todas as cenas são da MESMA casa, ou todas paisagens de Pipa (banco); misturar casa com banco ou duas casas é grave. Os textos de cena ficam vazios: a única frase é o GANCHO, que aparece na capa e tem que dizer o tema do vídeo e combinar com as imagens. Sem repetir foto. Confira a LEGENDA contra as imagens: falar de piscina sem nenhuma imagem de piscina, ou tratar paisagem de banco como se fosse a casa, é grave. No STORY, o texto tem que combinar com a mídia.
 4. FORMA: gancho de 3 a 7 palavras; story até 12 (em mídia "cartao", um cartão só de texto: 6 a 18 palavras); no máximo UMA ênfase com \
 *asteriscos* por texto; sem emojis nos textos de tela; sem CAIXA ALTA; português correto.

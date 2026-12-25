@@ -73,18 +73,22 @@ def _registrar_uso(modelo, uso, quem):
         pass
 
 
-def _sistema(sistema):
+def _sistema(sistema, fixo=""):
     """O briefing da marca (o mesmo para todos os agentes) vai primeiro e fica em cache: as chamadas seguintes
-    do mesmo horário (revisor, segunda rodada, story) pagam ~5% do preço por ele."""
+    do mesmo horário (revisor, segunda rodada, story) pagam ~5% do preço por ele. `fixo` (ex.: o catálogo de
+    mídia) é o segundo trecho em cache: só pode ter texto que não muda entre uma chamada e outra."""
     ctx = contexto_marca()
-    if ctx not in sistema:
-        return sistema
-    papel = sistema.replace(ctx, "").strip()
-    return [{"type": "text", "text": ctx, "cache_control": {"type": "ephemeral"}},
-            {"type": "text", "text": papel}]
+    blocos = []
+    if ctx in sistema:
+        blocos.append({"type": "text", "text": ctx, "cache_control": {"type": "ephemeral"}})
+        sistema = sistema.replace(ctx, "").strip()
+    if fixo:
+        blocos.append({"type": "text", "text": fixo, "cache_control": {"type": "ephemeral"}})
+    return [*blocos, {"type": "text", "text": sistema}] if blocos else sistema
 
 
-def perguntar(sistema, conteudo, esquema=None, esforco="medium", max_tokens=16000, modelo=None, quem="agente"):
+def perguntar(sistema, conteudo, esquema=None, esforco="medium", max_tokens=16000, modelo=None, quem="agente",
+              fixo=""):
     """Uma chamada ao Claude. Com `esquema`, devolve o JSON já lido; sem, devolve o texto."""
     modelo = modelo or MODELO_DIARIO
     output_config = {"effort": esforco}
@@ -96,7 +100,7 @@ def perguntar(sistema, conteudo, esquema=None, esforco="medium", max_tokens=1600
     resp = cliente().beta.messages.create(
         model=modelo,
         max_tokens=max_tokens,
-        system=_sistema(sistema),
+        system=_sistema(sistema, fixo),
         output_config=output_config,
         messages=[{"role": "user", "content": conteudo}],
         **extra,
