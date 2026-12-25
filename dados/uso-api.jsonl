@@ -740,3 +740,12 @@
 {"quando": "2026-12-24T10:43:02", "quem": "redator", "modelo": "claude-opus-5-5", "entrada": 25141, "cache_lido": 13300, "cache_gravado": 0, "saida": 2480, "usd": 0.1528}
 {"quando": "2026-12-24T10:43:20", "quem": "revisor", "modelo": "claude-opus-5-5", "entrada": 3485, "cache_lido": 12468, "cache_gravado": 0, "saida": 1691, "usd": 0.0503}
 {"quando": "2026-12-24T10:44:51", "quem": "diretor de arte", "modelo": "claude-sonnet-5-5", "entrada": 18963, "cache_lido": 0, "cache_gravado": 0, "saida": 731, "usd": 0.0452}
+{"quando": "2026-12-25T10:31:53", "quem": "redator de stories", "modelo": "claude-sonnet-5-5", "entrada": 2101, "cache_lido": 0, "cache_gravado": 21307, "saida": 173, "usd": 0.0592}
+{"quando": "2026-12-25T10:32:03", "quem": "revisor", "modelo": "claude-opus-5-5", "entrada": 1599, "cache_lido": 0, "cache_gravado": 12522, "saida": 850, "usd": 0.086}
+{"quando": "2026-12-25T10:32:05", "quem": "redator de stories", "modelo": "claude-sonnet-5-5", "entrada": 2218, "cache_lido": 21307, "cache_gravado": 0, "saida": 160, "usd": 0.0082}
+{"quando": "2026-12-25T10:32:18", "quem": "revisor", "modelo": "claude-opus-5-5", "entrada": 1518, "cache_lido": 12522, "cache_gravado": 0, "saida": 1254, "usd": 0.0337}
+{"quando": "2026-12-25T10:32:19", "quem": "redator de stories", "modelo": "claude-sonnet-5-5", "entrada": 2687, "cache_lido": 21307, "cache_gravado": 0, "saida": 149, "usd": 0.009}
+{"quando": "2026-12-25T10:32:33", "quem": "revisor", "modelo": "claude-opus-5-5", "entrada": 1505, "cache_lido": 12522, "cache_gravado": 0, "saida": 1379, "usd": 0.0361}
+{"quando": "2026-12-25T10:32:51", "quem": "redator", "modelo": "claude-opus-5-5", "entrada": 3611, "cache_lido": 0, "cache_gravado": 21940, "saida": 1408, "usd": 0.1523}
+{"quando": "2026-12-25T10:33:07", "quem": "revisor", "modelo": "claude-opus-5-5", "entrada": 2675, "cache_lido": 12522, "cache_gravado": 0, "saida": 1638, "usd": 0.046}
+{"quando": "2026-12-25T10:34:14", "quem": "diretor de arte", "modelo": "claude-sonnet-5-5", "entrada": 8500, "cache_lido": 0, "cache_gravado": 0, "saida": 200, "usd": 0.019}
