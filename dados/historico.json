@@ -2700,5 +2700,17 @@
   ],
   "media_id": "18081196694468636",
   "slot": "2026-12-24 20:00"
+ },
+ {
+  "data": "2026-12-25T11:02:41.156565-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: dica-de-pipa",
+  "gancho": "Na Baía dos Golfinhos, só se chega pela areia na *maré baixa*",
+  "midias": [
+   "baia-golfinhos-areia-falesia-commons.jpg"
+  ],
+  "media_id": "18200862529393215",
+  "slot": "2026-12-25 11:00"
  }
 ]
