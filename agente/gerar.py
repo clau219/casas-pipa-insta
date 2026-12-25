@@ -55,19 +55,38 @@ def _renderizar(plano):
     plano["pecas"] = renderizar(plano, SAIDA)
 
 
-def agencia(historico, extra="", rodadas=4, usar_pauta=True):
+class Reprovado(RuntimeError):
+    """A equipe não chegou a um post aprovado."""
+
+
+def agencia(historico, extra="", usar_pauta=True):
+    """O dia da agência. Se há uma ideia aprovada no Hub, ela é a pauta; se a equipe não conseguir um post bom com
+    ela, a ideia sai da fila e o dia segue com a pauta normal."""
+    from . import campanha, ideias
+    ideia = ideias.pauta() if usar_pauta and not extra and not campanha.ativa() else None
+    if ideia:
+        try:
+            plano, ata = _equipe(historico, extra, ideia)
+            plano["ideia"] = ideia["ideia"]
+            return plano, ata
+        except Reprovado as e:  # só reprovação da equipe tira a ideia da fila; falha técnica sobe
+            print(f"aviso: ideia aprovada não virou post: {e}", file=sys.stderr)
+            ideias.barrar(ideia["ideia"], e)
+    from .estrategista import pauta_de_hoje
+    return _equipe(historico, extra, pauta_de_hoje() if usar_pauta else None, usar_pauta=usar_pauta)
+
+
+def _equipe(historico, extra, pauta, rodadas=4, usar_pauta=True):
     """O dia da agência: redator escreve → revisor confere → arte é produzida → diretor de arte aprova.
     Reprovou? O redator reescreve com as correções. O revisor tem poder de veto; o diretor de arte não
     trava o post na última rodada (só registra o aviso)."""
     from .diretor_arte import aplicar_trocas, avaliar
-    from .estrategista import pauta_de_hoje
     from .planejar import catalogo_midia, conferir, planejar, validar
     from .revisor import revisar
 
     catalogo = catalogo_midia()
-    pauta = pauta_de_hoje() if usar_pauta else None
     pedidos_arte = []
-    ata = [f"Estrategista: {'pauta do dia — ' + pauta['tema'] if pauta else ('sem pauta para hoje; redator decidiu' if usar_pauta else 'post extra do dia; redator decidiu')}"]
+    ata = [f"Estrategista: {('ideia aprovada — ' if pauta.get('ideia') else 'pauta do dia — ') + pauta['tema'] if pauta else ('sem pauta para hoje; redator decidiu' if usar_pauta else 'post extra do dia; redator decidiu')}"]
     plano = planejar(historico, extra, pauta)
     ata.append(f"Redator: {plano['post']['formato']} · \"{plano['post']['gancho']}\"")
     for rodada in range(1, rodadas + 1):
@@ -77,7 +96,7 @@ def agencia(historico, extra="", rodadas=4, usar_pauta=True):
         if not rev["aprovado"]:
             ata.append(f"Revisor (rodada {rodada}): REPROVOU — " + " | ".join(rev["problemas"]))
             if ultima:
-                raise RuntimeError("O revisor barrou a publicação: " + " | ".join(rev["problemas"]))
+                raise Reprovado("O revisor barrou a publicação: " + " | ".join(rev["problemas"]))
             plano = planejar(historico, extra, pauta, correcoes="\n".join(f"- {p}" for p in rev["problemas"]), anterior=plano)
             ata.append(f"Redator reescreveu: \"{plano['post']['gancho']}\"")
             continue
@@ -99,7 +118,7 @@ def agencia(historico, extra="", rodadas=4, usar_pauta=True):
             continue
         plano = planejar(historico, extra, pauta, correcoes="\n".join(f"- {p}" for p in arte["problemas"]), anterior=plano)
         ata.append(f"Redator reescreveu: \"{plano['post']['gancho']}\"")
-    raise RuntimeError("A agência não chegou a um post aprovado")
+    raise Reprovado("A agência não chegou a um post aprovado")
 
 
 POST_HOJE = DADOS / "post-hoje.json"

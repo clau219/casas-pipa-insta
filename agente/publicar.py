@@ -68,6 +68,7 @@ def main():
         "media_id": res["media_id"],
         "permalink": res.get("permalink"),
         "do_plano": plano.get("do_plano"),
+        **({"ideia": plano["ideia"]} if plano.get("ideia") else {}),
     })
     gravar_json(HISTORICO, historico)  # grava já, caso o story falhe
 
