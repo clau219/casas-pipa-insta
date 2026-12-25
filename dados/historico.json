@@ -2472,7 +2472,7 @@
   "permalink": "https://www.instagram.com/reel/DhS94BYvc_O/",
   "do_plano": "2026-12-23 12:30",
   "metricas": {
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 0
   }
  },
@@ -2534,10 +2534,7 @@
    "terracota-sala-integrada.jpg"
   ],
   "media_id": "18117898064522778",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-23T20:04:12.252710-03:00",
@@ -2550,10 +2547,7 @@
   ],
   "media_id": "18090658946709505",
   "slot": "2026-12-23 20:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-24T07:03:11.298814-03:00",
@@ -2566,10 +2560,7 @@
   ],
   "media_id": "17984077434135130",
   "slot": "2026-12-24 07:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-24T09:02:41.194442-03:00",
@@ -2582,10 +2573,7 @@
   ],
   "media_id": "18124784242948080",
   "slot": "2026-12-24 09:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-24T11:02:54.925119-03:00",
@@ -2598,10 +2586,7 @@
   ],
   "media_id": "17919852336479285",
   "slot": "2026-12-24 11:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-24T12:36:40.847849-03:00",
@@ -2623,7 +2608,7 @@
   "permalink": "https://www.instagram.com/reel/DhVifRJBmmj/",
   "do_plano": "2026-12-24 12:30",
   "metricas": {
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 0
   }
  },
@@ -2637,10 +2622,7 @@
    "video-de-drone-falesias-vermelhas-em-cur-pexels-28892004-t17.mp4"
   ],
   "media_id": "17916554502605582",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-24T15:33:06.221727-03:00",
@@ -2653,10 +2635,7 @@
   ],
   "media_id": "18136780882862151",
   "slot": "2026-12-24 15:30",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-24T18:04:50.946598-03:00",
@@ -2676,7 +2655,11 @@
   ],
   "media_id": "17984537684922860",
   "permalink": "https://www.instagram.com/reel/DhWICe_KVVW/",
-  "do_plano": "2026-12-24 18:00"
+  "do_plano": "2026-12-24 18:00",
+  "metricas": {
+   "curtidas": 1,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-24T18:04:59.810904-03:00",
@@ -2687,7 +2670,11 @@
   "midias": [
    "pontinha-do-madeiro-commons.jpg"
   ],
-  "media_id": "18175452262464227"
+  "media_id": "18175452262464227",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-24T20:02:29.068105-03:00",
@@ -2699,7 +2686,11 @@
    "cartao"
   ],
   "media_id": "18081196694468636",
-  "slot": "2026-12-24 20:00"
+  "slot": "2026-12-24 20:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-25T11:02:41.156565-03:00",
@@ -2711,6 +2702,41 @@
    "baia-golfinhos-areia-falesia-commons.jpg"
   ],
   "media_id": "18200862529393215",
-  "slot": "2026-12-25 11:00"
+  "slot": "2026-12-25 11:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
+ },
+ {
+  "data": "2026-12-25T18:05:05.707953-03:00",
+  "tipo": "post",
+  "formato": "reels",
+  "pilar": "POV / sonho",
+  "gancho": "POV: um feriado com duas *piscinas*",
+  "legenda": "Feliz Natal de Pipa! 🎄\n\nPOV: você acorda na Casa Frida e a primeira decisão do dia é qual das duas piscinas usar. Depois é espreguiçadeira no deck, churrasco na churrasqueira de inox da varanda e a sala com vista para a água no fim da tarde.\n\nSão 3 suítes (uma com cama king), cozinha completa com ad",
+  "midias": [
+   "frida-piscina.jpg",
+   "frida-piscina-casa.jpg",
+   "frida-deck.jpg",
+   "frida-area-externa.jpg",
+   "frida-sala.jpg",
+   "frida-cozinha.jpg",
+   "frida-quarto.jpg"
+  ],
+  "media_id": "18082678319586701",
+  "permalink": "https://www.instagram.com/reel/DhYs3DcgNhN/",
+  "do_plano": "2026-12-25 18:00"
+ },
+ {
+  "data": "2026-12-25T18:05:23.039296-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story",
+  "gancho": "Post novo no *feed*: vem ver",
+  "midias": [
+   "frida-piscina.jpg"
+  ],
+  "media_id": "17989108145905913"
  }
 ]
