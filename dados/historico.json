@@ -2762,5 +2762,17 @@
   ],
   "media_id": "17984742239918375",
   "slot": "2026-12-26 07:00"
+ },
+ {
+  "data": "2026-12-26T11:02:55.729160-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: pergunta",
+  "gancho": "Almoço de sábado sem pressa: *churrasco* ou massa na varanda? Responde aqui no story com quem você viria.",
+  "midias": [
+   "cartao"
+  ],
+  "media_id": "18389249431246918",
+  "slot": "2026-12-26 11:00"
  }
 ]
