@@ -2671,10 +2671,7 @@
    "pontinha-do-madeiro-commons.jpg"
   ],
   "media_id": "18175452262464227",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-24T20:02:29.068105-03:00",
@@ -2687,10 +2684,7 @@
   ],
   "media_id": "18081196694468636",
   "slot": "2026-12-24 20:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-25T11:02:41.156565-03:00",
@@ -2703,10 +2697,7 @@
   ],
   "media_id": "18200862529393215",
   "slot": "2026-12-25 11:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-25T18:05:05.707953-03:00",
@@ -2726,7 +2717,11 @@
   ],
   "media_id": "18082678319586701",
   "permalink": "https://www.instagram.com/reel/DhYs3DcgNhN/",
-  "do_plano": "2026-12-25 18:00"
+  "do_plano": "2026-12-25 18:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-25T18:05:23.039296-03:00",
@@ -2737,7 +2732,11 @@
   "midias": [
    "frida-piscina.jpg"
   ],
-  "media_id": "17989108145905913"
+  "media_id": "17989108145905913",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-25T20:02:39.249626-03:00",
@@ -2749,7 +2748,11 @@
    "azul-varanda.jpg"
   ],
   "media_id": "18003503868051769",
-  "slot": "2026-12-25 20:00"
+  "slot": "2026-12-25 20:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-26T07:03:07.527835-03:00",
@@ -2761,7 +2764,11 @@
    "tabua-de-mares"
   ],
   "media_id": "17984742239918375",
-  "slot": "2026-12-26 07:00"
+  "slot": "2026-12-26 07:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-26T11:02:55.729160-03:00",
@@ -2773,6 +2780,40 @@
    "cartao"
   ],
   "media_id": "18389249431246918",
-  "slot": "2026-12-26 11:00"
+  "slot": "2026-12-26 11:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
+ },
+ {
+  "data": "2026-12-26T18:04:49.306295-03:00",
+  "tipo": "post",
+  "formato": "reels",
+  "pilar": "Detalhe que encanta",
+  "gancho": "Um sábado sem pressa na *piscina*",
+  "legenda": "Sábado em Pipa pede um dia sem relógio ☀️\n\nNa Casa Azul, a piscina privativa é cercada de jardim. Da sala dá para ver a água, a sala de jantar emenda na cozinha e a cozinha equipada tem cervejeira, para a cerveja estar gelada quando a turma sair da piscina. Ainda tem varanda com mesa de jantar ao ar",
+  "midias": [
+   "azul-piscina.jpg",
+   "azul-jardim.jpg",
+   "azul-entrada.jpg",
+   "azul-sala-estar.jpg",
+   "azul-sala-jantar.jpg",
+   "azul-cozinha.jpg"
+  ],
+  "media_id": "17994050556089320",
+  "permalink": "https://www.instagram.com/reel/DhbRncSzDOp/",
+  "do_plano": "2026-12-26 18:00"
+ },
+ {
+  "data": "2026-12-26T18:05:08.156793-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story",
+  "gancho": "Post novo no *feed*: vem ver",
+  "midias": [
+   "azul-piscina.jpg"
+  ],
+  "media_id": "18104850170657658"
  }
 ]
