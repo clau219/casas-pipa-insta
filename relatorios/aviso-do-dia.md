@@ -1,50 +1,55 @@
-## Programação de hoje — sábado, 26/12/2026
+## Programação de hoje — domingo, 27/12/2026
 
 | Horário | O quê |
 |---|---|
-| 07h00 | Story · Tábua de marés: alta 06h02 (2,32 m) · baixa 11h51 (0,26 m) · alta 18h19 (2,51 m) |
-| 11h00 | Story · Pergunta: "Almoço de sábado sem pressa: churrasco ou massa na varanda? Responde aqui no story com quem você viria." |
-| **18h00** | **Reels** — "Um sábado sem pressa na piscina" + story do post (pronto e aprovado, prévia abaixo) |
-| 20h00 | Story · Dica de pipa: "Em Pipa, a maré decide o passeio: confira a tábua das marés" |
+| 07h00 | Story · Tábua de marés: baixa 00h29 (0,09 m) · alta 06h53 (2,25 m) · baixa 12h38 (0,33 m) · alta 19h08 (2,43 m) |
+| 11h00 | Story · Disponibilidade: "04 a 14/01: diárias a partir de R$ 1.000. Chama no WhatsApp" |
+| **18h00** | **Reels** — "Cobogó, terracota e muita luz" + story do post (pronto e aprovado, prévia abaixo) |
+| 20h00 | Story · Pergunta: "Domingo à noite e a cabeça já em Pipa: praia ou piscina?" |
 
 ### Prévia dos stories
 
 | 07h00 | 11h00 | 20h00 |
 |---|---|---|
-| <img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-26/mares.jpg" width="200"> | <img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-26/story-1100.jpg" width="200"> | <img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-26/story-2000.jpg" width="200"> |
+| <img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-27/mares.jpg" width="200"> | <img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-27/story-1100.jpg" width="200"> | <img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-27/story-2000.jpg" width="200"> |
 
 ### Post das 18h00
 
 **Capa e cenas do Reels (a última imagem é o story):**
 
-<img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-26/post-1800-01.jpg" width="150"> <img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-26/post-1800-02.jpg" width="150"> <img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-26/post-1800-03.jpg" width="150"> <img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-26/post-1800-04.jpg" width="150"> <img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-26/post-1800-05.jpg" width="150"> <img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-26/post-1800-06.jpg" width="150"> <img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-26/post-1800-07.jpg" width="150">
+<img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-27/post-1800-01.jpg" width="150"> <img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-27/post-1800-02.jpg" width="150"> <img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-27/post-1800-03.jpg" width="150"> <img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-27/post-1800-04.jpg" width="150"> <img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-27/post-1800-05.jpg" width="150"> <img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-27/post-1800-06.jpg" width="150"> <img src="https://raw.githubusercontent.com/clau219/casas-pipa-insta/main/relatorios/previas/2026-12-27/post-1800-07.jpg" width="150">
 
 **Legenda:**
 
-> Sábado em Pipa pede um dia sem relógio ☀️
+> Tem casa que a gente lembra pela cor. 🧡
 > 
-> Na Casa Azul, a piscina privativa é cercada de jardim. Da sala dá para ver a água, a sala de jantar emenda na cozinha e a cozinha equipada tem cervejeira, para a cerveja estar gelada quando a turma sair da piscina. Ainda tem varanda com mesa de jantar ao ar livre e churrasqueira.
+> Na Casa Terracota, os cobogós terracota já recebem você no corredor de entrada. Lá dentro, o pé-direito é alto, a luz natural é muita, e a sala, a cozinha e a varanda gourmet formam um ambiente só, aberto para a piscina. Algumas suítes abrem direto para um deck de madeira novo, com pergolado, de frente para a mata.
 > 
-> São 3 suítes, cada uma com seu banheiro e ar-condicionado, para até 6 pessoas. A casa fica no Condomínio Pipa Natureza, numa região tranquila e arborizada, a poucos minutos do centro de Pipa.
+> São 3 suítes com ar-condicionado, cada uma com seu banheiro, para até 7 pessoas. Tudo no Condomínio Pipa Natureza, em meio à mata atlântica, com trilha de cerca de 20 minutos até a Praia do Madeiro.
 > 
-> A casa ainda está livre de 18 a 21/01, com diárias a partir de R$ 1.000. A agenda muda rápido: chama no WhatsApp (84) 99111-8864 e reserva direto, sem taxa de limpeza.
+> Fim de janeiro ainda livre: de 27/01 a 06/02, diárias a partir de R$ 895 (mínimo de 2 noites, sem taxa de limpeza na reserva direta). Disponibilidade muda rápido, então chama no WhatsApp (84) 99111-8864 ✨
 > 
-> Com quem você viria? 💙
+> Salva para a sua próxima viagem a Pipa.
 
-> #pipa #praiadapipa #casadetemporada #casacompiscina #riograndedonorte #nordeste #feriasemfamilia
+> #pipa #praiadapipa #casadetemporada #casacompiscina #riograndedonorte #tibaudosul #nordeste
 
 **Story junto com o post:** "Post novo no feed: vem ver"
 
-**Por quê:** Sábado pede um gancho de experiência, não de data: o post mostra um dia sem pressa na Casa Azul, com fotos pouco vistas, e vende a janela livre de 18 a 21/01.
+**Por quê:** A Terracota volta pelo design, um tema bonito de salvar e enviar, e mostra a janela mais longa ainda livre, de 27/01 a 06/02, sem falar de Réveillon, que está ocupado.
 
 <details><summary>Ata da agência</summary>
 
-- Estrategista: pauta do dia — O almoço sem pressa na Casa Azul: churrasqueira, cervejeira na cozinha, varanda com mesa ao ar livre e piscina ao lado.
-- Redator: reels · "Churrasco e cerveja *gelada* na varanda"
-- Revisor (rodada 1): REPROVOU — Gancho x imagens (regra 3): 'Churrasco e cerveja *gelada* na varanda' promete churrasqueira e varanda, mas nenhuma das 6 cenas mostra isso (piscina, entrada, jardim, sala de estar, sala de jantar, cozinha). Troque o gancho por um tema que as fotos mostram, por exemplo 'Um sábado sem pressa na *piscina*' ou 'Da cozinha à piscina, sem pressa'. Outra saída é usar fotos da churrasqueira e da varanda da Casa Azul, se existirem no catálogo. | Legenda x imagens (regra 3): o 1º parágrafo e a pergunta final ('quem fica na churrasqueira?') giram em torno da churrasqueira, que não aparece em nenhuma cena. Reescreva o foco da legenda para o que o vídeo mostra: piscina cercada de jardim, sala com vista para a piscina, sala de jantar e cozinha com cervejeira. A churrasqueira pode, no máximo, ser citada de passagem como comodidade. Sugestão de pergunta final: 'Com quem você viria?'. | Fato não confirmado (regra 1): 'a churrasqueira e a mesa de jantar ficam na varanda' e 'piscina privativa ao lado'. Os dados da Casa Azul listam 'Varanda com mesa de jantar' e 'Churrasqueira' como itens separados e não dizem que a churrasqueira fica na varanda nem que a piscina fica ao lado dela (isso vale para a Frida, não para a Azul). Escreva só o que está nos dados, por exemplo: 'varanda com mesa de jantar ao ar livre, churrasqueira e piscina privativa cercada de jardim'.
-- Redator reescreveu: "Um sábado sem pressa na *piscina*"
-- Revisor (rodada 2): aprovou — obs.: Gancho x imagens: o gancho promete um sábado na piscina, mas só a 1ª cena mostra a piscina. As outras cinco (jardim, entrada, sala de estar, sala de jantar, cozinha) formam um tour da casa. Duas saídas: trocar o gancho por algo de tour/turma (ex.: 'Três suítes e uma piscina só sua') ou reordenar para fechar com a sala com vista para a piscina em vez da cozinha. | Pilar declarado como 'Detalhe que encanta', mas o vídeo é um tour com 6 ambientes. Ajustar o pilar para 'Tour de uma casa' ou reduzir o vídeo a 2 ou 3 cenas em torno da piscina. | A legenda cita a varanda com mesa ao ar livre e a churrasqueira, que não aparecem em nenhuma cena. Não é falso, mas a frase pode ser encurtada ou trocada por algo que o vídeo mostra (o jardim e a entrada com caminho de pedras). | Coerência de datas: o post vende um 'sábado sem relógio', mas a janela oferecida (18 a 21/01) cai de segunda a quinta. Vale ligar as duas ideias, ex.: 'Esse clima de sábado também cabe numa semana de janeiro'. | O texto do story ('Post novo no *feed*: vem ver') é genérico. Algo ligado à foto da piscina e à janela de janeiro rende mais, ex.: 'Piscina só sua em *janeiro*: ainda tem datas'. | Pelos aprendizados, o ângulo de turma rendeu melhor na Azul ('Seis amigos, três suítes'). Dá para testar esse ângulo no gancho, deixando data e preço na legenda, como já está.
-- Diretor de arte (rodada 2): aprovou, nota 7/10 — Sugestão de gosto (não reprova): a cena 4 (azul-sala-estar.jpg) é a mais fraca, com sofá preto, geladeira vermelha e luz amarelada. Trocar por azul-varanda.jpg deixaria a sequência mais convidativa e ligada ao gancho da piscina. | Sugestão: a sequência fecha em duas cenas de interior parecidas (sala de jantar e cozinha). Uma suíte, como azul-suite-2.jpg, daria mais ritmo ao final.
+- Estrategista: pauta do dia — A arquitetura da Casa Terracota: cobogós terracota, pé-direito alto, muita luz natural e o banheiro com parede terracota.
+- Redator: reels · "Cobogó, terracota e muita *luz*"
+- Revisor (rodada 1): REPROVOU — Legenda, 2º parágrafo: o trecho 'formam um ambiente só, aberto para a piscina' fala de piscina, mas nenhuma das 6 cenas mostra piscina (jardim, entrada, cobogó, sala integrada, cozinha e banheiro). Corrija de um destes jeitos: (a) apague 'aberto para a piscina' e termine em '...formam um ambiente só.'; ou (b) troque uma cena, por exemplo a do banheiro, por uma foto da piscina da Terracota que esteja no catálogo.
+- Redator reescreveu: "Cobogó, terracota e muita *luz*"
+- Revisor (rodada 2): aprovou — obs.: Hashtag #casacompiscina: o vídeo não mostra a piscina e a legenda não fala dela. Troque por #feriasemfamilia ou #pipabrasil. Outra opção é incluir uma foto da piscina da Terracota, se houver no catálogo, porque ela é o maior atrativo da casa e ficou de fora do tour. | Legenda, 'A cor da fachada aparece até no banheiro': os dados não falam da cor da fachada, só dos cobogós terracota. Para ficar 100% fiel, prefira 'A cor dos cobogós aparece até no banheiro, com a parede terracota'. | Os aprendizados do analista mostram a Terracota com 0 curtidas em tours e recomendam testar o ângulo de turma, que funcionou na Frida e na Azul. Vale colocar na legenda uma pergunta como 'Com quem você viria?' ou reforçar o 'cabem 7' e a mesa para 8 da varanda gourmet. | Story 'Post novo no *feed*: vem ver' é genérico e não diz o tema. Algo como 'Uma casa feita de cobogó e *luz*' combina mais com a foto do jardim ao pôr do sol e dá mais motivo para tocar. | A janela 27/01→06/02 encosta no Carnaval (05/02 a 10/02), que está OCUPADO. O calendário marca a janela como livre, mas vale confirmar com o anfitrião, como pede o analista, que a noite de 05/02 está mesmo disponível antes de publicar.
+- Diretor de arte (rodada 2): pediu ajustes, nota 6/10 — cena 2: a entrada é uma foto sem graça, com a luz chapada e a cadeira e o cacto cortados na borda. Trocar por terracota-varanda-gourmet.jpg, que mostra a piscina e a varanda e dá mais desejo. | cena 6: o banheiro termina o Reels com uma imagem fraca (chuveirinho, vaso, tapete). Trocar por terracota-deck-mata.jpg para fechar com a mata e o deck, uma imagem mais forte. | cenas 4 e 5: a sala integrada e a cozinha são muito parecidas (mesma bancada vermelha e mesmos banquinhos), o que deixa o ritmo repetitivo. Trocar a cena 5 por terracota-deck-pergolado.jpg e intercalar interior e exterior. | a capa e a cena 1 estão boas: cobogó e pôr do sol, com texto legível sobre a área do gramado.
+- Fotos trocadas: cena 2: terracota-entrada.jpg → terracota-varanda-gourmet.jpg | cena 5: terracota-cozinha.jpg → terracota-deck-pergolado.jpg | cena 6: terracota-banheiro.jpg → terracota-deck-mata.jpg
+- Revisor (rodada 3): REPROVOU — Legenda, 2º parágrafo: a frase 'A cor da fachada aparece até no banheiro, com a parede terracota.' não está nos DADOS DAS CASAS. Não há nada sobre parede terracota no banheiro nem sobre a cor da fachada, e nenhuma cena mostra banheiro. É fato inventado e a legenda fala de algo que não aparece nas imagens. Corrigir: apagar a frase inteira ou trocá-la por algo que está nos dados e nas fotos, ex.: 'Algumas suítes abrem direto para um deck de madeira novo, com pergolado, de frente para a mata.' Essa frase também casa com as duas últimas cenas.
+- Redator reescreveu: "Cobogó, terracota e muita *luz*"
+- Revisor (rodada 4): aprovou — obs.: Legenda: 'Fim de janeiro ainda livre: de 27/01 a 06/02' entra em fevereiro e encosta no Carnaval, que está OCUPADO na Terracota (05 a 10/02). Sugestão: 'Virada de janeiro para fevereiro ainda livre: de 27/01 a 06/02 (saída no dia 06)'. Confirme com o anfitrião se a noite de 05/02 está mesmo livre. | Story: 'Post novo no *feed*: vem ver' é genérico e não aproveita a foto do cobogó ao pôr do sol. Sugestão: 'Cobogó terracota no *fim de tarde*', ou uma pergunta como 'Você ficaria nesse *deck*?'. | Aprendizado 7 do analista: a Terracota está com 0 curtidas nos tours e nos posts de detalhe. Vale testar um gancho de turma, que funcionou na Frida e na Azul, por exemplo 'Sete amigos, três *suítes*', em vez de mais um tour de arquitetura. | Capa: a foto do jardim ao pôr do sol é bonita, mas a varanda gourmet com a piscina mostra mais o 'melhor da casa' logo no primeiro segundo. Considere trocar a ordem das duas primeiras cenas. | As duas fotos do deck (pergolado e mata) são muito parecidas. Se o redator quiser cortes mais variados, pode deixar só uma delas e fechar o Reels em cerca de 10 segundos.
+- Diretor de arte (rodada 4): aprovou, nota 8/10 — Sugestão de gosto (não reprova): as cenas 5 e 6 são muito parecidas (mesmo deck e pergolado). Se quiser mais variedade, a cena 6 poderia ser outro ângulo, mas o fechamento com a mata funciona e foi pedido antes.
 
 </details>
 
@@ -52,10 +57,11 @@
 
 Não gostou de algo? Me avise antes do horário, ou apague a entrada em `dados/post-hoje.json` / `dados/stories-hoje.json` para a equipe refazer na hora.
 
-### O que saiu ontem (25/12)
-- 11:02 · Story (dica-de-pipa): "Na Baía dos Golfinhos, só se chega pela areia na maré baixa"
-- 18:05 · Reels: "POV: um feriado com duas piscinas" — [ver](https://www.instagram.com/reel/DhYs3DcgNhN/)
+### O que saiu ontem (26/12)
+- 07:03 · Story (mares): "Marés de hoje: alta 06h02 (2,32 m) · baixa 11h51 (0,26 m) · alta 18h19 (2,51 m)"
+- 11:02 · Story (pergunta): "Almoço de sábado sem pressa: churrasco ou massa na varanda? Responde aqui no story com quem você viria."
+- 18:04 · Reels: "Um sábado sem pressa na piscina" — [ver](https://www.instagram.com/reel/DhbRncSzDOp/)
 - 18:05 · Story (story): "Post novo no feed: vem ver"
-- 20:02 · Story (disponibilidade): "Ainda livre de 04 a 14/01: diárias a partir de R$ 1.000"
+- 20:03 · Story (dica-de-pipa): "Em Pipa, a maré decide o passeio: confira a tábua das marés"
 
 Para pedir um post específico hoje: Actions → Instagram diário → Run workflow → campo "pedido".

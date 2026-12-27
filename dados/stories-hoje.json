@@ -1,33 +1,37 @@
 {
- "data": "2026-12-26",
+ "data": "2026-12-27",
  "stories": [
   {
-   "tipo": "pergunta",
-   "porque": "Sábado na hora do almoço, uma pergunta leve chama resposta por mensagem e prepara o clima do Reels das 18h sobre o almoço sem pressa, sem repetir o tipo de hoje (marés) nem de ontem.",
-   "midia": "cartao",
-   "rotulo": "Pergunta de sábado",
-   "texto": "Almoço de sábado sem pressa: *churrasco* ou massa na varanda? Responde aqui no story com quem você viria.",
+   "tipo": "disponibilidade",
+   "porque": "A Casa Azul tem a maior janela livre de janeiro (04 a 14/01), perto o bastante para quem planeja as férias decidir, e o feed das 18h fica com a Terracota.",
+   "midia": "azul-varanda.jpg",
+   "rotulo": "",
+   "texto": "04 a 14/01: diárias a partir de R$ 1.000. Chama no *WhatsApp*",
    "horario": "11:00",
    "ata": [
-    "Redator de stories: pergunta · \"Almoço de sábado sem pressa: *churrasco* ou massa na varanda? Responde aqui no story com quem você viria.\"",
-    "Revisor (rodada 1): aprovou — obs.: O cartão faz duas perguntas ao mesmo tempo ('churrasco ou massa?' e 'com quem você viria?'), e a estratégia pede uma ideia por cartão. Fique com uma só. Sugestão: 'Almoço de sábado sem pressa na varanda: *churrasco* ou massa?' (10 palavras). | 'Responde aqui no story' só funciona se o story tiver uma figurinha de enquete ou de pergunta. Se o cartão sai só como imagem, troque por algo como 'Conta pra gente nas mensagens' ou inclua a enquete na publicação. | Para quem não conhece o perfil, 'na varanda' fica solto. Dá para ancorar com 'na varanda em Pipa'. Se quiser citar uma casa, a churrasqueira existe só na Frida e na Azul; não associe o churrasco à Terracota."
+    "Redator de stories: disponibilidade · \"Casa Azul livre de 04 a 14/01, diárias a partir de R$ 1.000. Chama no *WhatsApp*\"",
+    "Revisor (rodada 1): REPROVOU — Story, forma: o texto tem 16 palavras e passa do limite de 12 para story com foto (azul-varanda.jpg não é cartão). Corte para até 12 palavras e mantenha preço, período e chamada juntos. O selo da foto já mostra 'Casa Azul', então o nome pode sair do texto. Exemplo com 12 palavras: 'Ainda livre de 04 a 14/01, diárias a partir de R$ 1.000'. Nesse caso, a chamada para o WhatsApp vai num sticker de link para wa.me/5584991118864. Outra opção, também com 12 palavras: 'Diárias a partir de R$ 1.000, de 04 a 14/01. Chama no *WhatsApp*'.",
+    "Redator reescreveu: \"Diárias a partir de R$ 1.000, de 04 a 14/01. Chama no *WhatsApp*\"",
+    "Revisor (rodada 2): REPROVOU — Story, forma: o texto tem 13 palavras ('Diárias a partir de R$ 1.000, de 04 a 14/01. Chama no WhatsApp'), e o limite para story com foto é 12. Corte uma palavra sem perder o preço exato, o período e a chamada. Sugestão de 12 palavras: '04 a 14/01: diárias a partir de R$ 1.000. Chama no *WhatsApp*'.",
+    "Redator reescreveu: \"04 a 14/01: diárias a partir de R$ 1.000. Chama no *WhatsApp*\"",
+    "Revisor (rodada 3): aprovou — obs.: A foto azul-varanda.jpg já foi usada 13 vezes em 30 dias. Se houver outra foto da Casa Azul pouco usada (piscina, suíte), troque para o story não parecer repetido. | Acrescente 'ainda livre' para deixar claro que é disponibilidade e dar senso de oportunidade, sem prometer. Por exemplo: 'Ainda livre de 04 a 14/01, a partir de R$ 1.000'. Confira se continua dentro de 12 palavras; hoje o texto já está no limite. | A ênfase rende mais na janela ou no preço do que em 'WhatsApp'. Por exemplo: '*04 a 14/01* ainda livre: diárias a partir de R$ 1.000'. | Story não tem link na bio clicável. Considere pôr o número (84) 99111-8864 ou um sticker de link do WhatsApp para facilitar o contato. | O analista pede confirmar a janela da Azul de 04 a 14/01 com o anfitrião antes de publicar, porque a data está a uma semana."
    ],
-   "previa": "relatorios/previas/2026-12-26/story-1100.jpg"
+   "previa": "relatorios/previas/2026-12-27/story-1100.jpg"
   },
   {
-   "tipo": "dica-de-pipa",
-   "porque": "Hoje a maré baixa foi às 11h51 e a alta é às 18h19; à noite, a dica de conferir a tábua antes do passeio de amanhã usa um tema do guia ainda pouco explorado, com paisagem de Pipa.",
-   "midia": "chapadao-mar-pedras-commons.jpg",
-   "rotulo": "",
-   "texto": "Em Pipa, a *maré* decide o passeio: confira a tábua das marés",
+   "tipo": "pergunta",
+   "porque": "À noite de domingo, uma pergunta leve convida a responder o story e a sonhar com a viagem, sem repetir o tipo do story das 11h (disponibilidade) nem o de ontem às 11h (cartão).",
+   "midia": "cartao",
+   "rotulo": "Pergunta de domingo",
+   "texto": "Domingo à noite e a cabeça já em Pipa: *praia* ou piscina?",
    "horario": "20:00",
    "ata": [
-    "Redator de stories: dica-de-pipa · \"Em Pipa, a *maré* decide o passeio: confira a tábua antes de sair para a praia\"",
-    "Revisor (rodada 1): REPROVOU — Story, texto: tem 16 palavras, e o limite para story com foto é 12. A mídia é uma foto de banco, não um 'cartao', então a faixa de 6 a 18 palavras não vale aqui. Corte para até 12 palavras, por exemplo: 'Em Pipa, a *maré* decide o passeio: confira a tábua das marés' (12 palavras).",
-    "Redator reescreveu: \"Em Pipa, a *maré* decide o passeio: confira a tábua das marés\"",
-    "Revisor (rodada 2): aprovou — obs.: O tema repete a tábua de marés que já sai às 7h. Para o story não soar redundante, dá para fazer a ponte com ela: \"Em Pipa, a *maré* decide o passeio: veja a tábua de hoje\". | \"maré\" e \"marés\" aparecem na mesma frase. Uma alternativa mais enxuta, também com 12 palavras ou menos: \"Em Pipa, a *maré* escolhe a praia: confira antes de sair\". | A foto mostra o mar na maré baixa visto do Chapadão. Se quiser aproveitar a imagem, cite que é a maré baixa que abre as passagens entre as praias, como diz o GUIA DE PIPA. Não diga que a foto é da Baía dos Golfinhos."
+    "Redator de stories: pergunta · \"Domingo à noite e a cabeça já em Pipa: *praia* ou piscina? Responde aqui no story com quem você viria.\"",
+    "Revisor (rodada 1): REPROVOU — Story (cartão): o texto tem 20 palavras, acima do limite de 18 para cartão só de texto. Ele também junta duas ideias, 'praia ou piscina?' e 'com quem você viria', e o cartão pede uma ideia só. Corrija cortando a segunda pergunta e mantendo, por exemplo: 'Domingo à noite e a cabeça já em Pipa: *praia* ou piscina?' (12 palavras, uma ênfase).",
+    "Redator reescreveu: \"Domingo à noite e a cabeça já em Pipa: *praia* ou piscina?\"",
+    "Revisor (rodada 2): aprovou — obs.: O texto diz 'Domingo à noite'. Hoje (27/12/2026) é domingo, então publique este story no horário das 20h, não no das 11h, para a frase fazer sentido. | Se o formato permitir, junte ao cartão uma enquete ou caixa de pergunta (praia × piscina). Assim fica fácil responder e entram as primeiras interações, que hoje estão zeradas."
    ],
-   "previa": "relatorios/previas/2026-12-26/story-2000.jpg"
+   "previa": "relatorios/previas/2026-12-27/story-2000.jpg"
   }
  ]
 }
