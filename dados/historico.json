@@ -2889,5 +2889,17 @@
    "terracota-jardim.jpg"
   ],
   "media_id": "18121692173105975"
+ },
+ {
+  "data": "2026-12-27T20:02:37.749786-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: pergunta",
+  "gancho": "Domingo à noite e a cabeça já em Pipa: *praia* ou piscina?",
+  "midias": [
+   "cartao"
+  ],
+  "media_id": "18119587066843749",
+  "slot": "2026-12-27 20:00"
  }
 ]
