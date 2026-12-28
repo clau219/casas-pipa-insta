@@ -2969,5 +2969,17 @@
    "curtidas": 0,
    "comentarios": 0
   }
+ },
+ {
+  "data": "2026-12-28T20:02:59.306143-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: contagem",
+  "gancho": "Faltam 4 dias para janeiro: Casa Azul com *datas* livres de 04 a 14/01",
+  "midias": [
+   "cartao"
+  ],
+  "media_id": "18122843029797933",
+  "slot": "2026-12-28 20:00"
  }
 ]
