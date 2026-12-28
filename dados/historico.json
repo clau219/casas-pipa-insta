@@ -2913,5 +2913,17 @@
   ],
   "media_id": "18008806167033412",
   "slot": "2026-12-28 07:00"
+ },
+ {
+  "data": "2026-12-28T11:03:00.050946-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: dica-de-pipa",
+  "gancho": "Das nossas casas, trilha de 20 min até a Praia do *Madeiro*",
+  "midias": [
+   "trilha-praia-do-madeiro-commons.jpg"
+  ],
+  "media_id": "18021749507752502",
+  "slot": "2026-12-28 11:00"
  }
 ]
