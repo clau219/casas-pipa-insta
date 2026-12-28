@@ -2807,10 +2807,7 @@
    "azul-piscina.jpg"
   ],
   "media_id": "18104850170657658",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-26T20:03:10.083338-03:00",
@@ -2823,10 +2820,7 @@
   ],
   "media_id": "18152910679648396",
   "slot": "2026-12-26 20:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-27T07:02:46.866339-03:00",
@@ -2839,10 +2833,7 @@
   ],
   "media_id": "17972362305239741",
   "slot": "2026-12-27 07:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-27T11:03:12.725492-03:00",
@@ -2855,10 +2846,7 @@
   ],
   "media_id": "18177787849464357",
   "slot": "2026-12-27 11:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-27T18:04:31.414038-03:00",
@@ -2877,7 +2865,11 @@
   ],
   "media_id": "18144526675785621",
   "permalink": "https://www.instagram.com/reel/Dhd2YskAtoT/",
-  "do_plano": "2026-12-27 18:00"
+  "do_plano": "2026-12-27 18:00",
+  "metricas": {
+   "curtidas": 3,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-27T18:04:48.445821-03:00",
@@ -2888,7 +2880,11 @@
   "midias": [
    "terracota-jardim.jpg"
   ],
-  "media_id": "18121692173105975"
+  "media_id": "18121692173105975",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-27T20:02:37.749786-03:00",
@@ -2900,7 +2896,11 @@
    "cartao"
   ],
   "media_id": "18119587066843749",
-  "slot": "2026-12-27 20:00"
+  "slot": "2026-12-27 20:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-28T07:02:46.517922-03:00",
@@ -2912,7 +2912,11 @@
    "tabua-de-mares"
   ],
   "media_id": "18008806167033412",
-  "slot": "2026-12-28 07:00"
+  "slot": "2026-12-28 07:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-28T11:03:00.050946-03:00",
@@ -2924,6 +2928,41 @@
    "trilha-praia-do-madeiro-commons.jpg"
   ],
   "media_id": "18021749507752502",
-  "slot": "2026-12-28 11:00"
+  "slot": "2026-12-28 11:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
+ },
+ {
+  "data": "2026-12-28T18:05:01.478064-03:00",
+  "tipo": "post",
+  "formato": "reels",
+  "pilar": "Cabe a sua turma",
+  "gancho": "Seis amigos, três suítes, três *banheiros*",
+  "legenda": "Viagem com a turma, e ninguém disputa banheiro 🙌\n\nNa Casa Azul são 3 suítes, cada uma com seu banheiro e ar-condicionado. Duas têm cama de casal e uma tem 2 camas de solteiro. Cabem até 6 pessoas, perfeita para dois ou três casais viajando juntos.\n\nDe dia, a piscina privativa cercada de jardim. À no",
+  "midias": [
+   "azul-piscina.jpg",
+   "azul-varanda.jpg",
+   "azul-sala-estar.jpg",
+   "azul-suite-1.jpg",
+   "azul-suite-3.jpg",
+   "azul-suite-2.jpg",
+   "azul-banheiro.jpg"
+  ],
+  "media_id": "17960344374345982",
+  "permalink": "https://www.instagram.com/reel/DhgbQVau520/",
+  "do_plano": "2026-12-28 18:00"
+ },
+ {
+  "data": "2026-12-28T18:05:19.234321-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story",
+  "gancho": "Post novo no *feed*: vem ver",
+  "midias": [
+   "azul-piscina.jpg"
+  ],
+  "media_id": "18134181922856410"
  }
 ]
