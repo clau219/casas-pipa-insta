@@ -1,64 +1,72 @@
-# Relatório semanal — 21/12/2026
+# Relatório semanal — 28/12/2026
 
-# Relatório semanal: @casafridapipa (14 a 21/12/2026)
+# Relatório semanal: @casafridapipa (22 a 28/12/2026)
 
 ## Resumo em 3 linhas
-- Publicamos 14 vídeos, que somaram 20 curtidas. Na semana passada foram 14 curtidas em 13 vídeos: melhorou um pouco, mas os números ainda são muito pequenos e ninguém comentou.
-- Os melhores vídeos foram os golfinhos, o surf visto de cima e a casa para 8 pessoas, com 3 curtidas cada. Nenhum post tinha passado de 2 curtidas até agora.
-- Ainda não vemos quantas pessoas assistiram, salvaram ou compartilharam, porque falta a sua autorização das estatísticas na Meta. É o que mais atrapalha nosso trabalho.
+- Saíram 10 vídeos, com 15 curtidas e nenhum comentário. Na semana passada foram 13 vídeos e 23 curtidas. Com números tão pequenos, essa diferença ainda não diz muito.
+- O melhor post foi o da arquitetura da Casa Terracota, com 3 curtidas. A Terracota voltou a ter resposta depois de semanas sem nenhuma curtida.
+- Ponto de atenção: saíram 3 posts anunciando o Réveillon na Terracota como "casa livre", fora do plano. Já os posts das datas mais urgentes de janeiro (Frida e Azul) não saíram. Precisamos que você confirme as datas.
 
 ## Números da semana
+Alcance, salvamentos e compartilhamentos continuam indisponíveis porque a Meta ainda não liberou a permissão das estatísticas. Por isso, trabalhamos só com curtidas e comentários.
 
-| | Semana passada | Esta semana |
+| | Esta semana | Semana anterior |
 |---|---|---|
-| Posts | 13 | 14 |
-| Curtidas | 14 | 20 |
-| Curtidas por post | 1,1 | 1,4 |
-| Comentários | 0 | 0 |
+| Posts | 10 | 13 |
 | Alcance | não disponível | não disponível |
 | Salvamentos | não disponível | não disponível |
 | Compartilhamentos | não disponível | não disponível |
+| Comentários | 0 | 0 |
+| Curtidas | 15 | 23 |
+| Curtidas por post | 1,5 | 1,8 |
 
-Alcance, salvamentos e compartilhamentos não aparecem porque a Meta ainda não liberou o acesso às estatísticas da conta.
+O post de hoje (28/12) tem só algumas horas no ar e ainda pode crescer.
 
 ## O que funcionou
-- **Uma baía de *golfinhos* em Pipa**: 3 curtidas. https://www.instagram.com/reel/DhDgwFChCHE/
-- **Surf em Pipa, visto de *cima***: 3 curtidas. https://www.instagram.com/reel/DhGFfJJB34m/
-- **Uma casa para *8* em Pipa**: 3 curtidas. É o melhor post de casa até hoje. https://www.instagram.com/reel/DhGrzBFoj3v/
-- Os posts das casas que mostram a experiência foram melhor que os que só anunciavam datas, como **Seis amigos, três suítes, uma *piscina*** (https://www.instagram.com/reel/Dg-8zTbhGw8/) e **POV: um sábado na *Casa Azul*** (https://www.instagram.com/reel/DhJQC0xPuHz/), com 2 curtidas cada. Na semana passada, os posts de casa tiveram em média 0,5 curtida. Nesta semana, 1,3.
-- O vídeo novo de Pipa **A praia que vira *coração* do alto** teve 2 curtidas. https://www.instagram.com/reel/DhEG7e8qQHU/
+- **"Cobogó, terracota e muita luz"** (3 curtidas, o melhor da semana): https://www.instagram.com/reel/Dhd2YskAtoT/
+  Mostrou a Terracota pelos detalhes da arquitetura e da luz, com fotos que quase não tinham sido usadas.
+- **"Um sábado sem pressa na piscina"** (2 curtidas): https://www.instagram.com/reel/DhbRncSzDOp/
+  Uma cena simples de descanso.
+- **"Réveillon em Pipa: casa livre"** (2 curtidas): https://www.instagram.com/reel/DhQY3CUx-i9/
+- **"Sua turma na virada em Pipa"** (2 curtidas): https://www.instagram.com/reel/DhQ-ZjYNWIH/
+  Esses dois tiveram resposta, mas veja o alerta abaixo.
 
 ## O que não funcionou
-- **Casa Terracota zerada:** **Um dia inteiro na *Casa Terracota*** (https://www.instagram.com/reel/Dg8YLDFBhj2/) e **Acordar com a *mata* na porta** (https://www.instagram.com/reel/DhBhqPAqeyM/) ficaram com 0 curtidas.
-- **Os vizinhos *selvagens* de Pipa**: 0 curtidas. https://www.instagram.com/reel/Dg-XINGBcdW/
-- **Repetição:** **As falésias *coloridas* de Pipa** saiu três vezes em 9 dias (12, 16 e 20/12), com 1 curtida em cada (https://www.instagram.com/reel/DhA7-9sBCNz/ e https://www.instagram.com/reel/DhLPGbrgIXi/).
-- **Posts fora do combinado:** o plano era 1 vídeo por dia às 18h, mas saíram mais 7 vídeos por volta do meio-dia. Não sabemos de onde eles vêm, e foi deles que saíram as repetições.
-- O post das 18h de hoje (reserva direta, sem taxa de limpeza) ainda não aparece nos dados. Vamos conferir se saiu.
-- Os posts de 20 e 21/12 têm menos de 2 dias no ar. Ainda podem crescer, e vamos reavaliar semana que vem.
+- **Véspera e dia de Natal:** os três posts ficaram com 1 curtida cada.
+  - "Pipa vista do alto": https://www.instagram.com/reel/DhVifRJBmmj/
+  - "Do nosso condomínio à Praia do Madeiro": https://www.instagram.com/reel/DhWICe_KVVW/
+  - "POV: um feriado com duas piscinas": https://www.instagram.com/reel/DhYs3DcgNhN/
+  - Provavelmente é efeito do feriado, mas sem o alcance não dá para confirmar.
+- **Tema repetido:** o post do Madeiro repetiu um assunto que já tinha saído em 11/12 ("A pé até a Praia do Madeiro", 2 curtidas). Desta vez teve só 1.
+- **Fora do plano:** não foram publicados dois posts planejados:
+  - Casa Frida, "quem dorme onde", para as datas de 03 a 07/01.
+  - Casa Azul, para casais, para as datas de 04 a 14/01.
+  - No lugar deles saíram 3 posts de Réveillon que não estavam no plano. Pelo nosso calendário, o Réveillon estava ocupado.
 
 ## O que vamos fazer na próxima semana
-1. **Vender janeiro mostrando quem cabe e onde dorme.** Esse foi o tipo de post de casa que mais agradou. O foco será nas datas mais próximas: Casa Frida de 03 a 07/01 e Casa Azul de 04 a 14/01. Vamos testar pela primeira vez um post de fotos deslizáveis (carrossel) no lugar do vídeo. **Antes, precisamos que você confirme se essas datas continuam livres.**
-2. **Pôr ordem na frequência.** Voltamos a 1 vídeo por dia às 18h e vamos descobrir e desligar a publicação do meio-dia. Os vídeos de Pipa só falarão de assuntos novos, como golfinhos e surf, sem repetir tema.
-3. **Três pedidos para você:**
-   - autorizar as estatísticas da conta na Meta (a gente te guia, leva poucos minutos);
-   - contar quantas mensagens no WhatsApp e reservas vieram do Instagram nesta semana;
-   - dizer se a Casa Azul de 18 a 21/12 e o Carnaval da Terracota foram reservados, e se alguém chegou pelo Instagram.
+1. **Confirmar datas com você ainda hoje.**
+   - A Terracota está mesmo livre no Réveillon? Se não estiver, arquivamos os 3 posts para não gerar pedidos que não dá para atender.
+   - A Frida de 03 a 07/01 e a Azul de 04 a 14/01 continuam livres?
+   - Chegou algum contato no WhatsApp vindo do Instagram?
+   - Pedimos também, de novo, que você libere as estatísticas na Meta.
+2. **Publicar no começo da semana os dois posts que ficaram de fora** (Frida e Azul), se as datas continuarem livres. Um deles sai em formato de fotos (carrossel), que ainda não testamos.
+3. **Repetir a receita do melhor post:** mostrar detalhes da arquitetura e cenas de descanso da Frida e da Azul, com fotos pouco usadas, sem repetir temas das últimas duas semanas.
 
 
 ---
 
 ## Pauta dos próximos 7 dias
 
-**Foco da semana:** Vender as janelas livres de janeiro com ganchos de turma e de experiência, que renderam mais que ganchos de data. A Frida (03 a 07/01) e a Azul (04 a 14/01) são as mais urgentes, e a semana serve também para recuperar a Terracota com capas novas. O Réveillon esgotou e fica fora do feed; um único post de Pipa traz um tema concreto e inédito: a trilha do condomínio ao Madeiro.
+**Foco da semana:** Vender as janelas livres mais próximas: Azul de 04 a 14/01 e de 18 a 21/01, Terracota de 10 a 16/01 e de 27/01 a 06/02. Para a Frida, que só tem 2 noites soltas em janeiro, abrimos março e a Semana Santa. Seguindo o analista, os ganchos são concretos (material, luz, cena), as fotos são pouco usadas, há um tema de Pipa inédito e nenhum post oferece casa para o Réveillon.
 
 | Data | Formato | Casa | Tema | Gancho |
 |---|---|---|---|---|
-| 21/12 | reels | casa-frida | Quem dorme onde na Casa Frida com 8 amigos: suíte com cama king, suíte com queen e solteiro, suíte com 3 camas de solteiro, cada uma com banheiro privativo e ar-condicionado. | Oito amigos: quem dorme *onde*? |
-| 22/12 | reels | casa-azul | Casa Azul para casais viajando juntos: 3 suítes, cada uma com seu banheiro e ar-condicionado, e piscina privativa cercada de jardim. | Cada casal com seu *banheiro* |
-| 23/12 | reels | casa-terracota | Na Casa Terracota, sala, cozinha e varanda gourmet são um ambiente só, aberto para a piscina, para reunir até 7 pessoas que gostam de cozinhar e de mesa cheia; e são 3 suítes. | A casa que junta a *turma* |
-| 24/12 | reels | pipa | A Praia do Madeiro, de mar calmo, boa para banho e para aprender surf e onde é comum ver golfinhos, fica a cerca de 20 minutos de trilha do nosso condomínio. | Pouca gente sabe: trilha até o *Madeiro* |
-| 25/12 | reels | casa-frida | POV de um dia de folga na Casa Frida: duas piscinas, deck com espreguiçadeiras e sala com vista para a água. | POV: um feriado com duas *piscinas* |
-| 26/12 | reels | casa-azul | O almoço sem pressa na Casa Azul: churrasqueira, cervejeira na cozinha, varanda com mesa ao ar livre e piscina ao lado. | Churrasco e cerveja *gelada* na varanda |
-| 27/12 | reels | casa-terracota | A arquitetura da Casa Terracota: cobogós terracota, pé-direito alto, muita luz natural e o banheiro com parede terracota. | Cobogó, terracota e muita *luz* |
+| 28/12 | reels | casa-azul | O design da Casa Azul: cobogós brancos, caminho de pedras e jardim, com a janela livre de 04 a 14/01 na legenda. | Cobogós brancos no meio do *jardim* |
+| 29/12 | reels | casa-terracota | Acordar na suíte da Terracota, abrir a porta de vidro e sair no deck de madeira com pergolado, de frente para a mata atlântica. | POV: a suíte abre para a *mata* |
+| 30/12 | reels | pipa | A Praia do Amor vista do alto do Chapadão, o mirante no topo das falésias, onde o contorno da praia lembra um coração. | A praia com forma de *coração* |
+| 31/12 | reels | casa-frida | Quem dorme onde na Casa Frida: suíte com cama king, suíte com queen e uma de solteiro, suíte com três de solteiro, cada uma com seu banheiro. | Uma king, uma queen, quatro *solteiros* |
+| 01/01 | reels | casa-azul | A sala da Casa Azul aberta para a piscina privativa: do sofá ao mergulho em poucos passos, com a suíte que dá para a área da piscina. | Do sofá direto para a *piscina* |
+| 02/01 | reels | casa-terracota | A cozinha completa de bancada vermelha, integrada à sala e aberta para a varanda gourmet e a piscina, para cozinhar com todo mundo junto. | Uma bancada vermelha para cozinhar *junto* |
+| 03/01 | reels | casa-frida | A personalidade da Casa Frida: cores, arte, a fachada moderna e a cozinha de bancada amarela com adega de vinhos. | Cores, arte e bancada *amarela* |
 
 _Quer mudar algo? Edite `dados/pauta-semana.json` ou use o campo "pedido" ao rodar o Instagram diário. Esta pauta entra no ar sozinha._

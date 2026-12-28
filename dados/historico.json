@@ -2881,10 +2881,7 @@
    "terracota-jardim.jpg"
   ],
   "media_id": "18121692173105975",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-27T20:02:37.749786-03:00",
@@ -2952,7 +2949,11 @@
   ],
   "media_id": "17960344374345982",
   "permalink": "https://www.instagram.com/reel/DhgbQVau520/",
-  "do_plano": "2026-12-28 18:00"
+  "do_plano": "2026-12-28 18:00",
+  "metricas": {
+   "curtidas": 1,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-28T18:05:19.234321-03:00",
@@ -2963,6 +2964,10 @@
   "midias": [
    "azul-piscina.jpg"
   ],
-  "media_id": "18134181922856410"
+  "media_id": "18134181922856410",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  }
 ]
