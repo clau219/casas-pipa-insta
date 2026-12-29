@@ -3039,5 +3039,17 @@
    "terracota-deck-mata.jpg"
   ],
   "media_id": "17903884398399126"
+ },
+ {
+  "data": "2026-12-29T20:02:39.782211-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: pergunta",
+  "gancho": "Praia de manhã ou piscina à tarde em Pipa? *Responde* e conta com quem viria.",
+  "midias": [
+   "cartao"
+  ],
+  "media_id": "18064582526799886",
+  "slot": "2026-12-29 20:00"
  }
 ]
