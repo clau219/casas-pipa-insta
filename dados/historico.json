@@ -2867,7 +2867,7 @@
   "permalink": "https://www.instagram.com/reel/Dhd2YskAtoT/",
   "do_plano": "2026-12-27 18:00",
   "metricas": {
-   "curtidas": 3,
+   "curtidas": 4,
    "comentarios": 0
   }
  },
@@ -2894,10 +2894,7 @@
   ],
   "media_id": "18119587066843749",
   "slot": "2026-12-27 20:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-28T07:02:46.517922-03:00",
@@ -2910,10 +2907,7 @@
   ],
   "media_id": "18008806167033412",
   "slot": "2026-12-28 07:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-28T11:03:00.050946-03:00",
@@ -2926,10 +2920,7 @@
   ],
   "media_id": "18021749507752502",
   "slot": "2026-12-28 11:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-28T18:05:01.478064-03:00",
@@ -2951,7 +2942,7 @@
   "permalink": "https://www.instagram.com/reel/DhgbQVau520/",
   "do_plano": "2026-12-28 18:00",
   "metricas": {
-   "curtidas": 1,
+   "curtidas": 2,
    "comentarios": 0
   }
  },
@@ -2980,7 +2971,11 @@
    "cartao"
   ],
   "media_id": "18122843029797933",
-  "slot": "2026-12-28 20:00"
+  "slot": "2026-12-28 20:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-29T07:02:35.964460-03:00",
@@ -2992,7 +2987,11 @@
    "tabua-de-mares"
   ],
   "media_id": "17932600995444370",
-  "slot": "2026-12-29 07:00"
+  "slot": "2026-12-29 07:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-29T11:02:52.373885-03:00",
@@ -3004,6 +3003,41 @@
    "golfinhos-reflexo-falesias-commons.jpg"
   ],
   "media_id": "18137139172743546",
-  "slot": "2026-12-29 11:00"
+  "slot": "2026-12-29 11:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
+ },
+ {
+  "data": "2026-12-29T18:04:15.194517-03:00",
+  "tipo": "post",
+  "formato": "reels",
+  "pilar": "POV / sonho",
+  "gancho": "POV: a suíte abre para a *mata*",
+  "legenda": "Você acorda, abre a porta de vidro e o primeiro passo já é no deck de madeira, com pergolado e cadeiras, de frente para a mata atlântica. 🌿\n\nÉ assim na Casa Terracota, no Condomínio Pipa Natureza, em Pipa (RN): algumas suítes abrem direto para esse deck. São 3 suítes com ar-condicionado, cada uma co",
+  "midias": [
+   "terracota-deck-mata.jpg",
+   "terracota-suite-deck.jpg",
+   "terracota-varanda-gourmet.jpg",
+   "terracota-deck-pergolado.jpg",
+   "terracota-jardim.jpg",
+   "terracota-sala-cozinha.jpg",
+   "terracota-cozinha-piscina.jpg"
+  ],
+  "media_id": "18145706131697450",
+  "permalink": "https://www.instagram.com/reel/Dhi_9abB-jC/",
+  "do_plano": "2026-12-29 18:00"
+ },
+ {
+  "data": "2026-12-29T18:04:36.594960-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story",
+  "gancho": "Post novo no *feed*: vem ver",
+  "midias": [
+   "terracota-deck-mata.jpg"
+  ],
+  "media_id": "17903884398399126"
  }
 ]
