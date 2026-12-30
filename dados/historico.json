@@ -3114,5 +3114,17 @@
    "chapadao-praia-do-amor-aereo-commons.jpg"
   ],
   "media_id": "18664255717046294"
+ },
+ {
+  "data": "2026-12-30T20:02:56.790307-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: detalhe-da-casa",
+  "gancho": "Cada suíte da Casa Frida tem *banheiro* privativo",
+  "midias": [
+   "frida-banheiro.jpg"
+  ],
+  "media_id": "18403106320161591",
+  "slot": "2026-12-30 20:00"
  }
 ]
