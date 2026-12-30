@@ -2956,10 +2956,7 @@
    "azul-piscina.jpg"
   ],
   "media_id": "18134181922856410",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-28T20:02:59.306143-03:00",
@@ -2972,10 +2969,7 @@
   ],
   "media_id": "18122843029797933",
   "slot": "2026-12-28 20:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-29T07:02:35.964460-03:00",
@@ -2988,10 +2982,7 @@
   ],
   "media_id": "17932600995444370",
   "slot": "2026-12-29 07:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-29T11:02:52.373885-03:00",
@@ -3004,10 +2995,7 @@
   ],
   "media_id": "18137139172743546",
   "slot": "2026-12-29 11:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-29T18:04:15.194517-03:00",
@@ -3027,7 +3015,11 @@
   ],
   "media_id": "18145706131697450",
   "permalink": "https://www.instagram.com/reel/Dhi_9abB-jC/",
-  "do_plano": "2026-12-29 18:00"
+  "do_plano": "2026-12-29 18:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-29T18:04:36.594960-03:00",
@@ -3038,7 +3030,11 @@
   "midias": [
    "terracota-deck-mata.jpg"
   ],
-  "media_id": "17903884398399126"
+  "media_id": "17903884398399126",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-29T20:02:39.782211-03:00",
@@ -3050,7 +3046,11 @@
    "cartao"
   ],
   "media_id": "18064582526799886",
-  "slot": "2026-12-29 20:00"
+  "slot": "2026-12-29 20:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-30T07:02:47.150573-03:00",
@@ -3062,7 +3062,11 @@
    "tabua-de-mares"
   ],
   "media_id": "18003500079106317",
-  "slot": "2026-12-30 07:00"
+  "slot": "2026-12-30 07:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-30T11:03:38.154980-03:00",
@@ -3074,6 +3078,41 @@
    "azul-suite-2.jpg"
   ],
   "media_id": "18140143144672866",
-  "slot": "2026-12-30 11:00"
+  "slot": "2026-12-30 11:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
+ },
+ {
+  "data": "2026-12-30T18:11:26.156017-03:00",
+  "tipo": "post",
+  "formato": "reels",
+  "pilar": "Viver Pipa",
+  "gancho": "Do mirante, a praia vira *coração*",
+  "legenda": "Lá de cima, o contorno da Praia do Amor lembra um coração ❤️\n\nEsse mirante é o Chapadão, no alto das falésias de Pipa, com vista para a Praia do Amor e para o mar aberto. É um dos pontos clássicos do fim de tarde por aqui.\n\nLá embaixo, a Praia do Amor tem falésias altas e ondas boas para surf. E rep",
+  "midias": [
+   "chapadao-praia-do-amor-aereo-commons.jpg",
+   "praia-do-amor-do-alto-1-commons.jpg",
+   "mata-da-pipa-falesia-vertical-commons.jpg",
+   "chapadao-visitantes-no-alto-commons.jpg",
+   "chapadao-degraus-mar-turquesa-commons.jpg",
+   "praia-de-pipa-vista-do-alto-da-falesia-m-pexels-27237395.jpg",
+   "vista-de-drone-falesia-vermelha-com-mata-pexels-37641648.jpg"
+  ],
+  "media_id": "17985578640172482",
+  "permalink": "https://www.instagram.com/reel/DhlljzGBjpr/",
+  "do_plano": "2026-12-30 18:00"
+ },
+ {
+  "data": "2026-12-30T18:11:44.016906-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story",
+  "gancho": "Post novo no *feed*: vem ver",
+  "midias": [
+   "chapadao-praia-do-amor-aereo-commons.jpg"
+  ],
+  "media_id": "18664255717046294"
  }
 ]
