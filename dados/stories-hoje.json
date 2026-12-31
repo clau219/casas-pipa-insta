@@ -1,25 +1,33 @@
 {
- "data": "2026-12-30",
+ "data": "2026-12-31",
  "stories": [
   {
+   "tipo": "dica-de-pipa",
+   "porque": "Último dia do ano e o story do almoço ainda não teve dica de Pipa; o Chapadão é um mirante explicado a quem não conhece, sem repetir tipo nem mídia de ontem ou de hoje.",
+   "midia": "chapadao-degraus-mar-turquesa-commons.jpg",
+   "rotulo": "",
+   "texto": "Em Pipa, o Chapadão é o mirante sobre o *mar* aberto",
    "horario": "11:00",
-   "tipo": "-",
-   "midia": "",
-   "texto": "",
-   "erro": "O revisor barrou o story: Story, texto: 'a partir de R$ 710' sem a palavra 'diária' parece o valor total da Semana Santa. A estratégia permite apenas 'diárias a partir de R$ X', e o valor solto pode dar a entender um total inventado. Correção: 'Semana Santa *livre*: diárias a partir de R$ 710. Chama"
+   "ata": [
+    "Redator de stories: dica-de-pipa · \"Em Pipa, o Chapadão é a falésia com vista para o *mar* aberto\"",
+    "Revisor (rodada 1): REPROVOU — Story, texto: tem 13 palavras ('Em Pipa, o Chapadão é a falésia com vista para o *mar* aberto'). Em mídia de foto, que não é 'cartao', o limite é 12. Corte pelo menos uma palavra. Sugestão (11 palavras, mais fiel ao GUIA DE PIPA, que define o Chapadão como mirante no alto das falésias): 'Chapadão: o mirante de Pipa no alto das falésias, sobre o *mar*'. Outra opção: 'Em Pipa, o Chapadão é o mirante sobre o *mar* aberto' (10 palavras).",
+    "Redator reescreveu: \"Em Pipa, o Chapadão é o mirante sobre o *mar* aberto\"",
+    "Revisor (rodada 2): aprovou — obs.: A foto do Chapadão já saiu 3 vezes nos últimos 30 dias. Se houver outra paisagem autorizada, prefira ela para não cansar quem já viu. | O guia traz detalhes mais concretos, como a vista da Praia do Amor em forma de coração e o fato de ser um ponto clássico do fim de tarde. Uma opção que rende mais curiosidade: \"Do alto do Chapadão, a Praia do Amor vira *coração*\". Ela também tem 11 palavras e explica o lugar. | A ênfase em *mar* sozinha diz pouco. Experimente marcar \"*mar aberto*\" ou \"*mirante*\" para destacar a ideia principal."
+   ],
+   "previa": "relatorios/previas/2026-12-31/story-1100.jpg"
   },
   {
-   "tipo": "detalhe-da-casa",
-   "porque": "Hoje já saíram marés, pergunta e o feed sobre Pipa; às 20h um detalhe das casas, com foto pouco usada, fecha o dia sem repetir tipo nem mídia.",
-   "midia": "frida-banheiro.jpg",
-   "rotulo": "",
-   "texto": "Cada suíte da Casa Frida tem *banheiro* privativo",
+   "tipo": "pergunta",
+   "porque": "Noite de 31/12, todo mundo planejando o próximo ano: uma pergunta leve puxa respostas por mensagem, sem oferecer casa para o Réveillon e sem repetir tipo nem mídia de hoje.",
+   "midia": "cartao",
+   "rotulo": "Pergunta para você",
+   "texto": "Qual será a sua primeira viagem de 2027? Responde aqui: *Pipa* entra na lista?",
    "horario": "20:00",
    "ata": [
-    "Redator de stories: detalhe-da-casa · \"Cada suíte da Casa Frida tem *banheiro* privativo\"",
-    "Revisor (rodada 1): aprovou — obs.: O selo com o nome da casa já entra sozinho pela foto. Dá para enxugar para \"Cada suíte tem seu *banheiro* privativo\" e evitar repetir o nome. | Para dar mais concretude, vale citar o número, que está nos dados: \"3 suítes, 3 banheiros privativos\". Fica mais forte para quem viaja em grupo ou com outros casais."
+    "Redator de stories: pergunta · \"Qual será a sua primeira viagem de 2027? Responde aqui: *Pipa* entra na lista?\"",
+    "Revisor (rodada 1): aprovou — obs.: O cartão traz duas perguntas, mas a estratégia pede uma ideia por cartão. Sugestão mais enxuta: \"Sua primeira viagem de 2027 já tem destino? *Pipa* entra na lista?\" | \"Responde aqui\" só funciona se o story tiver uma caixa de pergunta ou uma enquete. Se o cartão sair só com texto, troque por \"Responde no direct\" ou use uma enquete Sim/Não. Não prometa nenhuma resposta automática. | Para quem não conhece Pipa, vale localizar o destino. Exemplo: \"*Pipa*, no litoral do RN, entra na lista?\". Pipa é o destino da marca, então isso não barra o story. | Como hoje é 31/12, o gancho de virada de ano está no ponto. Garanta só que este story não divida o dia com outro story de pergunta ou com o mesmo cartão às 11h ou às 20h. A regra é nunca repetir o mesmo tipo nem a mesma mídia no dia."
    ],
-   "previa": "relatorios/previas/2026-12-30/story-2000.jpg"
+   "previa": "relatorios/previas/2026-12-31/story-2000.jpg"
   }
  ]
 }
