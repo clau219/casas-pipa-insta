@@ -3031,10 +3031,7 @@
    "terracota-deck-mata.jpg"
   ],
   "media_id": "17903884398399126",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-29T20:02:39.782211-03:00",
@@ -3047,10 +3044,7 @@
   ],
   "media_id": "18064582526799886",
   "slot": "2026-12-29 20:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-30T07:02:47.150573-03:00",
@@ -3063,10 +3057,7 @@
   ],
   "media_id": "18003500079106317",
   "slot": "2026-12-30 07:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-30T11:03:38.154980-03:00",
@@ -3079,10 +3070,7 @@
   ],
   "media_id": "18140143144672866",
   "slot": "2026-12-30 11:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-30T18:11:26.156017-03:00",
@@ -3102,7 +3090,11 @@
   ],
   "media_id": "17985578640172482",
   "permalink": "https://www.instagram.com/reel/DhlljzGBjpr/",
-  "do_plano": "2026-12-30 18:00"
+  "do_plano": "2026-12-30 18:00",
+  "metricas": {
+   "curtidas": 1,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-30T18:11:44.016906-03:00",
@@ -3113,7 +3105,11 @@
   "midias": [
    "chapadao-praia-do-amor-aereo-commons.jpg"
   ],
-  "media_id": "18664255717046294"
+  "media_id": "18664255717046294",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-30T20:02:56.790307-03:00",
@@ -3125,7 +3121,11 @@
    "frida-banheiro.jpg"
   ],
   "media_id": "18403106320161591",
-  "slot": "2026-12-30 20:00"
+  "slot": "2026-12-30 20:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-31T07:03:18.988481-03:00",
@@ -3137,7 +3137,11 @@
    "tabua-de-mares"
   ],
   "media_id": "18125210917951048",
-  "slot": "2026-12-31 07:00"
+  "slot": "2026-12-31 07:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-31T11:02:38.890198-03:00",
@@ -3149,6 +3153,42 @@
    "chapadao-degraus-mar-turquesa-commons.jpg"
   ],
   "media_id": "18137689249828913",
-  "slot": "2026-12-31 11:00"
+  "slot": "2026-12-31 11:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
+ },
+ {
+  "data": "2026-12-31T18:04:11.894922-03:00",
+  "tipo": "post",
+  "formato": "reels",
+  "pilar": "Prova prática",
+  "gancho": "Da piscina até a suíte *king*",
+  "legenda": "Da piscina até a hora de dormir: um passeio pela Casa Frida, no Condomínio Pipa Natureza ☀️\n\nLá fora tem piscina, área externa com pergolado e varanda com churrasqueira de inox. Dentro, a sala tem vista para a piscina e a cozinha completa tem bancada amarela.\n\nE quem dorme onde? 🛏️\nSuíte 1: cama kin",
+  "midias": [
+   "frida-piscina-casa.jpg",
+   "frida-fachada.jpg",
+   "frida-piscina.jpg",
+   "frida-area-externa.jpg",
+   "frida-sala.jpg",
+   "frida-cozinha.jpg",
+   "frida-quarto.jpg",
+   "frida-quarto-solteiro.jpg"
+  ],
+  "media_id": "18035332910758312",
+  "permalink": "https://www.instagram.com/reel/DhoJiUJChh0/",
+  "do_plano": "2026-12-31 18:00"
+ },
+ {
+  "data": "2026-12-31T18:04:29.208923-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story",
+  "gancho": "Post novo no *feed*: vem ver",
+  "midias": [
+   "frida-piscina-casa.jpg"
+  ],
+  "media_id": "18462267727133642"
  }
 ]
