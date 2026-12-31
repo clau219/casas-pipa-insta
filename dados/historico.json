@@ -3190,5 +3190,17 @@
    "frida-piscina-casa.jpg"
   ],
   "media_id": "18462267727133642"
+ },
+ {
+  "data": "2026-12-31T20:03:21.557420-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: pergunta",
+  "gancho": "Qual será a sua primeira viagem de 2027? Responde aqui: *Pipa* entra na lista?",
+  "midias": [
+   "cartao"
+  ],
+  "media_id": "18381305104208600",
+  "slot": "2026-12-31 20:00"
  }
 ]
