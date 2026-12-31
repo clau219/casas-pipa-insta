@@ -3138,5 +3138,17 @@
   ],
   "media_id": "18125210917951048",
   "slot": "2026-12-31 07:00"
+ },
+ {
+  "data": "2026-12-31T11:02:38.890198-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: dica-de-pipa",
+  "gancho": "Em Pipa, o Chapadão é o mirante sobre o *mar* aberto",
+  "midias": [
+   "chapadao-degraus-mar-turquesa-commons.jpg"
+  ],
+  "media_id": "18137689249828913",
+  "slot": "2026-12-31 11:00"
  }
 ]
