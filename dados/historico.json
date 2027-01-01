@@ -3106,10 +3106,7 @@
    "chapadao-praia-do-amor-aereo-commons.jpg"
   ],
   "media_id": "18664255717046294",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-30T20:02:56.790307-03:00",
@@ -3122,10 +3119,7 @@
   ],
   "media_id": "18403106320161591",
   "slot": "2026-12-30 20:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-31T07:03:18.988481-03:00",
@@ -3138,10 +3132,7 @@
   ],
   "media_id": "18125210917951048",
   "slot": "2026-12-31 07:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-31T11:02:38.890198-03:00",
@@ -3154,10 +3145,7 @@
   ],
   "media_id": "18137689249828913",
   "slot": "2026-12-31 11:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-31T18:04:11.894922-03:00",
@@ -3178,7 +3166,11 @@
   ],
   "media_id": "18035332910758312",
   "permalink": "https://www.instagram.com/reel/DhoJiUJChh0/",
-  "do_plano": "2026-12-31 18:00"
+  "do_plano": "2026-12-31 18:00",
+  "metricas": {
+   "curtidas": 2,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-31T18:04:29.208923-03:00",
@@ -3189,7 +3181,11 @@
   "midias": [
    "frida-piscina-casa.jpg"
   ],
-  "media_id": "18462267727133642"
+  "media_id": "18462267727133642",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-31T20:03:21.557420-03:00",
@@ -3201,7 +3197,11 @@
    "cartao"
   ],
   "media_id": "18381305104208600",
-  "slot": "2026-12-31 20:00"
+  "slot": "2026-12-31 20:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2027-01-01T07:02:34.415833-03:00",
@@ -3213,7 +3213,11 @@
    "tabua-de-mares"
   ],
   "media_id": "18099863597278097",
-  "slot": "2027-01-01 07:00"
+  "slot": "2027-01-01 07:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2027-01-01T11:02:36.694485-03:00",
@@ -3225,6 +3229,41 @@
    "cartao"
   ],
   "media_id": "18120890423614021",
-  "slot": "2027-01-01 11:00"
+  "slot": "2027-01-01 11:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
+ },
+ {
+  "data": "2027-01-01T18:05:22.447752-03:00",
+  "tipo": "post",
+  "formato": "reels",
+  "pilar": "Tour de uma casa",
+  "gancho": "Piscina privativa cercada de *jardim*",
+  "legenda": "Primeiro dia de 2027 e a cabeça já está na próxima viagem? 🌴\n\nNa Casa Azul, a piscina é privativa e cercada de jardim, com varanda e mesa de jantar ao ar livre ao lado. Dá para passar o dia entre um mergulho e outro, sem pressa.\n\nSão 3 suítes, cada uma com banheiro privativo e ar-condicionado, para ",
+  "midias": [
+   "azul-piscina.jpg",
+   "azul-jardim.jpg",
+   "azul-entrada.jpg",
+   "azul-fachada.jpg",
+   "azul-sala.jpg",
+   "azul-cozinha.jpg",
+   "azul-suite-3.jpg"
+  ],
+  "media_id": "18006146214047339",
+  "permalink": "https://www.instagram.com/reel/DhqudKkyL3E/",
+  "do_plano": "2027-01-01 18:00"
+ },
+ {
+  "data": "2027-01-01T18:05:39.164940-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story",
+  "gancho": "Post novo no *feed*: vem ver",
+  "midias": [
+   "azul-piscina.jpg"
+  ],
+  "media_id": "18111574985338521"
  }
 ]
