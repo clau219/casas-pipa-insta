@@ -1,90 +1,88 @@
 {
- "data": "2026-12-31",
+ "data": "2027-01-01",
  "posts": {
   "18:00": {
-   "pilar": "Prova prática",
-   "porque": "É o primeiro teste de \"quem dorme onde\" em Reels, para puxar comentários com a pergunta \"6, 7 ou 8?\". A oferta é a janela livre da Frida a partir de 01/03, sem tocar no Réveillon, que está ocupado.",
+   "pilar": "Tour de uma casa",
+   "porque": "No primeiro dia de 2027 muita gente planeja a próxima viagem, e um tour da Casa Azul com fotos pouco usadas ajuda a vender as janelas ainda livres de 18 a 21/01 e de 01 a 06/02.",
    "post": {
     "formato": "reels",
-    "gancho": "Da piscina até a suíte *king*",
+    "gancho": "Piscina privativa cercada de *jardim*",
     "cenas": [
      {
-      "midia": "frida-piscina-casa.jpg",
+      "midia": "azul-piscina.jpg",
       "texto": "",
-      "segundos": 2.45
+      "segundos": 2.5
      },
      {
-      "midia": "frida-fachada.jpg",
+      "midia": "azul-jardim.jpg",
       "texto": "",
-      "segundos": 1.76
+      "segundos": 2.0
      },
      {
-      "midia": "frida-piscina.jpg",
+      "midia": "azul-entrada.jpg",
       "texto": "",
-      "segundos": 1.76
+      "segundos": 2.0
      },
      {
-      "midia": "frida-area-externa.jpg",
+      "midia": "azul-fachada.jpg",
       "texto": "",
-      "segundos": 1.76
+      "segundos": 2.0
      },
      {
-      "midia": "frida-sala.jpg",
+      "midia": "azul-sala.jpg",
       "texto": "",
-      "segundos": 1.76
+      "segundos": 2.0
      },
      {
-      "midia": "frida-cozinha.jpg",
+      "midia": "azul-cozinha.jpg",
       "texto": "",
-      "segundos": 1.76
+      "segundos": 2.0
      },
      {
-      "midia": "frida-quarto.jpg",
+      "midia": "azul-suite-3.jpg",
       "texto": "",
-      "segundos": 1.76
-     },
-     {
-      "midia": "frida-quarto-solteiro.jpg",
-      "texto": "",
-      "segundos": 1.96
+      "segundos": 2.0
      }
     ],
-    "legenda": "Da piscina até a hora de dormir: um passeio pela Casa Frida, no Condomínio Pipa Natureza ☀️\n\nLá fora tem piscina, área externa com pergolado e varanda com churrasqueira de inox. Dentro, a sala tem vista para a piscina e a cozinha completa tem bancada amarela.\n\nE quem dorme onde? 🛏️\nSuíte 1: cama king, ar-condicionado, ventilador de teto e TV.\nSuíte 2: cama queen + 1 de solteiro, ar-condicionado, ventilador de teto e TV com Chromecast.\nSuíte 3: 3 camas de solteiro e ar-condicionado.\n\nCada suíte tem seu banheiro, e a casa tem 3,5 banheiros no total. Ninguém briga pela fila do chuveiro depois da praia.\n\nA casa recebe até 8 pessoas. A diária vale para até 6, e a 7ª e a 8ª pessoa pagam R$ 150 cada uma, por dia.\n\nA Frida está livre a partir de 01/03, com diárias a partir de R$ 540 (reserva direta, sem taxa de limpeza). Chama no WhatsApp (84) 99111-8864 para ver a sua data.\n\nE aí, vocês seriam 6, 7 ou 8? Conta aqui nos comentários 👇\n\nFeliz Ano Novo, e que 2027 tenha Pipa no roteiro ✨",
+    "legenda": "Primeiro dia de 2027 e a cabeça já está na próxima viagem? 🌴\n\nNa Casa Azul, a piscina é privativa e cercada de jardim, com varanda e mesa de jantar ao ar livre ao lado. Dá para passar o dia entre um mergulho e outro, sem pressa.\n\nSão 3 suítes, cada uma com banheiro privativo e ar-condicionado, para até 6 pessoas. Tem também churrasqueira, cozinha equipada com cervejeira e Smart TV na sala.\n\nA casa fica no Condomínio Pipa Natureza, em Tibau do Sul (RN). Dali sai uma trilha de cerca de 20 minutos até a Praia do Madeiro, de mar mais calmo, onde é comum ver golfinhos.\n\nAinda livre de 18 a 21/01 e de 01 a 06/02, com diárias a partir de R$ 1.000. O mínimo é de 2 noites, e a reserva direta não tem taxa de limpeza.\n\nChama no WhatsApp (84) 99111-8864 e reserve direto, sem taxa de plataforma. 💙\n\nCom quem você viria?",
     "hashtags": [
      "#pipa",
      "#praiadapipa",
-     "#casadetemporada",
      "#casacompiscina",
-     "#feriasemfamilia",
+     "#casadetemporada",
      "#riograndedonorte",
-     "#tibaudosul"
+     "#feriasemfamilia",
+     "#nordeste"
     ]
    },
    "story": {
-    "midia": "frida-piscina-casa.jpg",
+    "midia": "azul-piscina.jpg",
     "texto": "Post novo no *feed*: vem ver"
    },
    "ata": [
-    "Estrategista: pauta do dia — Quem dorme onde na Casa Frida: suíte com cama king, suíte com queen e uma de solteiro, suíte com três de solteiro, cada uma com seu banheiro.",
-    "Redator: reels · \"Uma king, uma queen, quatro *solteiros*\"",
-    "Revisor (rodada 1): aprovou — obs.: Gancho: 'quatro *solteiros*' pode ser lido como 'quatro pessoas solteiras' por quem vê a capa por 3 segundos. Para deixar claro que se trata de camas, sem passar de 7 palavras, sugiro 'Cama king, queen e quatro de *solteiro*' ou 'Quem dorme onde: 8 lugares em 3 *suítes*'. | Legenda: troque 'A Frida está livre a partir de 01/03' por 'A Frida ainda tem datas livres a partir de 01/03'. A disponibilidade muda rápido, e a estratégia prefere 'ainda livre' a prometer. | Legenda: vale citar a Semana Santa (25 a 29/03), que está LIVRE e dentro da mesma janela. Data concreta tende a puxar mais contato. Mantenha um único 'a partir de R$' no post: o de R$ 540 da janela de 01/03 já atende. | Story: 'Post novo no *feed*: vem ver' é genérico e não conversa com a foto do quarto. Algo como 'Quem dorme onde na *Frida*? Tá no feed' (8 palavras) liga o texto à imagem e ao tema. | Cena 1 e story usam a mesma foto (frida-quarto.jpg). Não é erro, mas o story poderia usar frida-quarto-solteiro.jpg para variar. | Os aprendizados pediam o teste 'quem dorme onde' em carrossel, para medir comentários. Este sai em Reels, então anote que o teste de formato continua pendente. | As cenas 4 a 6 (sala, área externa e piscina) saem do tema 'quem dorme onde'. Se quiser a história mais fechada, encerre com a piscina e corte a sala, ou cite na legenda a piscina e a área externa como o lugar onde a turma se encontra.",
-    "Diretor de arte (rodada 1): pediu ajustes, nota 5/10 — capa (cena 1): a foto do quarto é escura, com piso cinza grande em primeiro plano, e não é a imagem mais forte do tema; trocar a capa por frida-piscina-casa.jpg, que tem céu azul, piscina turquesa e fachada moderna | gancho: 'Uma king, uma queen, quatro solteiros' fala de camas, mas a foto de capa mostra só uma cama de casal e um sofá; com a capa da piscina o gancho não combina, então reescrever para algo como 'Piscina, deck e sombra: a Casa Frida em Pipa' | cena 3: o banheiro (vaso sanitário, lixeira) é pouco atraente e quebra o ritmo; trocar por frida-piscina.jpg | cena 4: frida-sala-integrada.jpg está torta, com o sofá cortado na parte de baixo; trocar por frida-cozinha.jpg, que mostra a bancada amarela | ritmo: a sequência começa com dois quartos seguidos e termina na piscina; reordenar para fachada/piscina, área externa, sala e cozinha, depois quartos, com a cena 6 trocada por frida-fachada.jpg | story: usa a foto escura do quarto; trocar por uma foto de piscina ou fachada, mantendo a coerência com a nova capa",
-    "Redator reescreveu: \"Da piscina até a suíte *king*\"",
-    "Revisor (rodada 2): aprovou — obs.: Gancho x imagens: o gancho promete 'a suíte *king*', mas o catálogo descreve frida-quarto.jpg como 'quarto com cama de casal e sofá', sem confirmar que é a suíte king, e o vídeo termina em frida-quarto-solteiro.jpg. Confirme que frida-quarto.jpg é a Suíte 1 (king) e coloque essa cena por último, para o vídeo fechar na promessa do gancho. Outra saída é trocar o gancho por algo como 'Da piscina até a *hora de dormir*', que já está na legenda. | A legenda cita a 'varanda com churrasqueira de inox', mas nenhuma cena mostra a churrasqueira com clareza. Se frida-area-externa.jpg não a mostra, tire a churrasqueira desse trecho ou troque por algo que aparece nas imagens. | A legenda tem 4 emojis (☀️ 🛏️ 👇 ✨), e a estratégia pede de 1 a 3. Tire um deles, por exemplo o ✨ da despedida. | Disponibilidade: troque 'A Frida está livre a partir de 01/03' por 'A Frida ainda tem datas livres de 01/03 a 30/05'. Fica mais preciso (é a janela do calendário) e evita prometer o que pode mudar. | Story: 'Post novo no *feed*: vem ver' é genérico. Algo como 'Quem dorme onde na casa para *8*?' puxa mais e continua com no máximo 12 palavras. | A estratégia pede que o gancho de 'Prova prática' deixe claro o 'quem dorme onde'. Vale testar na capa algo mais direto ao tema, como 'Quem dorme onde, para até *8*'. É só sugestão.",
-    "Diretor de arte (rodada 2): aprovou, nota 8/10 — Sugestão de gosto: a cena 8 (camas de solteiro) é branca e sem graça como final; se quiser, trocar por frida-deck.jpg para fechar com um clima de lazer, mas não reprova. | Sugestão de gosto: o gancho fala em 'suíte king' e a sequência termina em quartos com camas de solteiro; ok, pois a cena 7 mostra a cama de casal."
+    "Estrategista: pauta do dia — A sala da Casa Azul aberta para a piscina privativa: do sofá ao mergulho em poucos passos, com a suíte que dá para a área da piscina.",
+    "Redator: reels · \"Do sofá direto para a *piscina*\"",
+    "Revisor (rodada 1): REPROVOU — Legenda vazia ou curta demais: escreva o contexto, a dica e o convite para o WhatsApp.",
+    "Redator reescreveu: \"Do sofá direto para a *piscina*\"",
+    "Revisor (rodada 2): aprovou — obs.: Legenda, 2º parágrafo: 'uma das suítes tem acesso direto à área da piscina: acordou, já está na beira da água' não aparece nos dados das casas, só na descrição da foto do catálogo ('Suíte com acesso à área da piscina'). Por segurança, tire o 'direto' e o 'acordou, já está na beira da água' e use algo como 'uma das suítes abre para a área da piscina'. Outra opção é confirmar com o anfitrião e incluir essa informação em casas.json. | Disponibilidade: a Casa Azul tem janelas mais próximas e urgentes, 04→07/01 e 10→14/01, também a partir de R$ 1.000. Como vender o que está livre logo é a prioridade, vale citar pelo menos a de 10 a 14/01 junto com a de 18 a 21/01. A de 01 a 06/02 pode ficar para outro post. | Story: 'Post novo no *feed*: vem ver' é genérico. Um texto ligado à cena rende mais e continua dentro do limite, por exemplo: 'Da sala já dá para ver a *piscina*'. | A legenda cita churrasqueira e varanda com mesa ao ar livre, que não aparecem nas imagens. Não chega a ser erro, mas você pode encurtar esse trecho e deixar o foco no que o vídeo mostra: sala, piscina, jardim, suíte e cozinha. | O Madeiro saiu em 11/12 e em 24/12. Aqui ele aparece só de passagem na legenda, o que está ok. Só não deixe a trilha virar o destaque de novo antes de completar 14 dias.",
+    "Diretor de arte (rodada 2): pediu ajustes, nota 5/10 — capa: azul-sala-estar.jpg é escura, de ângulo torto e com cara de foto de celular, e o gancho fala da piscina mas ela mal aparece ao fundo; a capa não é a imagem mais forte. Trocar a cena 1 por azul-piscina-jardim.jpg (piscina com jardim, mais forte e combina com o gancho) | cena 2: azul-sala.jpg é quase igual à capa (mesma sala), ficou repetida, foto torta e com sofá cortado em primeiro plano. Trocar por azul-fachada.jpg | cena 3: azul-piscina.jpg está bonita, mas com a nova capa vira a cena de piscina; manter | cena 5: azul-suite-2.jpg é escura, torta e sem graça. Trocar por azul-varanda.jpg (varanda ao lado da piscina, reforça o gancho) | cena 6: azul-cozinha.jpg é torta, com luz fria e bagunça na bancada; não fecha bem. Trocar por azul-suite-3.jpg ou manter só se não houver opção melhor; sugiro azul-suite-3.jpg | sequência: a ordem ficou sem lógica (duas salas seguidas). Sugestão: piscina-jardim, fachada, piscina, jardim, varanda, suíte",
+    "Fotos trocadas: cena 1: azul-sala-estar.jpg → azul-piscina-jardim.jpg | cena 2: azul-sala.jpg → azul-fachada.jpg | cena 5: azul-suite-2.jpg → azul-varanda.jpg | cena 6: azul-cozinha.jpg → azul-suite-3.jpg",
+    "Revisor (rodada 3): REPROVOU — Gancho \"Do sofá direto para a *piscina*\": promete que a sala dá para a piscina, mas isso não está nos DADOS da Casa Azul. Nenhuma das 6 imagens mostra sala ou sofá, então o gancho também não combina com o vídeo. Troque por um gancho fiel aos dados e às fotos, por exemplo: \"Piscina privativa cercada de *jardim*\" ou \"Três suítes e uma piscina só *sua*\". | Legenda, 2º parágrafo: \"a sala já tem vista para a piscina privativa\" é fato inventado. Os dados só dizem \"piscina privativa cercada de jardim\". Remova a menção à sala. | Legenda, 2º parágrafo: \"uma das suítes tem acesso direto à área da piscina: acordou, já está na beira da água\" é fato inventado. A saída direta das suítes para um deck é da Casa Terracota, não da Azul. Apague a frase e, se quiser, use algo dos dados, como \"piscina privativa cercada de jardim, com varanda e mesa ao ar livre ao lado\".",
+    "Redator reescreveu: \"Piscina privativa cercada de *jardim*\"",
+    "Revisor (rodada 4): aprovou — obs.: Legenda: 'com varanda e mesa de jantar ao ar livre ao lado' afirma que a varanda fica ao lado da piscina, e isso não está nos dados. Os dados citam só 'varanda com mesa de jantar ao ar livre'. Sugestão: 'Tem também varanda com mesa de jantar ao ar livre'. | Legenda: as janelas mais próximas da Azul (04 a 07/01 e 10 a 14/01, ambas a partir de R$ 1.000) ficaram de fora. O calendário e o analista as tratam como as mais urgentes. Vale citá-las no lugar de 01 a 06/02, ou junto, mantendo um único 'a partir de R$ 1.000'. | Legenda: varanda, churrasqueira e cervejeira são citadas sem imagem no vídeo. Não barra o post, mas considere trocar azul-entrada ou azul-fachada por uma foto da varanda ou da churrasqueira, se houver no catálogo, para a legenda conversar melhor com as cenas. | Fotos: o analista pediu para evitar fotos muito usadas da Azul (piscina-jardim). Se houver alternativa pouco usada para a capa, teste. Vale também testar um ângulo de design (cobogós brancos da azul-fachada) no gancho, linha que rendeu melhor. | Legenda: o Madeiro já apareceu em 11/12 e 24/12. Aqui é só uma menção de apoio, mas evite torná-lo destaque de novo nos próximos dias. | Story: 'Post novo no *feed*: vem ver' é genérico. Algo ligado à foto da piscina renderia mais, ex.: 'Um mergulho na Casa Azul? *Post novo* no feed'. | A pergunta final 'Com quem você viria?' é boa. Pode reforçar com 'marca aqui quem vem junto' para puxar comentários, já que seguimos com zero comentários.",
+    "Diretor de arte (rodada 4): NÃO aprovou, mas é a última rodada: segue com aviso, nota 6/10 — cena 5: azul-sala.jpg é torta, com sofá preto cortado em primeiro plano e bandeja vermelha atrapalhando; trocar por azul-varanda.jpg (varanda ao lado da piscina, reforça o gancho) | cena 6: azul-cozinha.jpg é torta, com luz fria fluorescente e bancada bagunçada; trocar por azul-piscina-jardim.jpg, que ainda não está no Reels e fecha o tema da piscina com jardim | ritmo: a sequência termina com interior sem graça (sala, cozinha) depois de uma boa sequência de externas; com as trocas fica externas, varanda, piscina com jardim e suíte no final | cena 7: azul-suite-3.jpg é aceitável e fecha bem como único interior; manter"
    ],
    "slot": "18:00",
-   "gerado_em": "2026-12-31T07:35:30.585473-03:00",
+   "gerado_em": "2027-01-01T07:35:31.802286-03:00",
    "previas": [
-    "relatorios/previas/2026-12-31/post-1800-01.jpg",
-    "relatorios/previas/2026-12-31/post-1800-02.jpg",
-    "relatorios/previas/2026-12-31/post-1800-03.jpg",
-    "relatorios/previas/2026-12-31/post-1800-04.jpg",
-    "relatorios/previas/2026-12-31/post-1800-05.jpg",
-    "relatorios/previas/2026-12-31/post-1800-06.jpg",
-    "relatorios/previas/2026-12-31/post-1800-07.jpg",
-    "relatorios/previas/2026-12-31/post-1800-08.jpg",
-    "relatorios/previas/2026-12-31/post-1800-09.jpg"
+    "relatorios/previas/2027-01-01/post-1800-01.jpg",
+    "relatorios/previas/2027-01-01/post-1800-02.jpg",
+    "relatorios/previas/2027-01-01/post-1800-03.jpg",
+    "relatorios/previas/2027-01-01/post-1800-04.jpg",
+    "relatorios/previas/2027-01-01/post-1800-05.jpg",
+    "relatorios/previas/2027-01-01/post-1800-06.jpg",
+    "relatorios/previas/2027-01-01/post-1800-07.jpg",
+    "relatorios/previas/2027-01-01/post-1800-08.jpg"
    ]
   }
  }

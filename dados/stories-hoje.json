@@ -1,33 +1,35 @@
 {
- "data": "2026-12-31",
+ "data": "2027-01-01",
  "stories": [
   {
-   "tipo": "dica-de-pipa",
-   "porque": "Último dia do ano e o story do almoço ainda não teve dica de Pipa; o Chapadão é um mirante explicado a quem não conhece, sem repetir tipo nem mídia de ontem ou de hoje.",
-   "midia": "chapadao-degraus-mar-turquesa-commons.jpg",
-   "rotulo": "",
-   "texto": "Em Pipa, o Chapadão é o mirante sobre o *mar* aberto",
+   "tipo": "contagem",
+   "porque": "No 1º dia do ano quem planeja viagem olha as férias de janeiro, e a Terracota tem a janela de 10 a 16/01 livre, sem repetir o tema do post das 18h nem os tipos de hoje e de ontem.",
+   "midia": "cartao",
+   "rotulo": "Férias de janeiro em Pipa",
+   "texto": "Casa Terracota ainda *livre* de 10 a 16/01, diárias a partir de R$ 1.056. Chama no WhatsApp",
    "horario": "11:00",
    "ata": [
-    "Redator de stories: dica-de-pipa · \"Em Pipa, o Chapadão é a falésia com vista para o *mar* aberto\"",
-    "Revisor (rodada 1): REPROVOU — Story, texto: tem 13 palavras ('Em Pipa, o Chapadão é a falésia com vista para o *mar* aberto'). Em mídia de foto, que não é 'cartao', o limite é 12. Corte pelo menos uma palavra. Sugestão (11 palavras, mais fiel ao GUIA DE PIPA, que define o Chapadão como mirante no alto das falésias): 'Chapadão: o mirante de Pipa no alto das falésias, sobre o *mar*'. Outra opção: 'Em Pipa, o Chapadão é o mirante sobre o *mar* aberto' (10 palavras).",
-    "Redator reescreveu: \"Em Pipa, o Chapadão é o mirante sobre o *mar* aberto\"",
-    "Revisor (rodada 2): aprovou — obs.: A foto do Chapadão já saiu 3 vezes nos últimos 30 dias. Se houver outra paisagem autorizada, prefira ela para não cansar quem já viu. | O guia traz detalhes mais concretos, como a vista da Praia do Amor em forma de coração e o fato de ser um ponto clássico do fim de tarde. Uma opção que rende mais curiosidade: \"Do alto do Chapadão, a Praia do Amor vira *coração*\". Ela também tem 11 palavras e explica o lugar. | A ênfase em *mar* sozinha diz pouco. Experimente marcar \"*mar aberto*\" ou \"*mirante*\" para destacar a ideia principal."
+    "Redator de stories: contagem · \"Janeiro ainda tem lugar: Casa Terracota livre de 10 a 16/01, diárias a partir de R$ 1.056. Chama no *WhatsApp*\"",
+    "Revisor (rodada 1): REPROVOU — Story (cartão): o texto tem 20 palavras, mas o limite do cartão é de 6 a 18. Sugestão dentro do limite, com 17 palavras, mantendo janela, preço e CTA corretos: \"Casa Terracota ainda *livre* de 10 a 16/01, diárias a partir de R$ 1.056. Chama no WhatsApp\". Mantenha só uma ênfase.",
+    "Redator reescreveu: \"Casa Terracota ainda *livre* de 10 a 16/01, diárias a partir de R$ 1.056. Chama no WhatsApp\"",
+    "Revisor (rodada 2): aprovou — obs.: O pilar está marcado como 'story: contagem', mas o texto é de disponibilidade. Corrija o rótulo para 'story: disponibilidade', para o rodízio de tipos do dia ficar certo e não repetir tipo nos outros stories. | Avalie trocar o cartão só de texto por uma foto da Casa Terracota pouco usada, como o cobogó ou o deck com pergolado, e evite a varanda gourmet, que já foi muito usada. A estratégia lista o cartão para maré, pergunta, contagem, checklist e curiosidade. Uma oferta de casa vende mais com a casa aparecendo, e os aprendizados indicam que design e luz rendem. | Para ficar mais claro para quem não conhece o perfil, vale situar o lugar, por exemplo: 'Casa Terracota, em Pipa, ainda *livre* de 10 a 16/01'. O texto fica com 18 palavras, ainda dentro do limite. | Se o formato do story permitir, inclua o número (84) 99111-8864 ou o sticker de link para o WhatsApp. Assim quem vê consegue chamar sem precisar procurar. | Confirme com o anfitrião, no dia da publicação, que a janela de 10 a 16/01 continua livre. É uma regra dos aprendizados após o erro do Réveillon."
    ],
-   "previa": "relatorios/previas/2026-12-31/story-1100.jpg"
+   "previa": "relatorios/previas/2027-01-01/story-1100.jpg"
   },
   {
-   "tipo": "pergunta",
-   "porque": "Noite de 31/12, todo mundo planejando o próximo ano: uma pergunta leve puxa respostas por mensagem, sem oferecer casa para o Réveillon e sem repetir tipo nem mídia de hoje.",
-   "midia": "cartao",
-   "rotulo": "Pergunta para você",
-   "texto": "Qual será a sua primeira viagem de 2027? Responde aqui: *Pipa* entra na lista?",
+   "tipo": "dica-de-pipa",
+   "porque": "Às 20h, depois do post da Casa Azul, uma dica de Pipa com o pôr do sol do Centro liga a região às casas sem repetir tipo nem mídia de hoje.",
+   "midia": "por-do-sol-praia-do-centro-commons.jpg",
+   "rotulo": "",
+   "texto": "Pôr do sol na Praia do Centro, a praia da *vila*",
    "horario": "20:00",
    "ata": [
-    "Redator de stories: pergunta · \"Qual será a sua primeira viagem de 2027? Responde aqui: *Pipa* entra na lista?\"",
-    "Revisor (rodada 1): aprovou — obs.: O cartão traz duas perguntas, mas a estratégia pede uma ideia por cartão. Sugestão mais enxuta: \"Sua primeira viagem de 2027 já tem destino? *Pipa* entra na lista?\" | \"Responde aqui\" só funciona se o story tiver uma caixa de pergunta ou uma enquete. Se o cartão sair só com texto, troque por \"Responde no direct\" ou use uma enquete Sim/Não. Não prometa nenhuma resposta automática. | Para quem não conhece Pipa, vale localizar o destino. Exemplo: \"*Pipa*, no litoral do RN, entra na lista?\". Pipa é o destino da marca, então isso não barra o story. | Como hoje é 31/12, o gancho de virada de ano está no ponto. Garanta só que este story não divida o dia com outro story de pergunta ou com o mesmo cartão às 11h ou às 20h. A regra é nunca repetir o mesmo tipo nem a mesma mídia no dia."
+    "Redator de stories: dica-de-pipa · \"Em Pipa, o pôr do sol na Praia do Centro, a praia da *vila*\"",
+    "Revisor (rodada 1): REPROVOU — Story, texto longo demais: \"Em Pipa, o pôr do sol na Praia do Centro, a praia da *vila*\" tem 14 palavras. O limite para story com foto é 12; o limite de 6 a 18 vale só para a mídia \"cartao\". Corte para até 12 palavras mantendo o contexto, por exemplo: \"Pôr do sol na Praia do Centro, a praia da *vila*\" (10 palavras) ou \"Fim de tarde na Praia do Centro, em *Pipa*\" (8 palavras).",
+    "Redator reescreveu: \"Pôr do sol na Praia do Centro, a praia da *vila*\"",
+    "Revisor (rodada 2): aprovou — obs.: Para quem não conhece Pipa, 'a praia da vila' não diz qual vila. Sugestão, com 10 palavras e uma ênfase: 'Pôr do sol na Praia do Centro, a praia de *Pipa*', ou 'Pôr do sol na Praia do Centro, na vila de *Pipa*'. | Esta foto já foi usada 3 vezes em 30 dias. Se houver outra opção no catálogo, vale variar para não cansar quem acompanha os stories. | Dá para ligar a dica às casas com um sticker de link ou de texto discreto, como 'a poucos minutos das nossas casas'. Não dá a entender que a paisagem é a casa e leva o seguidor ao perfil."
    ],
-   "previa": "relatorios/previas/2026-12-31/story-2000.jpg"
+   "previa": "relatorios/previas/2027-01-01/story-2000.jpg"
   }
  ]
 }
