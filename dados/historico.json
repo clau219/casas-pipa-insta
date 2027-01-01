@@ -3214,5 +3214,17 @@
   ],
   "media_id": "18099863597278097",
   "slot": "2027-01-01 07:00"
+ },
+ {
+  "data": "2027-01-01T11:02:36.694485-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: contagem",
+  "gancho": "Casa Terracota ainda *livre* de 10 a 16/01, diárias a partir de R$ 1.056. Chama no WhatsApp",
+  "midias": [
+   "cartao"
+  ],
+  "media_id": "18120890423614021",
+  "slot": "2027-01-01 11:00"
  }
 ]
