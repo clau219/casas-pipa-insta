@@ -1,35 +1,33 @@
 {
- "data": "2027-01-01",
+ "data": "2027-01-02",
  "stories": [
   {
-   "tipo": "contagem",
-   "porque": "No 1º dia do ano quem planeja viagem olha as férias de janeiro, e a Terracota tem a janela de 10 a 16/01 livre, sem repetir o tema do post das 18h nem os tipos de hoje e de ontem.",
-   "midia": "cartao",
-   "rotulo": "Férias de janeiro em Pipa",
-   "texto": "Casa Terracota ainda *livre* de 10 a 16/01, diárias a partir de R$ 1.056. Chama no WhatsApp",
+   "tipo": "dica-de-pipa",
+   "porque": "Hoje a alta é às 12h34 e a baixa às 18h55, então vale lembrar de conferir a maré antes de sair; ontem já teve contagem, e o feed das 18h é da cozinha da Terracota.",
+   "midia": "chapadao-mar-pedras-commons.jpg",
+   "rotulo": "",
+   "texto": "Em Pipa, confira a *maré* antes de ir à praia",
    "horario": "11:00",
    "ata": [
-    "Redator de stories: contagem · \"Janeiro ainda tem lugar: Casa Terracota livre de 10 a 16/01, diárias a partir de R$ 1.056. Chama no *WhatsApp*\"",
-    "Revisor (rodada 1): REPROVOU — Story (cartão): o texto tem 20 palavras, mas o limite do cartão é de 6 a 18. Sugestão dentro do limite, com 17 palavras, mantendo janela, preço e CTA corretos: \"Casa Terracota ainda *livre* de 10 a 16/01, diárias a partir de R$ 1.056. Chama no WhatsApp\". Mantenha só uma ênfase.",
-    "Redator reescreveu: \"Casa Terracota ainda *livre* de 10 a 16/01, diárias a partir de R$ 1.056. Chama no WhatsApp\"",
-    "Revisor (rodada 2): aprovou — obs.: O pilar está marcado como 'story: contagem', mas o texto é de disponibilidade. Corrija o rótulo para 'story: disponibilidade', para o rodízio de tipos do dia ficar certo e não repetir tipo nos outros stories. | Avalie trocar o cartão só de texto por uma foto da Casa Terracota pouco usada, como o cobogó ou o deck com pergolado, e evite a varanda gourmet, que já foi muito usada. A estratégia lista o cartão para maré, pergunta, contagem, checklist e curiosidade. Uma oferta de casa vende mais com a casa aparecendo, e os aprendizados indicam que design e luz rendem. | Para ficar mais claro para quem não conhece o perfil, vale situar o lugar, por exemplo: 'Casa Terracota, em Pipa, ainda *livre* de 10 a 16/01'. O texto fica com 18 palavras, ainda dentro do limite. | Se o formato do story permitir, inclua o número (84) 99111-8864 ou o sticker de link para o WhatsApp. Assim quem vê consegue chamar sem precisar procurar. | Confirme com o anfitrião, no dia da publicação, que a janela de 10 a 16/01 continua livre. É uma regra dos aprendizados após o erro do Réveillon."
+    "Redator de stories: dica-de-pipa · \"Em Pipa, a *maré* manda no roteiro: confira a tábua antes de sair para a praia\"",
+    "Revisor (rodada 1): REPROVOU — Story (forma): o texto tem 16 palavras ('Em Pipa, a *maré* manda no roteiro: confira a tábua antes de sair para a praia'). A mídia é uma foto, não um 'cartao', então o limite é de 12 palavras. Corte para, por exemplo: 'Em Pipa, a *maré* manda no roteiro da praia' (9 palavras) ou 'Em Pipa, confira a *maré* antes de ir à praia' (9 palavras). Mantenha uma só ênfase.",
+    "Redator reescreveu: \"Em Pipa, confira a *maré* antes de ir à praia\"",
+    "Revisor (rodada 2): aprovou — obs.: O tema repete o story das 7h, que já traz a tábua de marés de Pipa. Se quiser variar o dia, troque por outra dica do GUIA DE PIPA com a mesma foto, por exemplo: 'Do alto do *Chapadão*, a falésia de Pipa, o mar aberto'. Se mantiver a maré, pode amarrar com a tábua: 'A tábua das *marés* de hoje saiu às 7h'. | A foto mostra as pedras na maré baixa. Um texto mais concreto puxaria isso, por exemplo: 'Na maré *baixa*, Pipa mostra as pedras e as piscinas'. Cuidado: 'piscinas naturais' não está no guia, então prefira algo como 'Na maré *baixa*, o mar de Pipa recua e mostra as pedras'."
    ],
-   "previa": "relatorios/previas/2027-01-01/story-1100.jpg"
+   "previa": "relatorios/previas/2027-01-02/story-1100.jpg"
   },
   {
-   "tipo": "dica-de-pipa",
-   "porque": "Às 20h, depois do post da Casa Azul, uma dica de Pipa com o pôr do sol do Centro liga a região às casas sem repetir tipo nem mídia de hoje.",
-   "midia": "por-do-sol-praia-do-centro-commons.jpg",
-   "rotulo": "",
-   "texto": "Pôr do sol na Praia do Centro, a praia da *vila*",
+   "tipo": "pergunta",
+   "porque": "Sábado à noite, com o feed falando de cozinha e turma, uma pergunta leve sobre com quem a pessoa viria gera resposta por mensagem e não repete tipo nem mídia de hoje.",
+   "midia": "cartao",
+   "rotulo": "Pergunta para você",
+   "texto": "Se você viesse para Pipa, viria com *quem*? Responde esse story e conta para a gente",
    "horario": "20:00",
    "ata": [
-    "Redator de stories: dica-de-pipa · \"Em Pipa, o pôr do sol na Praia do Centro, a praia da *vila*\"",
-    "Revisor (rodada 1): REPROVOU — Story, texto longo demais: \"Em Pipa, o pôr do sol na Praia do Centro, a praia da *vila*\" tem 14 palavras. O limite para story com foto é 12; o limite de 6 a 18 vale só para a mídia \"cartao\". Corte para até 12 palavras mantendo o contexto, por exemplo: \"Pôr do sol na Praia do Centro, a praia da *vila*\" (10 palavras) ou \"Fim de tarde na Praia do Centro, em *Pipa*\" (8 palavras).",
-    "Redator reescreveu: \"Pôr do sol na Praia do Centro, a praia da *vila*\"",
-    "Revisor (rodada 2): aprovou — obs.: Para quem não conhece Pipa, 'a praia da vila' não diz qual vila. Sugestão, com 10 palavras e uma ênfase: 'Pôr do sol na Praia do Centro, a praia de *Pipa*', ou 'Pôr do sol na Praia do Centro, na vila de *Pipa*'. | Esta foto já foi usada 3 vezes em 30 dias. Se houver outra opção no catálogo, vale variar para não cansar quem acompanha os stories. | Dá para ligar a dica às casas com um sticker de link ou de texto discreto, como 'a poucos minutos das nossas casas'. Não dá a entender que a paisagem é a casa e leva o seguidor ao perfil."
+    "Redator de stories: pergunta · \"Se você viesse para Pipa, viria com *quem*? Responde esse story e conta para a gente\"",
+    "Revisor (rodada 1): aprovou — obs.: A segunda frase, 'Responde esse story e conta para a gente', não é uma das chamadas da estratégia ('chama no WhatsApp', 'link na bio', 'salva para a sua próxima viagem'). Não promete resposta automática, então não barra. Se puder, use a caixinha de pergunta do Instagram e deixe no cartão só a pergunta. | O manual pede uma ideia por cartão. Tirar a segunda frase deixa o cartão mais limpo e a pergunta mais forte. Exemplo: 'Se você viesse para Pipa, viria com *quem*?' | Para quem não conhece Pipa, dá para situar melhor: 'Se você viesse para a *Praia da Pipa*, viria com quem?' (e tirar a ênfase de 'quem'). | O cartão já teve 47 usos em 30 dias. Confira se o outro story do dia não usa cartão também, para não repetir a mesma mídia no dia. | Para puxar mais respostas, dá para sugerir opções na própria pergunta, como 'família, amigos ou a dois?'. Isso conversa com o público das casas."
    ],
-   "previa": "relatorios/previas/2027-01-01/story-2000.jpg"
+   "previa": "relatorios/previas/2027-01-02/story-2000.jpg"
   }
  ]
 }
