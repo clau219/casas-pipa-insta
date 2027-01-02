@@ -3289,5 +3289,17 @@
   ],
   "media_id": "17980872756161090",
   "slot": "2027-01-02 07:00"
+ },
+ {
+  "data": "2027-01-02T11:02:20.636574-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: dica-de-pipa",
+  "gancho": "Em Pipa, confira a *maré* antes de ir à praia",
+  "midias": [
+   "chapadao-mar-pedras-commons.jpg"
+  ],
+  "media_id": "18131979914476272",
+  "slot": "2027-01-02 11:00"
  }
 ]
